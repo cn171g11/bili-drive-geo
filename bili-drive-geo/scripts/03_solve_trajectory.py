@@ -535,6 +535,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--clamp-mode", choices=["warn", "clip", "smooth"], default="warn")
     ap.add_argument("--spike-margin", type=int, default=2, help="尖峰/置信度惩罚窗口半径（秒，默认 2）")
     args = ap.parse_args(argv)
+    if not math.isfinite(args.max_speed) or args.max_speed <= 0:
+        ap.error("--max-speed 必须是有限的正数")
+    speed_limit_text = str(args.max_speed)
 
     args.outdir.mkdir(parents=True, exist_ok=True)
     warnings: List[str] = []
@@ -651,6 +654,22 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         spike_idx = find_spikes(v_arr, args.max_speed)
     spikes_after = [{"t": t, "v_kmh": round(v_arr[t], 1), "s_km": round(s_arr[t], 3)} for t in spike_idx]
     spike_windows = [{"t0": a, "t1": b, "max_v_kmh": round(max(v_arr[a:b + 1]), 1)} for a, b in group_windows(spike_idx)]
+    if args.clamp_mode == "warn" and spikes_after:
+        warnings.append(
+            "速度尖峰告警：%d 个速度尖峰超过 %s km/h 阈值（clamp-mode=warn，未修正轨迹）；请复核上方尖峰时刻与 dataset.json 中的 speed_spike_windows。"
+            % (len(spikes_after), speed_limit_text)
+        )
+    if args.clamp_mode != "warn":
+        if spikes_after:
+            warnings.append(
+                "速度尖峰处理后仍残留：%d 个尖峰超过 %s km/h 阈值（clamp-mode=%s，已调整窗口 %d 个）；需复核残留区间。"
+                % (len(spikes_after), speed_limit_text, args.clamp_mode, len(adjustments))
+            )
+        if spikes_before and not adjustments:
+            warnings.append(
+                "速度尖峰处理异常：%s 模式检测到 %d 个处理前尖峰，但未记录速度调整窗口。"
+                % (args.clamp_mode, len(spikes_before))
+            )
 
     # 6) 置信度
     conf = compute_conf(dur + 1, anchors, v_arr, args.max_speed, args.spike_margin)
@@ -836,7 +855,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     lines.append("- 事件：%d，节点：%d，part2：%d" % (len(events), len(nodes), len(part2)))
     lines.append("")
     lines.append("## 速度")
-    lines.append("- 最高 %.1f km/h，平均 %.1f km/h，阈值 %.0f km/h" % (qc["max_speed_kmh"], qc["mean_speed_kmh"], args.max_speed))
+    lines.append("- 最高 %.1f km/h，平均 %.1f km/h，阈值 %s km/h" % (qc["max_speed_kmh"], qc["mean_speed_kmh"], speed_limit_text))
     lines.append("- 速度尖峰：%d 个（clamp-mode=%s；处理前 %d 个，调整窗口 %d 个）" % (
         qc["speed_spike_count"], args.clamp_mode, len(spikes_before), len(adjustments)))
     if spikes_after:

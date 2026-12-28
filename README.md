@@ -14,7 +14,7 @@
 │   ├── THIRD_PARTY_NOTICES.md       # 第三方许可声明
 │   ├── assets/                      # viewer 模板与全国车牌 / 区号 / 行政区划数据
 │   ├── references/                  # schema、地标规则、QA 清单
-│   └── scripts/                     # 13 个 Python 脚本
+│   └── scripts/                     # 求解、导出与质检脚本
 ├── BV1ZJU8zDEkZ_output/             # 示例输出（对应 B 站视频 BV1ZJU8zDEkZ）
 ├── LICENSE
 └── README.md
@@ -31,6 +31,17 @@
 - Python 3.9+；核心流程（`01`–`05`、`coord_transform`、`ocr_clean`、`cn_*`、`streetview_links`、`track_align`）仅用标准库。
 - 可选脚本：`visual_anchor_match.py` 需要 `Pillow`、`numpy`、`opencv-python`。`ocr_multiscale.py` 需要 `Pillow`，在 macOS 优先使用 Apple Vision（通过 PyObjC），在其他平台或 Vision 不可用时改用 `rapidocr-onnxruntime` 和 `numpy`。
 - 抽帧需要 `ffmpeg`；`01_fetch_meta.py` 联网获取 B 站视频信息（也支持 `--offline-manifest`）。
+
+### 离线 QC 检查
+
+示例发布前可运行速度尖峰报告一致性门禁：
+
+```bash
+python bili-drive-geo/scripts/check_qc_report.py --dataset BV1ZJU8zDEkZ_output/dataset.json --report BV1ZJU8zDEkZ_output/qc_report.md
+python bili-drive-geo/scripts/check_qc_report.py --selftest
+```
+
+检查器会拒绝摘要与数据集中的尖峰数、阈值、处理模式不一致的情况，并要求未截平的尖峰出现在数据集警告与报告清单中。
 
 ## 示例输出
 

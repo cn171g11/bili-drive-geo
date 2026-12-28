@@ -46,6 +46,7 @@
 - [ ] `per_second.csv`：列 `t, part, part_t, s_km, lat, lon, v_kmh, seg_idx, seg_name, conf, bili_url`；`part_t = t − part.start_s`；`bili_url` 正确。
 - [ ] `qc_report.md` 已生成，包含时长、里程、锚点、速度尖峰、HUD 跳变、接缝、置信度分布、来源统计、警告/待复核清单。
 - [ ] 如交付需要打包：`<bvid>_geojson.zip` 内为 `all.geojson` + `geojson/01..07`（`04_export_gis.py --zip`）。
+- [ ] **速度 QC 一致性门禁**：`python scripts/check_qc_report.py --dataset <bvid>_output/dataset.json --report <bvid>_output/qc_report.md` 通过；修改检查器时先运行 `python scripts/check_qc_report.py --selftest`。`warn` 模式仍有尖峰时，`dataset.qc.warnings` 与报告的“警告 / 待复核”必须列出相同尖峰数、阈值和模式，不得显示“无”。
 
 ## E. 交付目录
 

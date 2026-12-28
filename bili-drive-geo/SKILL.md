@@ -73,6 +73,7 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 | `scripts/01_fetch_meta.py` | 元数据、分 P 偏移、抽帧计划（支持 `--offline-manifest`） |
 | `scripts/02_osm_snap_route.py` | 路网拼接、累计里程、折线交点求值、缺失节点清单 |
 | `scripts/03_solve_trajectory.py` | PCHIP 轨迹求解、HUD 跳变/速度尖峰、置信度、质检报告 |
+| `scripts/check_qc_report.py` | 速度尖峰统计、阈值、模式与报告/数据集警告一致性门禁（含 `--selftest`） |
 | `scripts/04_export_gis.py` | GeoJSON / GPX / CSV 导出 |
 | `scripts/05_build_viewer.py` | 生成内置高德矢量/卫星瓦片与亮暗主题的单文件 `viewer.html`（支持 `--fetch-tiles` 离线内嵌），并默认同步输出 `track.gpx` 与 GeoJSON |
 
