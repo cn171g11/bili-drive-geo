@@ -1,0 +1,75 @@
+# 交付前质检清单（QA Checklist）
+
+在生成 `viewer.html` 之前逐项检查；任一项不达标须回溯对应步骤，**不得静默交付**。
+
+## A. 数据完整性与契约
+
+- [ ] `dataset.json` 含顶层键 `dur / route / sec / segdefs / anchors / events / part2 / meta / qc / nodes`。
+- [ ] `sec` 各数组长度 = `dur + 1`；`route.s` 单调不减且 `route.s[0] = 0`。
+- [ ] `sec.s` 在 `[0, route.s[-1]]` 内；`sec.lat/lon` 与 `sec.s` 在 `route` 上严格对应（随机抽 5 秒复核）。
+- [ ] 所有坐标均为 **WGS-84 / EPSG:4326**；不存在未转换的 GCJ-02 / BD-09（抽查 `raw_crs` 与坐标落点是否在路网上）。
+- [ ] 每条节点/锚点/事件都有 `source` 与 `raw_crs`；缺失 `source` 的条目按 `hud` 计并在 `qc.source_breakdown` 中体现。
+- [ ] `segdefs` 的 `lo/hi` 覆盖 `[0, route.s[-1]]` 无缺口、无重叠（最后一段 `hi` 可 ≥ 总里程）。
+
+## B. 质量门禁（硬性）
+
+- [ ] **分 P 接缝**：`qc.seam_gap_km ≤ 0.05`；`qc.seam_evidence` 记录了接缝两侧锚点与证据；不达标须回溯。
+- [ ] **跨高速 / 跨铁路节点**：使用折线几何交点求值（`02 --intersect` 或等价），`route.json.crossings` 有 `s_route`；**禁止**用首尾弦长近似。
+- [ ] **HUD 跳变**：道路切换窗口前后 HUD 里程跳变点已识别（`qc.hud_outliers`），跳变瞬间读数未被直接绑定为出口/服务区锚点；命中锚点已标 `suspect` 并降权（`hud_suspect_anchor_count`）。
+- [ ] **速度尖峰**：`v > speed_limit_kmh`（默认 90 km/h）的秒数已统计（`qc.speed_spike_count`），`clamp_mode=warn` 时页面/报告必须显式展示；`clip/smooth` 时 `qc.speed_adjustments` 非空且调整后 `speed_spike_count` 归零或说明残留。
+- [ ] **置信度**：`conf` 由三维打分（锚点间隔 + 锚点强度 + 速度尖峰惩罚）生成，`qc.conf_distribution` 高/中/低均有区分度（不是单一值刷满）；`conf=2` 不应出现在速度尖峰秒。
+- [ ] **OSM 缺失节点**：`missing_osm_nodes.json` 为空，或其中每个节点都已完成“高德 → 百度 → 腾讯 → 官方资料”回退并在 `extra_nodes.json` 记录 `source/raw_crs/verify_note`；仍无解者标 `needs_review` 且 `verify_note` 写清候选与误差。
+- [ ] **不编造坐标**：任何节点/锚点都能追溯到 OSM 节点、地图平台 POI、实景路牌或 HUD 读数之一。
+
+## C. 页面与数据一致性（自动生成，无硬编码）
+
+- [ ] `viewer.html` 通过 `05_build_viewer.py` 由 `dataset.json` 注入生成，且同目录已同步生成 `track.gpx` 与 GeoJSON（`track.geojson` / `all.geojson` / `geojson/01..07_*.geojson`）；页面所有统计数字（时长、总里程、分段数、锚点总数、速度峰值、尖峰数、接缝误差、置信度分布、来源统计）与 `dataset.json` 一致。
+- [ ] 页面无硬编码的时长 / 里程 / 路由引擎名称（搜索模板中不应出现具体数字常量）。
+- [ ] 顶部 eyebrow / hero 统计 / 方法卡 / 质检表 / 页脚 均随数据集变化。
+- [ ] 地图：内置高德矢量图与卫星图（含路网注记开关）可正常切换，GCJ-02 路线与底图对齐，亮色 / 暗色模式切换正常（暗色下仅反色矢量底图、不反色路线与文字）；离线内嵌瓦片（如有）或纯底色模式均可正常显示并点击跳转。
+- [ ] 速度曲线 `v(t)`：分段背景色、>阈值尖峰红点、点击跳转、当前秒游标均正常。
+- [ ] 信息卡显示 **分 P 本地时钟**（如 `Part2 00:45`）与 **剩余里程**，不再显示与路线里程重复的“行程距离”。
+- [ ] B 站跳转链接：`p` 与 `t`（分 P 本地秒）计算正确；多分 P 场景下 Part2 的链接应带 `p=2`。
+- [ ] 导出按钮：GPX / GeoJSON / CSV 均能下载且内容非空、行数 = `dur+1`（CSV）/ `dur+1` 个 trkpt（GPX）。
+- [ ] 逐秒明细表默认采样渲染（全部 / 每 5s / 每 15s / 仅地标），3000+ 行数据不一次性渲染全部行。
+- [ ] 键盘：`Space` 播放/暂停、`←/→` ±1 s、`Shift+←/→` ±10 s。
+- [ ] 节点/出口列表显示来源徽标（OSM / 高德 / 百度 / 腾讯 / HUD / 实景牌 / 待复核）。
+
+## D. 导出物检查
+
+- [ ] **GeoJSON 必须输出**：`all.geojson` 存在且 feature 数 = `route + route_segment + per_second + anchor + event + node + part2`；`geojson/` 下 01–07 七个分层文件齐全且各自可被 JSON 解析。
+- [ ] `all.geojson.metadata.qc_summary` 与 `dataset.qc` 一致（锚点数、速度峰值/尖峰数、接缝误差、置信度分布、来源统计）。
+- [ ] `geojson/03_per_second_points.geojson` 点数 = `dur+1`，属性含 `t/part/part_t/s_km/v_kmh/seg/seg_name/conf/bili_url`。
+- [ ] 所有 GeoJSON 坐标为 WGS-84、`[lon, lat]` 顺序；属性含 `source`、`raw_crs`。
+- [ ] `track.geojson`：1 条 LineString + 事件/节点/强锚点 Point；属性含 `source`、`raw_crs`、`exit_ref`、`pile_km`、`verify_note`（如有）。
+- [ ] `track.gpx`：`<trkpt lat lon><time>` 数量 = `dur+1`；`<wpt>` 含关键地标。
+- [ ] `per_second.csv`：列 `t, part, part_t, s_km, lat, lon, v_kmh, seg_idx, seg_name, conf, bili_url`；`part_t = t − part.start_s`；`bili_url` 正确。
+- [ ] `qc_report.md` 已生成，包含时长、里程、锚点、速度尖峰、HUD 跳变、接缝、置信度分布、来源统计、警告/待复核清单。
+- [ ] 如交付需要打包：`<bvid>_geojson.zip` 内为 `all.geojson` + `geojson/01..07`（`04_export_gis.py --zip`）。
+
+## E. 交付目录
+
+```
+<bvid>_output/
+├── meta.json
+├── frame_plan.json
+├── route.json
+├── segdefs.json
+├── missing_osm_nodes.json
+├── dataset.json
+├── qc_report.md
+├── track.geojson
+├── all.geojson
+├── geojson/
+│   ├── 01_route_segments.geojson
+│   ├── 02_route_line.geojson
+│   ├── 03_per_second_points.geojson
+│   ├── 04_anchors.geojson
+│   ├── 05_events.geojson
+│   ├── 06_nodes.geojson
+│   └── 07_part2.geojson
+├── track.gpx
+├── per_second.csv
+├── <bvid>_geojson.zip（--zip 时）
+└── viewer.html
+```
