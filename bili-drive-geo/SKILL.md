@@ -7,7 +7,8 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 
 ## 原则
 
-- **Agent 负责**：看视频（抽帧/路牌/地标/分 P 接缝/起终点）、多源核验（OSM 优先，缺失时高德→百度→腾讯→官方资料）、判断锚点强弱。
+- **先识别视频类型，再选采集策略**：高速 POV、普通行车记录、固定机位/城市道路和带作者叠加 HUD 的视频不能互相套用同一套抽样规则。视频类型或 HUD 语义不清时先询问用户，不推断有加速、里程牌或详细 HUD。
+- **Agent 负责**：按视频类型看视频（抽帧/路牌/地标/分 P 接缝/起终点/作者 HUD）、多源核验（OSM 优先，缺失时高德→百度→腾讯→官方资料）、判断锚点强弱。
 - **脚本负责**：几何拼接、累计里程、折线交点、坐标系转换、PCHIP 插值、速度尖峰/HUD 跳变检测、置信度打分、GIS 导出、HTML 注入。**不要让模型心算坐标或里程。**
 
 ## 输入 / 输出契约
@@ -30,13 +31,47 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 
 ## 标准 7 步 SOP
 
-1. **元数据与抽帧** — `python scripts/01_fetch_meta.py --bvid <BV> --parts "1:0-2326,2:2327-3387"`（离线加 `--offline-manifest --durations ...`），得到 `meta.json`（含 `part_offsets`）与 `frame_plan.json`（含 `part_t`/`global_t`/`bili_url`）；按计划用 ffmpeg 抽帧（常规 15 s，复杂路段 4 s，见 [references/landmark_rules.md](references/landmark_rules.md)）。
-2. **视觉地标识别** — 逐帧/抽帧读 HUD 与实景路牌，产出 `anchors.json`、`events.json`、`nodes.json`（每条带 `source` / `raw_crs` / 可选 `exit_ref` / `pile_km` / `verify_note`）；运行 `scripts/ocr_clean.py` 清洗 OCR 错字并核查出口编号/桩号混用（规则见 landmark_rules.md §4）。
+1. **元数据与采集计划** — `python scripts/01_fetch_meta.py --bvid <BV> --parts "1:0-2326,2:2327-3387"`（离线加 `--offline-manifest --durations ...`），得到 `meta.json`（含 `part_offsets`）与 `frame_plan.json`（含 `part_t`/`global_t`/`bili_url`）。`01` 的 15 s / 4 s 是通用路线锚点计划，不是所有视频类型的 HUD 完整性保证；确认高速 POV HUD 类型后按 §“高速 POV HUD 采集配置”另做粗采样、区间二分和 HUD 变化捕捉。
+2. **视觉地标 / HUD 识别** — 按视频类型执行对应采集 profile。一般路面重建可读实景路牌；作者已清晰标注高速 POV HUD 时，按 §“高速 POV HUD 采集配置”保存完整视频帧并对所选帧全画面 OCR，但只把作者 HUD 字段作为提取目标。产出 `anchors.json`、`events.json`、`nodes.json`（每条带 `source` / `raw_crs` / 可选 `exit_ref` / `pile_km` / `verify_note`）；运行 `scripts/ocr_clean.py` 清洗 OCR 错字并核查编号混用（规则见 landmark_rules.md §4）。
 3. **路线骨架与节点核验** — `python scripts/02_osm_snap_route.py --osm road.json --waypoints wp.json --extra-nodes extra.json --intersect rails.json --outdir <bvid>_output`：OSM 优先；`missing_osm_nodes.json` 中的节点按 **高德→百度→腾讯→官方资料** 回退查询，写入 `extra_nodes.json`（`raw_crs` 非 EPSG:4326 会自动经 `scripts/coord_transform.py` 转 WGS-84）后重跑，直到缺失清单清零或全部标 `needs_review`。
 4. **强/弱锚点对齐与加密** — 强锚点=出口/互通/服务区/枢纽/桥隧/铁路交汇/大型路口/分 P 接缝/起终点（`strength:2`）；弱锚点=15 s 巡检（`strength:1` 或原始 `[t,s]`）；复杂路段 4 s 加密。
 5. **轨迹求解与质检** — `python scripts/03_solve_trajectory.py --route route.json --anchors anchors.json --events events.json --segdefs segdefs.json --meta meta.json --hud hud.json --max-speed 90 --clamp-mode warn --outdir <bvid>_output`：PCHIP 插值、HUD 跳变检测、速度尖峰、三维置信度、接缝误差，输出 `dataset.json` + `qc_report.md`。
 6. **GIS 导出（含 GeoJSON 全量交付）** — `python scripts/04_export_gis.py --dataset <bvid>_output/dataset.json --outdir <bvid>_output --zip`：输出 `all.geojson`、`geojson/01_route_segments…07_part2.geojson`（分层）、`track.geojson`（兼容视图）、`track.gpx`、`per_second.csv`，`--zip` 另打包 `<bvid>_geojson.zip`。
 7. **输出 HTML（内置高德矢量/卫星瓦片 + 亮/暗模式）并同步导出 GPX 与 GeoJSON** — `python scripts/05_build_viewer.py --dataset <bvid>_output/dataset.json --out <bvid>_output/viewer.html`。模板内置高德矢量图（`webrd0x style=8`）与卫星图（`webst0x style=6` + 可选路网注记 `style=8`）切换，前端自动执行 `WGS-84 → GCJ-02` 对齐并支持亮色 / 暗色模式；联网环境可加 `--fetch-tiles amap_vec,amap_sat --tile-zooms 10,12,13` 直接把瓦片 base64 内嵌进单文件 HTML，或用 `--tiles-dir` / `--tiles-sat-dir` 注入本地瓦片。**默认自动联动 `04_export_gis.py`**，在 HTML 同目录同步写出 `track.gpx`、`track.geojson`、`all.geojson`、`geojson/01..07_*.geojson` 与 `per_second.csv`（加 `--zip-gis` 可一并打包 GeoJSON 压缩包，加 `--skip-gis` 才跳过）。
+
+## 视频类型与高速 POV HUD 采集配置
+
+### A. 类型约束与试点顺序
+
+- 处理前记录类型判定（如高速 POV / 普通行车记录 / 城市道路 / 固定机位），依据为用户说明、标题/描述、视频时长或初始画面。标题只能帮助分类，不能代替画面证据。
+- 只有确认视频具有作者叠加的高速 POV HUD 后才启用以下“百米里程 + HUD 状态变化”配置。普通视频不默认加速、不假设存在百米里程或全套 HUD；没有对应 profile 时先问用户。
+- 用户要求试点时，先核对列表中最短分 P 的实际时长并选择它。若该分 P 不是已确认的高速 POV HUD 类型，暂停并询问是否仍按该类型规则试点，不能静默改用另一段。
+- 片头不属于路线。片头中的示例 HUD、路线预览、地点名称不计入路线、里程、事件或 HUD 覆盖。保留原视频时间戳；从实际行程开始时间建立路线时间轴。分界不清时先询问。
+
+### B. HUD 字段清单
+
+以用户提供的 HUD 样例/视频实际界面为准，逐帧检查画面所有区域，不只看右上角：当前道路及道路编号/盾牌、最近地点/目的地与距离（包括“最近的三个地点”栏）、作者叠加的百米里程信息、小地图、行政区、出口/服务区/枢纽/桥隧及其他信息面板、交通标志/限速、路口详情、其他作者叠加路牌。不要把真实道路场景中的牌面混为作者 HUD 字段；除非该视频 profile 明确要求，否则不对道路实景做 OCR。
+
+### C. 百米标号粗搜与二分捕捉
+
+1. **停止无差别逐视频帧 OCR**。先做粗略时间采样，读取右上方小地图左侧“里程信息”区域（以实际视频 HUD 位置为准）的原画面数字；保留 HUD 清晰的完整帧作基准。不要先用 OCR 归一化值代替原数字。
+2. 以原画面里程读数的实际变化区间为搜索区间，用二分法递归取中间完整帧，直到每个发生变化的百米标号都被捕捉并能给出原视频时间。原始 OCR 字符串、人工核对值、置信度/疑点和时间都保留；模糊时回看原帧，不猜数字。
+3. 若连续采样发现百米标号跳号，立即在前后已知标号之间二分回查中间帧，记录前帧/后帧/中间帧与每帧原始读数。确认是漏采还是道路自身里程跳变、换路/重置；路线本身的跳号必须结合道路编号/作者 HUD 与外部地图或官方资料查证，保留来源与说明，不能自动补号或把不同道路里程拼成单调序列。
+4. **百米标号没变但其他 HUD 内容变了也单独留帧**。对每次已观察到的面板/字段变化（出现、消失、文本/数字/道路编号改变）保留一帧完整画面及时间；短暂出现又消失的字段也要记录。不能仅凭区间两端 HUD 相同就断言中间从未变化；需在区间内增加中间探测/缩短探测间隔。若现有采样不足以排除短暂状态，标记“覆盖未证实”的时间区间，不得声称无遗漏。
+5. 所有取证图保存**含 HUD 的完整视频帧**，并对选中的完整帧运行全画面 OCR。OCR 结果用于候选识别，最终字段以原始画面核对；仅抽取作者 HUD，不扩展成道路实景识别。
+6. 每条 HUD 状态记录至少含 BV、P、原视频 `part_t`、全局 `global_t`（如已有偏移）、原图路径、HUD 区域/字段名、原始 OCR 文本、核对后值、状态变化类型、置信度/复核标记。每个里程值只保留能对应到原图的证据帧；同一个里程下多个 HUD 变化分别记录。
+
+### D. 弹幕时间线匹配与网络查证
+
+- 弹幕可能提示出口、桥隧、地点、路线或里程。可抓取弹幕出现的原视频时间、原文和可用来源标识，并与相邻完整帧/HUD 时间匹配；记录时间容差和匹配依据。
+- 弹幕只是辅助线索，不能替代原画面 HUD，也不能因弹幕文字靠近某一帧就自动绑定为同一事件。考虑弹幕延迟、错别字、玩笑和错误信息；与 HUD 冲突时保留冲突并以原画面为主，必要时标 `needs_review`。
+- 允许网络查询验证弹幕或 HUD 提到的道路、出口、桥隧等信息。记录查询关键词、来源标题/URL、查询日期、匹配依据和误差；网络资料只能核实，不得反向编造视频未显示的 HUD 或坐标。
+
+### E. 资源与并行
+
+- 允许按分 P 或互不重叠的时间段切分任务并行处理，也可由多个 Agent 负责不同片段；切段需记录原视频时间偏移，并在接缝处复核，避免重复/遗漏。
+- 并发数应按设备实时负载控制，避免 CPU 长期高于 95%；接近该阈值或影响网络/系统响应时降低并发或暂停。不要为追求速度而同时启动过多 OCR/解码任务。
+- 试点先校准实际 OCR/采样成本与字段覆盖，报告估算时间和资源使用；只有试点输出格式和覆盖检查通过后再扩大范围。
 
 ## 多源地理信息查询与回退（硬性）
 
