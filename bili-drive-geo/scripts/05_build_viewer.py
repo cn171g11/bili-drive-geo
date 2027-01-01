@@ -32,6 +32,8 @@ import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
+from dataset_compat import extended_counts, normalize_dataset
+
 PLACEHOLDER_DATA = "/*__INJECT_DATA__*/null"
 PLACEHOLDER_TILES = "/*__INJECT_TILES__*/{}"
 PLACEHOLDER_TILES_SAT = "/*__INJECT_TILES_SAT__*/{}"
@@ -227,6 +229,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap = argparse.ArgumentParser(description="生成单文件 viewer.html（内置高德矢量/卫星瓦片与亮暗主题）")
     ap.add_argument("--dataset", type=Path, required=True)
     ap.add_argument("--template", type=Path, default=Path(__file__).resolve().parent.parent / "assets" / "viewer_template.html")
+    ap.add_argument("--title", default=None, help="覆盖页面标题（写入 meta.title；缺省用 dataset.meta.title）")
     ap.add_argument("--out", type=Path, default=None, help="输出 viewer.html（默认 dataset 同目录）")
     ap.add_argument("--tiles-json", type=Path, default=None, help="矢量/主瓦片 JSON（key=z_x_y -> base64 或图片路径）")
     ap.add_argument("--tiles-dir", type=Path, default=None, help="矢量/主瓦片目录（文件名 z_x_y.jpg/png）")
@@ -251,10 +254,19 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if not args.template.exists():
         print("ERROR: 模板不存在：%s" % args.template, file=sys.stderr)
         return 2
-    D = json.loads(args.dataset.read_text(encoding="utf-8"))
+    try:
+        D = normalize_dataset(json.loads(args.dataset.read_text(encoding="utf-8")))
+    except (ValueError, TypeError) as exc:
+        print("ERROR: dataset 无法归一化：%s" % exc, file=sys.stderr)
+        return 2
+    if args.title:
+        D.setdefault("meta", {})["title"] = args.title
     missing = [k for k in ("dur", "route", "sec", "segdefs") if k not in D]
     if missing:
         print("ERROR: dataset 缺少必需键：%s" % ", ".join(missing), file=sys.stderr)
+        return 2
+    if not D["sec"].get("s"):
+        print("ERROR: dataset 缺少 sec.s（或 sec.km）", file=sys.stderr)
         return 2
     tpl = args.template.read_text(encoding="utf-8")
     for ph in (PLACEHOLDER_DATA, PLACEHOLDER_TILES):
@@ -306,6 +318,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     print("  dataset: %d 秒, %d 段, %d 事件, %d 节点, %d 锚点" % (
         int(D.get("dur", 0)) + 1, len(D.get("segdefs") or []), len(D.get("events") or []),
         len(D.get("nodes") or []), len(D.get("anchors") or [])))
+    ext = extended_counts(D)
+    if ext:
+        print("  扩展数据: " + ", ".join("%s=%d" % (k, v) for k, v in ext.items()))
     print("  tiles_vec=%d  tiles_sat=%d  evimg=%d  crs=%s  default_theme=%s  default_basemap=%s" % (
         len(tiles_vec), len(tiles_sat), len(evimg), tiles_crs, args.default_theme, args.default_basemap))
 

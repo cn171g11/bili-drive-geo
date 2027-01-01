@@ -239,6 +239,32 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
 .src-badge.needs_review{background:#fde5e2; color:#8a2a22; border-color:#f2c0ba}
 .src-badge.none{background:#eef0f4; color:#6b7385; border-color:#d8dce5}
 .legend-badges{display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:11.5px; color:var(--muted)}
+/* 扩展内容：分段卡片 / 百米里程 / 出口 / 路牌 / HUD 总表 */
+.mini-stats{display:flex; gap:6px; flex-wrap:wrap; align-items:center}
+.mini-stats .ms{background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:5px 10px; font-size:12px; color:var(--muted); white-space:nowrap}
+.mini-stats .ms b{color:var(--ink); font-size:13.5px; margin-right:3px}
+.subhead{margin:18px 0 8px; font-size:15.5px; letter-spacing:-.01em}
+.seg-cards{display:flex; flex-direction:column; gap:10px}
+.seg-card{border:1px solid var(--line); background:var(--soft); border-radius:13px; padding:12px 14px}
+.seg-card .seg-top{display:flex; gap:8px; align-items:center; flex-wrap:wrap}
+.seg-card .seg-top b{font-size:15px}
+.seg-card p{margin:8px 0 4px; font-size:13px; color:var(--ink2)}
+.seg-card small{display:block; font-size:12px; color:var(--muted)}
+.kind-tag{display:inline-block; font-size:10.5px; font-weight:800; padding:2px 7px; border-radius:999px; border:1px solid transparent; background:var(--soft); color:var(--ink2); white-space:nowrap}
+.kind-tag.exit{background:#e6f0ff; color:#1c4f9c; border-color:#b9d1f2}
+.kind-tag.service{background:#e3f4e9; color:#17633f; border-color:#b9dfc8}
+.kind-tag.junction{background:#fff2d7; color:#7c5710; border-color:#eed298}
+.kind-tag.warn{background:#fde5e2; color:#8a2a22; border-color:#f2c0ba}
+.kind-tag.hud{background:#fff2d7; color:#7c5710; border-color:#eed298}
+.kind-tag.real{background:#f0e9ff; color:#5b2f9e; border-color:#d4c3f2}
+:root[data-theme="dark"] .seg-card{background:#152136; border-color:#263754}
+:root[data-theme="dark"] .kind-tag.exit{background:#1a2d4d; color:#9cc4ff; border-color:#2f4d7a}
+:root[data-theme="dark"] .kind-tag.service{background:#14321f; color:#8ee0ae; border-color:#255c3a}
+:root[data-theme="dark"] .kind-tag.junction,:root[data-theme="dark"] .kind-tag.hud{background:#3a2f17; color:#ffd884; border-color:#5f4a22}
+:root[data-theme="dark"] .kind-tag.warn{background:#3d1f1c; color:#ffb4a8; border-color:#6c322c}
+:root[data-theme="dark"] .kind-tag.real{background:#2a2140; color:#c9b3ff; border-color:#493a6b}
+:root[data-theme="dark"] .seg-card p{color:var(--ink2)}
+:root[data-theme="dark"] .mini-stats .ms{color:var(--muted)}
 .foot{padding:20px 0 34px; color:#55617a; font-size:12.5px}
 .foot .wrap{border-top:1px solid #dcd3c1; padding-top:14px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
 .fatal{margin:40px auto; max-width:720px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 24px; color:var(--ink)}
@@ -302,6 +328,8 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
           <button id="fitBtn" title="全览路线" aria-label="全览路线">全</button>
           <button id="locBtn" title="定位当前秒并放大" aria-label="定位当前秒">位</button>
           <button id="followBtn" title="跟随当前秒" aria-label="跟随当前秒">随</button>
+          <button id="marksBtn" class="wide active" title="显示/隐藏百米里程点" style="display:none">百米点</button>
+          <button id="signsBtn" class="wide active" title="显示/隐藏路牌与警告标记" style="display:none">路牌</button>
         </div>
         <div class="map-legend">
           <div class="row"><i class="lg-line"></i>行驶路线（矢量）</div>
@@ -366,6 +394,11 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
         <div><span>分 P 本地时间</span><b id="iPartClock" class="part-clock">—</b></div>
         <div><span>剩余里程</span><b id="iRemain">—</b></div>
         <div style="grid-column:1/-1"><span>经纬度（WGS84 / EPSG:4326）</span><b id="iCoord" class="small">—</b></div>
+        <div id="iHudCell" style="display:none"><span>HUD 里程（0.1 km）</span><b id="iHud">—</b></div>
+        <div id="iDistrictCell" style="display:none"><span>政区（HUD）</span><b id="iDistrict" class="small">—</b></div>
+        <div id="iLimitCell" style="display:none"><span>限速（HUD）</span><b id="iLimit">—</b></div>
+        <div id="iShieldCell" style="display:none"><span>路线盾牌</span><b id="iShield" class="small">—</b></div>
+        <div id="iTopCell" style="display:none; grid-column:1/-1"><span>顶部预告（HUD）</span><b id="iTop" class="small">—</b></div>
       </div>
       <div class="seg-box">
         <span class="dot" id="iSegDot"></span>
@@ -390,6 +423,18 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
       </div>
       <div class="next-hint" id="iNext">—</div>
     </aside>
+  </section>
+
+  <section class="card section" id="secSegments" style="display:none">
+    <div class="section-head">
+      <div>
+        <div class="kicker">Segments</div>
+        <h2>路线分段与关键节点</h2>
+        <p id="segSub">—</p>
+      </div>
+      <div class="mini-stats" id="segStats"></div>
+    </div>
+    <div class="seg-cards" id="segCards"></div>
   </section>
 
   <section class="card section" id="secNodes">
@@ -418,6 +463,82 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
       <span class="chip" id="evChip">—</span>
     </div>
     <div class="ev-grid" id="evGrid"></div>
+  </section>
+
+  <section class="card section" id="sec100" style="display:none">
+    <div class="section-head">
+      <div>
+        <div class="kicker">100 m Marks</div>
+        <h2>百米里程牌目录（精确到 0.1 km）</h2>
+        <p id="sub100">—</p>
+      </div>
+      <div class="mini-stats" id="stat100"></div>
+    </div>
+    <div class="table-tools">
+      <label>分段 <select id="f100seg"><option value="">全部</option></select></label>
+      <label>搜索 <input type="text" id="f100q" placeholder="如 K120+500 / 120.5"></label>
+      <label><input type="checkbox" id="f100km"> 只看整公里牌</label>
+      <span class="chip" id="f100cnt">—</span>
+    </div>
+    <div class="table-wrap"><table class="sec-table" id="t100"><thead><tr><th>#</th><th>HUD 桩号</th><th>百米位</th><th>时间</th><th>路线 km</th><th>纬度</th><th>经度</th><th>分段</th><th>地图</th></tr></thead><tbody></tbody></table></div>
+    <div class="table-tools" style="margin-top:8px"><button class="btn small" id="p100prev">◀ 上一页</button><button class="btn small" id="p100next">下一页 ▶</button><span class="chip" id="p100info">—</span></div>
+  </section>
+
+  <section class="card section" id="secExits" style="display:none">
+    <div class="section-head">
+      <div>
+        <div class="kicker">Exits &amp; Services</div>
+        <h2>里程预告 · 出口 · 服务区 · 枢纽</h2>
+        <p id="subExits">—</p>
+      </div>
+      <div class="mini-stats" id="statExits"></div>
+    </div>
+    <div class="table-wrap"><table class="sec-table" id="tExits"><thead><tr><th>#</th><th>类型</th><th>编号/名称</th><th>HUD 预告</th><th>首次出现</th><th>通过时间</th><th>HUD 桩号</th><th>坐标</th><th>OSM 节点</th><th>来源</th><th>地图</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card section" id="secSigns" style="display:none">
+    <div class="section-head">
+      <div>
+        <div class="kicker">Signs &amp; Warnings</div>
+        <h2>路牌标识与警告标识目录（实景 + HUD）</h2>
+        <p id="subSigns">—</p>
+      </div>
+      <div class="mini-stats" id="statSigns"></div>
+    </div>
+    <div class="table-tools">
+      <label>类型 <select id="fSignKind"><option value="">全部</option></select></label>
+      <label>来源 <select id="fSignSrc"><option value="">全部</option><option value="real">实景</option><option value="hud">HUD</option></select></label>
+      <label>搜索 <input type="text" id="fSignQ" placeholder="如 枫泾 / 限速 / 团雾"></label>
+      <span class="chip" id="fSignCnt">—</span>
+    </div>
+    <div class="table-wrap"><table class="sec-table" id="tSigns"><thead><tr><th>#</th><th>时间</th><th>类型</th><th>来源</th><th>标识内容</th><th>HUD 桩号</th><th>坐标</th><th>分段</th><th>地图</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="card section" id="secHud" style="display:none">
+    <div class="section-head">
+      <div>
+        <div class="kicker">HUD Overlay</div>
+        <h2>画面 HUD 叠加信息总表</h2>
+        <p id="subHud">—</p>
+      </div>
+      <div class="mini-stats" id="statHud"></div>
+    </div>
+    <div id="hudTopWrap" style="display:none">
+      <h3 class="subhead">① 顶部预告栏（盾牌 / 出口 / 服务区 / 里程）</h3>
+      <div class="table-wrap" style="max-height:420px"><table class="sec-table" id="tTop"><thead><tr><th>#</th><th>时间</th><th>HUD 里程</th><th>盾牌</th><th>出口预告</th><th>服务区</th><th>桥梁/节点</th></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div id="hudRegWrap" style="display:none">
+      <h3 class="subhead">② 政区（HUD 右上角）</h3>
+      <div class="table-wrap" style="max-height:360px"><table class="sec-table" id="tReg"><thead><tr><th>#</th><th>时间</th><th>政区</th><th>HUD 里程</th><th>坐标</th></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div id="hudLimWrap" style="display:none">
+      <h3 class="subhead">③ 限速变化（最高/最低限速牌）</h3>
+      <div class="table-wrap" style="max-height:360px"><table class="sec-table" id="tLim"><thead><tr><th>#</th><th>时间</th><th>限速牌</th><th>HUD 里程</th><th>坐标</th></tr></thead><tbody></tbody></table></div>
+    </div>
+    <div id="hudObjWrap" style="display:none">
+      <h3 class="subhead">④ 沿途桥梁 / 通道 / 立交与警告提示（HUD 右侧栏）</h3>
+      <div class="table-wrap" style="max-height:420px"><table class="sec-table" id="tObj"><thead><tr><th>#</th><th>时间</th><th>类型</th><th>内容</th><th>HUD 里程</th><th>坐标</th></tr></thead><tbody></tbody></table></div>
+    </div>
   </section>
 
   <section class="card section" id="secMethod">
@@ -461,7 +582,7 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
     </div>
     <div class="table-wrap" id="tableWrap">
       <table class="sec-table">
-        <thead><tr><th>时间</th><th>路线里程</th><th>分 P 本地</th><th>剩余</th><th>纬度</th><th>经度</th><th>估算车速</th><th>路段</th><th>画面 / 插值说明</th><th>置信度</th></tr></thead>
+        <thead><tr><th>时间</th><th>路线里程</th><th class="col-hud" style="display:none">HUD 里程</th><th class="col-district" style="display:none">政区（HUD）</th><th class="col-limit" style="display:none">限速（HUD）</th><th class="col-top" style="display:none">顶部预告（HUD）</th><th>分 P 本地</th><th>剩余</th><th>纬度</th><th>经度</th><th>估算车速</th><th>路段</th><th>画面 / 插值说明</th><th>置信度</th></tr></thead>
         <tbody id="secBody"></tbody>
       </table>
     </div>
@@ -503,6 +624,22 @@ const N = SEC.s.length;
 const DUR = Math.max(0, Math.round(D.dur != null ? D.dur : N - 1));
 const TOTAL = R.s && R.s.length ? R.s[R.s.length-1] : 0;
 const VWARN = (META.speed_warn_kmh != null ? +META.speed_warn_kmh : (QC.speed_limit_kmh != null ? +QC.speed_limit_kmh : 90));
+/* 扩展数据（HUD 逐帧复原输出可选携带；缺省时相关区块自动隐藏） */
+const MARKS100 = Array.isArray(D.marks100) ? D.marks100 : [];
+const SIGNS = Array.isArray(D.signs) ? D.signs : [];
+const EXITS = Array.isArray(D.exits) ? D.exits : [];
+const HUDTOP = Array.isArray(D.hudTop) ? D.hudTop : [];
+const REGIONS = Array.isArray(D.regions) ? D.regions : [];
+const LIMITS = Array.isArray(D.limits) ? D.limits : [];
+const OBJECTS = Array.isArray(D.objects) ? D.objects : [];
+const HUD_HAS = {
+  hud: Array.isArray(SEC.hud) && SEC.hud.some(x=>x!=null),
+  district: Array.isArray(SEC.district) && SEC.district.some(x=>x!=null && x!==''),
+  limit: Array.isArray(SEC.limit) && SEC.limit.some(x=>x!=null && x!==''),
+  shield: Array.isArray(SEC.shield) && SEC.shield.some(x=>x!=null && x!==''),
+  top: Array.isArray(SEC.top) && SEC.top.some(x=>x!=null && x!==''),
+};
+if(META.title) document.title = META.title + ' · 逐秒位置复原';
 
 /* ---------- helpers ---------- */
 const $ = (id)=>document.getElementById(id);
@@ -512,6 +649,7 @@ function mmss(t){ t=Math.max(0,Math.round(t)); return pad2(Math.floor(t/60))+':'
 function fmt(t){ return mmss(clamp(t,0,DUR)); }
 function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function escXml(s){ return esc(s).replace(/'/g,'&apos;'); }
+function fmtHud(h){ if(h==null || isNaN(+h)) return '—'; const km=Math.floor(+h+1e-6); const m=Math.round((+h-km)*1000); return 'K'+km+'+'+String(m).padStart(3,'0'); }
 const confLabel = ['较低','中','高'];
 
 function partInfo(t){
@@ -545,17 +683,23 @@ function srcBadge(s){
   $('hTitle').innerHTML = esc(META.title || META.bvid || '行车路线') + '<span>逐秒行车位置复原</span>';
   $('hSub').innerHTML = '路线判定：<b>' + (SEG.map(s=>esc(s.short||s.name)).join(' → ') || '—') + '</b> · 路线引擎 ' + esc(META.route_engine || '—') + ' · 坐标系 ' + esc(META.crs || 'EPSG:4326');
   $('hChain').innerHTML = SEG.map((s,i)=>'<span class="node'+(i===0||i===SEG.length-1?' hot':'')+'">'+esc(s.short||s.name)+'</span>'+(i<SEG.length-1?'<span class="arr">→</span>':'')).join('');
-  $('hStats').innerHTML = [
+  const stats = [
     '<div class="stat"><b>'+N.toLocaleString()+'</b><span>逐秒位置（0–'+DUR+' s）</span></div>',
     '<div class="stat"><b>≈ '+TOTAL.toFixed(2)+' km</b><span>路线累计里程</span></div>',
     '<div class="stat"><b>'+SEG.length+' 段</b><span>路段 / 互通 / 桥隧</span></div>',
     '<div class="stat"><b>'+fmt(DUR)+'</b><span>'+esc(partTxt)+'</span></div>',
-  ].join('');
+  ];
+  if(MARKS100.length) stats.push('<div class="stat"><b>'+MARKS100.length.toLocaleString()+'</b><span>百米里程点（0.1 km）</span></div>');
+  if(SIGNS.length) stats.push('<div class="stat"><b>'+SIGNS.length.toLocaleString()+'</b><span>路牌 / 警告 / 标识</span></div>');
+  if(EXITS.length) stats.push('<div class="stat"><b>'+EXITS.length.toLocaleString()+'</b><span>出口 · 服务区 · 枢纽</span></div>');
+  if(EV.length) stats.push('<div class="stat"><b>'+EV.length.toLocaleString()+'</b><span>关键事件</span></div>');
+  $('hStats').innerHTML = stats.join('');
   $('mapChips').innerHTML = '<span class="chip strong">'+esc(SEG.length ? (SEG[0].short+' → '+SEG[SEG.length-1].short) : (META.title||'路线'))+'</span>' +
     '<span class="chip" id="bmChip">底图：高德矢量</span>' +
     '<span class="chip">路线 '+esc(META.route_engine||'osm')+'</span>';
   $('vWarnTxt').textContent = VWARN;
-  $('vHint').innerHTML = '峰值 <b>'+Math.max.apply(null, SEC.v).toFixed(0)+'</b> km/h · 尖峰 <b>'+(QC.speed_spike_count!=null?QC.speed_spike_count:SEC.v.filter(x=>x>VWARN).length)+'</b> 秒';
+  const _vmax = Math.max.apply(null, SEC.v.map(x=>x==null?0:x)) || 0;
+  $('vHint').innerHTML = '峰值 <b>'+_vmax.toFixed(0)+'</b> km/h · 尖峰 <b>'+(QC.speed_spike_count!=null?QC.speed_spike_count:SEC.v.filter(x=>x>VWARN).length)+'</b> 秒';
   $('toEndBtn').textContent = '终点 ' + fmt(DUR);
 })();
 
@@ -638,6 +782,18 @@ const RY_GCJ=R.lat.map((la,i)=>{ const g=wgs84ToGcj02(la,R.lon[i]); return proje
 const CS_WGS = SEC.lat.map((la,i)=>project(la,SEC.lon[i]));
 const CS_GCJ = SEC.lat.map((la,i)=>{ const g=wgs84ToGcj02(la,SEC.lon[i]); return project(g.lat,g.lon); });
 const RS=R.s;
+/* 扩展目录的投影缓存（同时缓存 WGS 与 GCJ，切换底图无需重算） */
+function _extProj(list){
+  return list.map(it=>{
+    if(!it || it.lat==null || it.lon==null) return null;
+    const w=project(it.lat,it.lon);
+    const g=wgs84ToGcj02(it.lat,it.lon);
+    const pg=project(g.lat,g.lon);
+    return {wx:w.x, wy:w.y, gx:pg.x, gy:pg.y};
+  });
+}
+const MARKS100_PROJ = _extProj(MARKS100);
+const SIGNS_PROJ = _extProj(SIGNS);
 
 const HAS_OFFLINE_VEC = Object.keys(TILES).length > 0;
 const HAS_OFFLINE_SAT = Object.keys(TILES_SAT).length > 0;
@@ -651,6 +807,7 @@ function safeSetLS(k,v){ try{ localStorage.setItem(k,v); }catch(_){} }
 let theme = safeGetLS('bdg_theme') || TILES_META.default_theme || 'light';
 if(theme !== 'dark' && theme !== 'light') theme = 'light';
 let showSatLabel = true;
+let show100 = true, showSigns = true;
 let mapMode = safeGetLS('bdg_basemap') || TILES_META.default_basemap || 'auto';
 if(mapMode === 'auto'){
   mapMode = HAS_OFFLINE ? 'offline' : 'amap_vec';
@@ -670,7 +827,14 @@ let vw=900, vh=620, dpr=1;
 let view={cx:0, cy:0, s:0.12};
 let follow=true, cur=0, curFloat=0, playing=false, playRate=1, rafId=null, lastFrame=0;
 let userMoved=false, dragging=false, dragMoved=0, lastPX=0, lastPY=0;
-const minScale=0.04, maxScale=8.0;
+const minScale=0.002, maxScale=8.0;
+
+(function appendLegendExt(){
+  const lg=document.querySelector('.map-legend');
+  if(!lg) return;
+  if(MARKS100.length) lg.insertAdjacentHTML('beforeend','<div class="row"><i class="lg-dot" style="background:#1d6fe0;border-color:#fff"></i>百米里程点（Kxx+x00）</div>');
+  if(SIGNS.length) lg.insertAdjacentHTML('beforeend','<div class="row"><i class="lg-dot" style="background:#35d07f;border-color:#fff"></i>实景路牌 / 标识</div><div class="row"><i class="lg-dot red"></i>警告 / 限速</div>');
+})();
 
 const TState={};
 const ONLINE_TState={};
@@ -975,6 +1139,38 @@ function drawMap(){
   ctx.strokeStyle = isLightMap ? '#0082c8' : '#34dcff';
   ctx.lineWidth = Math.max(2.2,lw-1.1); ctx.stroke();
 
+  // 百米里程点（扩展数据：marks100）
+  if(MARKS100.length && show100 && view.s >= 0.035){
+    for(let i=0;i<MARKS100.length;i++){
+      const pr=MARKS100_PROJ[i]; if(!pr) continue;
+      const x=((gcjActive?pr.gx:pr.wx)-view.cx)*view.s+vw/2;
+      const y=((gcjActive?pr.gy:pr.wy)-view.cy)*view.s+vh/2;
+      if(x<-8||x>vw+8||y<-8||y>vh+8) continue;
+      const m=MARKS100[i];
+      const whole = m.whole!=null ? !!m.whole : (m.hud!=null && Math.round(m.hud*10)%10===0);
+      ctx.beginPath(); ctx.arc(x,y, whole?2.8:1.5, 0, Math.PI*2);
+      ctx.fillStyle = whole ? '#1d6fe0' : 'rgba(29,111,224,.55)'; ctx.fill();
+      if(whole && view.s>=0.16 && m.hud!=null){
+        ctx.font='600 10px "Noto Sans SC","PingFang SC",sans-serif';
+        ctx.fillStyle = isLightMap ? 'rgba(10,30,60,.86)' : 'rgba(210,228,250,.9)';
+        ctx.fillText(fmtHud(m.hud).replace(/\+000$/,''), x+4, y-4);
+      }
+    }
+  }
+  // 路牌 / 警告标记（扩展数据：signs）
+  if(SIGNS.length && showSigns){
+    for(let i=0;i<SIGNS.length;i++){
+      const pr=SIGNS_PROJ[i]; if(!pr) continue;
+      const x=((gcjActive?pr.gx:pr.wx)-view.cx)*view.s+vw/2;
+      const y=((gcjActive?pr.gy:pr.wy)-view.cy)*view.s+vh/2;
+      if(x<-10||x>vw+10||y<-10||y>vh+10) continue;
+      const s=SIGNS[i];
+      ctx.beginPath(); ctx.arc(x,y, s.src==='hud'?3.0:3.4, 0, Math.PI*2);
+      ctx.fillStyle = (s.kind==='warning'||s.kind==='limit') ? '#ff524a' : (s.src==='hud' ? '#f3b63a' : '#35d07f');
+      ctx.fill(); ctx.lineWidth=1.4; ctx.strokeStyle='#fff'; ctx.stroke();
+    }
+  }
+
   ctx.font='600 12px "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif';
   ctx.textBaseline='middle';
   for(const m of markers){
@@ -1070,7 +1266,7 @@ canvas.addEventListener('pointerleave',()=>{ $('mapTip').style.display='none'; }
 $('zoomIn').onclick=()=>zoomAt(vw/2,vh/2,1.35);
 $('zoomOut').onclick=()=>zoomAt(vw/2,vh/2,1/1.35);
 $('fitBtn').onclick=()=>{ fitView(); };
-$('locBtn').onclick=()=>{ if(view.s<0.85) view.s=0.9; follow=true; $('followBtn').classList.add('active');
+$('locBtn').onclick=()=>{ if(view.s<0.85) view.s=0.9; follow=true; $('followBtn').classList.add('active'); centerOnCurrent(); };
 if($('themeBtn')){
   $('themeBtn').onclick=()=>{ theme = (theme === 'dark' ? 'light' : 'dark'); safeSetLS('bdg_theme', theme); applyThemeUI(); };
 }
@@ -1080,8 +1276,16 @@ document.querySelectorAll('#bmBar button[data-bm]').forEach(b=>{
 if($('satLblBtn')){
   $('satLblBtn').onclick=()=>{ showSatLabel=!showSatLabel; updateBasemapUI(); scheduleDraw(); };
 }
+if($('marksBtn') && MARKS100.length){
+  $('marksBtn').style.display='inline-block';
+  $('marksBtn').onclick=()=>{ show100=!show100; $('marksBtn').classList.toggle('active',show100); scheduleDraw(); };
+}
+if($('signsBtn') && SIGNS.length){
+  $('signsBtn').style.display='inline-block';
+  $('signsBtn').onclick=()=>{ showSigns=!showSigns; $('signsBtn').classList.toggle('active',showSigns); scheduleDraw(); };
+}
 applyThemeUI();
-updateBasemapUI(); centerOnCurrent(); };
+updateBasemapUI();
 $('followBtn').onclick=()=>{ follow=!follow; $('followBtn').classList.toggle('active',follow); if(follow && view.s>=0.42) centerOnCurrent(); };
 $('followBtn').classList.add('active');
 
@@ -1090,7 +1294,7 @@ new ResizeObserver(()=>{ const first=(view.cx===0 && view.cy===0); resizeCanvas(
 /* ---------- v(t) 速度-时间曲线 ---------- */
 const vWrapEl=$('vWrap'), vCanvas=$('vChart'), vctx=vCanvas.getContext('2d');
 let vw2=600, vh2=128, vdpr=1;
-const VMAX = Math.max(60, Math.ceil(Math.max.apply(null, SEC.v)*1.08/10)*10);
+const VMAX = Math.max(60, Math.ceil((Math.max.apply(null, SEC.v.map(x=>x==null?0:x))||0)*1.08/10)*10);
 const VSTEP = Math.max(1, Math.ceil(N/1500));
 function vX(t){ return 36 + (clamp(t,0,DUR)/Math.max(1,DUR))*(vw2-46); }
 function vY(v){ return vh2-20 - (clamp(v,0,VMAX)/VMAX)*(vh2-34); }
@@ -1160,7 +1364,8 @@ vCanvas.addEventListener('click',(e)=>{ seek(vTFromX(e.offsetX)); });
 vCanvas.addEventListener('mousemove',(e)=>{
   const t=vTFromX(e.offsetX);
   const tip=$('vTip');
-  tip.innerHTML=fmt(t)+' · <b>'+Math.round(SEC.v[t])+' km/h</b>'+(SEC.v[t]>VWARN?' · <span style="color:#ffb4a8">超过 '+VWARN+' km/h</span>':'')+'<br><span style="color:#9fd9ff">点击跳转到该秒</span>';
+  const vv=SEC.v[t];
+  tip.innerHTML=fmt(t)+' · <b>'+(vv==null?'—':Math.round(vv)+' km/h')+'</b>'+((vv!=null&&vv>VWARN)?' · <span style="color:#ffb4a8">超过 '+VWARN+' km/h</span>':'')+'<br><span style="color:#9fd9ff">点击跳转到该秒</span>';
   tip.style.display='block';
   tip.style.left=Math.min(vw2-170, Math.max(6, e.offsetX+10))+'px';
   tip.style.top=Math.max(2, e.offsetY-44)+'px';
@@ -1183,11 +1388,17 @@ function updateInfo(){
   if(ne.ev && ne.d<=4){ title=ne.ev.title; desc=ne.ev.desc||''; }
   else { title=sg.short||sg.name; desc=sg.desc||''; }
   $('iEventTitle').textContent=title; $('iEventDesc').textContent=desc;
-  $('iSpeed').textContent=Math.round(SEC.v[t])+' km/h';
+  const vNow=SEC.v[t];
+  $('iSpeed').textContent = vNow==null ? '—' : (Math.round(vNow)+' km/h');
   $('iKm').textContent = 'K'+s.toFixed(2)+' km';
   $('iPartClock').textContent = partClock(t);
   $('iRemain').textContent = Math.max(0, TOTAL - s).toFixed(2)+' km';
   $('iCoord').innerHTML = SEC.lat[t].toFixed(5)+'°N<br>'+SEC.lon[t].toFixed(5)+'°E';
+  if(HUD_HAS.hud){ $('iHudCell').style.display=''; $('iHud').textContent = SEC.hud[t]==null?'—':fmtHud(SEC.hud[t]); }
+  if(HUD_HAS.district){ $('iDistrictCell').style.display=''; $('iDistrict').textContent = SEC.district[t]||'—'; }
+  if(HUD_HAS.limit){ $('iLimitCell').style.display=''; $('iLimit').textContent = SEC.limit[t]||'—'; }
+  if(HUD_HAS.shield){ $('iShieldCell').style.display=''; $('iShield').textContent = SEC.shield[t]||'—'; }
+  if(HUD_HAS.top){ $('iTopCell').style.display=''; $('iTop').textContent = SEC.top[t]||'—'; }
   $('iSeg').textContent=sg.name||'—'; $('iSegDesc').textContent=sg.desc||''; segDot.style.background=sg.color;
   const nx=nextEvent(t);
   $('iNext').innerHTML = nx ? ('下一地标：<b>'+fmt(nx.t)+' · '+esc(nx.title)+'</b>') : ('已到终点（'+fmt(DUR)+'）；共 '+N.toLocaleString()+' 秒已全部复原。');
@@ -1353,11 +1564,175 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
     const img=document.createElement('img'); img.src='data:image/jpeg;base64,'+EVIMG[c.img]; img.alt=c.title||''; img.loading='lazy'; btn.appendChild(img);
     btn.onclick=()=>{ seek(c.t); window.scrollTo({top:0,behavior:'smooth'}); };
     const st=document.createElement('span'); st.className='stamp'; st.textContent=fmt(c.t);
-    const pt=document.createElement('span'); pt.className='part'+(partInfo(c.t)&&partInfo(c.t).p>1?' p2':''); pt.textContent=partClock(c.t);
+    const pi=partInfo(c.t);
+    const pt=document.createElement('span'); pt.className='part'+(pi&&pi.p>1?' p2':''); pt.textContent = pi ? partClock(c.t) : (c.tag || '关键帧');
     fig.appendChild(btn); fig.appendChild(st); fig.appendChild(pt);
     const cap=document.createElement('figcaption'); cap.innerHTML='<b>'+esc(c.title||'')+'</b>'+esc(c.desc||c.cap||''); fig.appendChild(cap);
     grid.appendChild(fig);
   });
+})();
+
+/* ---------- 路线分段与关键节点（segdefs / events） ---------- */
+(function buildSegments(){
+  if(!SEG.length){ $('secSegments').style.display='none'; return; }
+  $('secSegments').style.display='';
+  const box=$('segCards');
+  $('segSub').textContent = '按分段定义展示起止时间、HUD 桩号区间、路线里程与说明；关键节点来自事件表。';
+  $('segStats').innerHTML = '<div class="ms"><b>'+SEG.length+'</b> 段</div><div class="ms"><b>'+TOTAL.toFixed(1)+'</b> km</div>';
+  box.innerHTML = SEG.map((sg,i)=>{
+    let t0=sg.t0, t1=sg.t1;
+    if(t0==null || t1==null){
+      const ts=[]; for(let t=0;t<N;t++){ if(SEC.seg[t]===i) ts.push(t); }
+      if(ts.length){ if(t0==null) t0=ts[0]; if(t1==null) t1=ts[ts.length-1]; }
+    }
+    const km0 = sg.km0!=null ? sg.km0 : (sg.lo!=null ? sg.lo : null);
+    const km1 = sg.km1!=null ? sg.km1 : (sg.hi!=null ? sg.hi : null);
+    const evs = EV.filter(e=> t0!=null && t1!=null && e.t>=t0-0.5 && e.t<=t1+0.5 && e.kind!=='info');
+    const chips = [
+      (t0!=null && t1!=null) ? '<span class="chip">'+fmt(t0)+'–'+fmt(t1)+'</span>' : '',
+      (sg.hud0 || sg.hud1) ? '<span class="chip">HUD '+esc(sg.hud0||'—')+'–'+esc(sg.hud1||'—')+'</span>' : '',
+      (km0!=null && km1!=null) ? '<span class="chip">路线 '+Number(km0).toFixed(1)+'–'+Number(km1).toFixed(1)+' km</span>' : '',
+      sg.shield ? '<span class="chip">'+esc(sg.shield)+'</span>' : '',
+      t0!=null ? '<button class="btn small seg-go" type="button" data-t="'+t0+'">跳转</button>' : '',
+    ].filter(Boolean).join('');
+    const keyNodes = evs.slice(0,8).map(e=>fmt(e.t)+' '+e.title).join('；') || '—';
+    return '<div class="seg-card"><div class="seg-top"><span style="width:12px;height:12px;border-radius:50%;display:inline-block;background:'+esc(sg.color||'#888')+'"></span><b>'+esc(sg.name||sg.short||'')+'</b>'+chips+'</div>'
+      + (sg.desc ? '<p>'+esc(sg.desc)+'</p>' : '')
+      + '<small>关键节点：'+esc(keyNodes)+'</small></div>';
+  }).join('');
+  box.addEventListener('click',(e)=>{ const b=e.target.closest('.seg-go'); if(b && b.dataset.t!=null) seek(+b.dataset.t); });
+})();
+
+/* ---------- 百米里程牌目录（marks100） ---------- */
+(function buildMarks100(){
+  if(!MARKS100.length){ $('sec100').style.display='none'; return; }
+  $('sec100').style.display='';
+  const tb=document.querySelector('#t100 tbody');
+  const segSel=$('f100seg');
+  SEG.forEach((sg,i)=>{ const o=document.createElement('option'); o.value=i; o.textContent=sg.short||sg.name; segSel.appendChild(o); });
+  $('sub100').innerHTML = '依据 HUD 里程角标（0.1 km）逐帧记录每一个百米刻度，并按路线线形换算为实地坐标。共 <b id="cnt100">'+MARKS100.length.toLocaleString()+'</b> 个百米点。';
+  const kmCount = MARKS100.filter(m=>(m.whole!=null ? !!m.whole : (m.hud!=null && Math.round(m.hud*10)%10===0))).length;
+  $('stat100').innerHTML = '<div class="ms"><b>'+MARKS100.length.toLocaleString()+'</b> 个百米点</div><div class="ms"><b>'+kmCount.toLocaleString()+'</b> 个整公里牌</div><div class="ms"><b>0.1 km</b> 分辨率</div>';
+  let page=0; const PAGE=300; let lastRows=[];
+  function markLabel(m){
+    if(m.label) return m.label;
+    if(m.hud==null) return '—';
+    const km=Math.floor(+m.hud+1e-6), hm=Math.round((+m.hud-km)*10);
+    return (m.shield?m.shield+' ':'')+'K'+km+'+'+String(hm*100).padStart(3,'0');
+  }
+  function render(){
+    const q=$('f100q').value.trim().toLowerCase();
+    const sg=$('f100seg').value;
+    const onlyKm=$('f100km').checked;
+    const rows=[];
+    for(const m of MARKS100){
+      if(sg!=='' && m.seg!=null && m.seg!==+sg) continue;
+      const whole = m.whole!=null ? !!m.whole : (m.hud!=null && Math.round(m.hud*10)%10===0);
+      if(onlyKm && !whole) continue;
+      if(q && !((markLabel(m)+' '+String(m.hud)).toLowerCase().includes(q))) continue;
+      rows.push(m);
+    }
+    lastRows=rows;
+    const pages=Math.max(1, Math.ceil(rows.length/PAGE));
+    if(page>=pages) page=pages-1;
+    const slice=rows.slice(page*PAGE,(page+1)*PAGE);
+    $('f100cnt').textContent='筛选 '+rows.length+' / '+MARKS100.length;
+    $('p100info').textContent='第 '+(page+1)+' / '+pages+' 页（每页 '+PAGE+' 行）';
+    tb.innerHTML=slice.map((m,idx)=>{
+      const whole = m.whole!=null ? !!m.whole : (m.hud!=null && Math.round(m.hud*10)%10===0);
+      const km = m.km!=null ? m.km : (m.s!=null ? m.s : null);
+      const la=m.lat, lo=m.lon;
+      const seg = (m.seg!=null && SEG[m.seg]) ? SEG[m.seg] : null;
+      const posTxt = m.hud==null ? '—' : (whole ? '整公里' : (Math.round((m.hud-Math.floor(m.hud))*10)*100)+' m');
+      return '<tr'+(m.t!=null?(' data-t="'+m.t+'"'):'')+'><td>'+(page*PAGE+idx+1)+'</td><td><b>'+esc(markLabel(m))+'</b></td><td>'+posTxt+'</td><td>'+(m.t!=null?fmt(m.t):'—')+'</td><td>'+(km!=null?Number(km).toFixed(2):'—')+'</td><td>'+(la!=null?Number(la).toFixed(5):'—')+'</td><td>'+(lo!=null?Number(lo).toFixed(5):'—')+'</td><td>'+(seg?'<span class="seg-pill"><i style="background:'+esc(seg.color)+'"></i>'+esc(seg.short||seg.name)+'</span>':'—')+'</td><td>'+((la!=null&&lo!=null)?'<a href="https://www.openstreetmap.org/?mlat='+Number(la).toFixed(6)+'&mlon='+Number(lo).toFixed(6)+'#map=16/'+Number(la).toFixed(5)+'/'+Number(lo).toFixed(5)+'" target="_blank" rel="noopener">OSM</a>':'—')+'</td></tr>';
+    }).join('');
+  }
+  segSel.onchange=()=>{ page=0; render(); };
+  $('f100q').oninput=()=>{ page=0; render(); };
+  $('f100km').onchange=()=>{ page=0; render(); };
+  $('p100prev').onclick=()=>{ if(page>0){ page--; render(); } };
+  $('p100next').onclick=()=>{ if((page+1)*PAGE < lastRows.length){ page++; render(); } };
+  tb.addEventListener('click',(e)=>{ if(e.target.closest('a')) return; const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
+  render();
+})();
+
+/* ---------- 里程预告 · 出口 · 服务区 · 枢纽（exits） ---------- */
+(function buildExits(){
+  if(!EXITS.length){ $('secExits').style.display='none'; return; }
+  $('secExits').style.display='';
+  const tb=document.querySelector('#tExits tbody');
+  $('subExits').textContent = 'HUD 顶部预告栏逐条整理：出口/服务区/枢纽编号、名称、预告距离、出现与通过时间，并挂接 OSM 节点坐标。';
+  $('statExits').innerHTML = '<div class="ms"><b>'+EXITS.length+'</b> 条</div>';
+  const kindCls = k => (k==='service' ? 'service' : (k==='junction' ? 'junction' : 'exit'));
+  tb.innerHTML = EXITS.map((x,i)=>{
+    const la=x.lat, lo=x.lon;
+    return '<tr'+(x.t0!=null?(' data-t="'+x.t0+'"'):'')+'><td>'+(i+1)+'</td><td><span class="kind-tag '+kindCls(x.kind)+'">'+esc(x.kindLabel||x.kind||'—')+'</span></td><td><b>'+esc(x.title||x.name||'—')+'</b></td><td>'+esc(x.distText||'—')+'</td><td>'+(x.t0!=null?fmt(x.t0):'—')+'</td><td>'+(x.t1!=null?fmt(x.t1):'—')+'</td><td>'+esc(x.hudLabel||fmtHud(x.hud))+'</td><td>'+((la!=null&&lo!=null)?Number(la).toFixed(5)+', '+Number(lo).toFixed(5):'—')+'</td><td class="note">'+esc(x.osm||'—')+'</td><td>'+esc(x.src==='real'?'实景 + HUD':'HUD')+'</td><td>'+((la!=null&&lo!=null)?'<a href="https://www.openstreetmap.org/?mlat='+Number(la).toFixed(6)+'&mlon='+Number(lo).toFixed(6)+'#map=15/'+Number(la).toFixed(5)+'/'+Number(lo).toFixed(5)+'" target="_blank" rel="noopener">OSM</a>':'—')+'</td></tr>';
+  }).join('');
+  tb.addEventListener('click',(e)=>{ if(e.target.closest('a')) return; const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
+})();
+
+/* ---------- 路牌标识与警告标识目录（signs） ---------- */
+(function buildSigns(){
+  if(!SIGNS.length){ $('secSigns').style.display='none'; return; }
+  $('secSigns').style.display='';
+  const tb=document.querySelector('#tSigns tbody');
+  const kinds=[...new Set(SIGNS.map(s=>s.kindLabel||s.kind).filter(Boolean))];
+  const sel=$('fSignKind');
+  kinds.forEach(k=>{ const o=document.createElement('option'); o.value=k; o.textContent=k; sel.appendChild(o); });
+  $('subSigns').textContent = '逐帧识别画面中的实景路牌与 HUD 警告条，每条标注时间、桩号、坐标、来源与原文；点击行可跳转地图。';
+  const realN=SIGNS.filter(s=>s.src==='real').length, hudN=SIGNS.filter(s=>s.src==='hud').length;
+  $('statSigns').innerHTML = '<div class="ms"><b>'+SIGNS.length+'</b> 条</div><div class="ms"><b>'+realN+'</b> 实景</div><div class="ms"><b>'+hudN+'</b> HUD</div>';
+  function render(){
+    const q=$('fSignQ').value.trim().toLowerCase();
+    const k=$('fSignKind').value, src=$('fSignSrc').value;
+    const rows=SIGNS.filter(s=>(!k||(s.kindLabel||s.kind)===k)&&(!src||s.src===src)&&(!q||String(s.text||'').toLowerCase().includes(q)||String(s.kindLabel||'').toLowerCase().includes(q)));
+    $('fSignCnt').textContent='显示 '+rows.length+' / '+SIGNS.length;
+    tb.innerHTML = rows.map((s,idx)=>{
+      const la=s.lat, lo=s.lon;
+      const seg = (s.seg!=null && SEG[s.seg]) ? SEG[s.seg] : null;
+      const warn = s.kind==='warning' || s.kind==='limit';
+      return '<tr'+(s.t!=null?(' data-t="'+s.t+'"'):'')+'><td>'+(idx+1)+'</td><td>'+(s.t!=null?fmt(s.t):'—')+'</td><td><span class="kind-tag '+(warn?'warn':'')+'">'+esc(s.kindLabel||s.kind||'—')+'</span></td><td><span class="kind-tag '+(s.src==='hud'?'hud':'real')+'">'+esc(s.src==='hud'?'HUD':'实景')+'</span></td><td class="note">'+esc(s.text||'')+'</td><td>'+esc(s.hudLabel||fmtHud(s.hud))+'</td><td>'+((la!=null&&lo!=null)?Number(la).toFixed(5)+', '+Number(lo).toFixed(5):'—')+'</td><td>'+(seg?'<span class="seg-pill"><i style="background:'+esc(seg.color)+'"></i>'+esc(seg.short||seg.name)+'</span>':'—')+'</td><td>'+((la!=null&&lo!=null)?'<a href="https://www.openstreetmap.org/?mlat='+Number(la).toFixed(6)+'&mlon='+Number(lo).toFixed(6)+'#map=15/'+Number(la).toFixed(5)+'/'+Number(lo).toFixed(5)+'" target="_blank" rel="noopener">OSM</a>':'—')+'</td></tr>';
+    }).join('');
+  }
+  sel.onchange=render; $('fSignSrc').onchange=render; $('fSignQ').oninput=render;
+  tb.addEventListener('click',(e)=>{ if(e.target.closest('a')) return; const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
+  render();
+})();
+
+/* ---------- 画面 HUD 叠加信息总表（hudTop / regions / limits / objects） ---------- */
+(function buildHudTables(){
+  if(!(HUDTOP.length || REGIONS.length || LIMITS.length || OBJECTS.length)){ $('secHud').style.display='none'; return; }
+  $('secHud').style.display='';
+  $('subHud').textContent = '逐项保留画面 HUD 原始读数（顶部预告 / 政区 / 限速 / 沿途提示），与实景/OSM 信息分开标注。';
+  $('statHud').innerHTML =
+    '<div class="ms"><b>'+HUDTOP.length+'</b> 个预告状态</div>'+
+    '<div class="ms"><b>'+REGIONS.length+'</b> 次政区</div>'+
+    '<div class="ms"><b>'+LIMITS.length+'</b> 次限速变化</div>'+
+    '<div class="ms"><b>'+OBJECTS.length+'</b> 条沿途提示</div>';
+  if(HUDTOP.length){
+    $('hudTopWrap').style.display='';
+    const tb=document.querySelector('#tTop tbody');
+    tb.innerHTML=HUDTOP.map((h,i)=>'<tr'+(h.t0!=null?(' data-t="'+h.t0+'"'):'')+'><td>'+(i+1)+'</td><td>'+(h.t0!=null?fmt(h.t0):'—')+'–'+(h.t1!=null?fmt(h.t1):'—')+'</td><td>'+esc(h.hudLabel||fmtHud(h.hud))+'</td><td>'+esc(h.shields||'—')+'</td><td class="note">'+esc(h.exits||'—')+'</td><td class="note">'+esc(h.services||'—')+'</td><td class="note">'+esc(h.bridge||'—')+'</td></tr>').join('');
+    tb.addEventListener('click',(e)=>{ const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
+  }
+  if(REGIONS.length){
+    $('hudRegWrap').style.display='';
+    const tb=document.querySelector('#tReg tbody');
+    tb.innerHTML=REGIONS.map((r,i)=>'<tr'+(r.t!=null?(' data-t="'+r.t+'"'):'')+'><td>'+(i+1)+'</td><td>'+(r.t!=null?fmt(r.t):'—')+'</td><td><b>'+esc(r.name||'—')+'</b></td><td>'+esc(r.hudLabel||fmtHud(r.hud))+'</td><td>'+((r.lat!=null&&r.lon!=null)?Number(r.lat).toFixed(5)+', '+Number(r.lon).toFixed(5):'—')+'</td></tr>').join('');
+    tb.addEventListener('click',(e)=>{ const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
+  }
+  if(LIMITS.length){
+    $('hudLimWrap').style.display='';
+    const tb=document.querySelector('#tLim tbody');
+    tb.innerHTML=LIMITS.map((r,i)=>'<tr'+(r.t!=null?(' data-t="'+r.t+'"'):'')+'><td>'+(i+1)+'</td><td>'+(r.t!=null?fmt(r.t):'—')+'</td><td><b>'+esc(r.text||'—')+'</b></td><td>'+esc(r.hudLabel||fmtHud(r.hud))+'</td><td>'+((r.lat!=null&&r.lon!=null)?Number(r.lat).toFixed(5)+', '+Number(r.lon).toFixed(5):'—')+'</td></tr>').join('');
+    tb.addEventListener('click',(e)=>{ const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
+  }
+  if(OBJECTS.length){
+    $('hudObjWrap').style.display='';
+    const tb=document.querySelector('#tObj tbody');
+    tb.innerHTML=OBJECTS.map((r,i)=>'<tr'+(r.t0!=null?(' data-t="'+r.t0+'"'):'')+'><td>'+(i+1)+'</td><td>'+(r.t0!=null?fmt(r.t0):'—')+'–'+(r.t1!=null?fmt(r.t1):'—')+'</td><td><span class="kind-tag '+(r.kind==='warning'?'warn':'')+'">'+esc(r.kindLabel||r.kind||'—')+'</span></td><td class="note">'+esc(r.text||'')+'</td><td>'+esc(r.hudLabel||fmtHud(r.hud))+'</td><td>'+((r.lat!=null&&r.lon!=null)?Number(r.lat).toFixed(5)+', '+Number(r.lon).toFixed(5):'—')+'</td></tr>').join('');
+    tb.addEventListener('click',(e)=>{ const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
+  }
 })();
 
 /* ---------- method & QC（全部由 dataset 自动生成） ---------- */
@@ -1368,8 +1743,9 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
   const conf = QC.conf_distribution || (function(){ const c={high:0,mid:0,low:0}; SEC.conf.forEach(x=>{ if(x===2)c.high++; else if(x===1)c.mid++; else c.low++; }); return c; })();
   const sb = QC.source_breakdown || {};
   const spikes = QC.speed_spike_count!=null ? QC.speed_spike_count : SEC.v.filter(x=>x>VWARN).length;
-  const maxV = QC.max_speed_kmh!=null ? QC.max_speed_kmh : Math.max.apply(null, SEC.v);
-  const meanV = QC.mean_speed_kmh!=null ? QC.mean_speed_kmh : (SEC.v.reduce((a,b)=>a+b,0)/Math.max(1,SEC.v.length));
+  const _vVals = SEC.v.filter(x=>x!=null);
+  const maxV = QC.max_speed_kmh!=null ? QC.max_speed_kmh : (_vVals.length ? Math.max.apply(null, _vVals) : 0);
+  const meanV = QC.mean_speed_kmh!=null ? QC.mean_speed_kmh : (_vVals.length ? _vVals.reduce((a,b)=>a+b,0)/_vVals.length : 0);
   const cards = [
     ['1 · 路线几何', '<p>路线来自 <b>'+esc(META.route_engine||'osm')+'</b> 矢量：<b>'+R.lat.length+'</b> 个折点、<b>'+TOTAL.toFixed(3)+'</b> km，坐标系 <b>'+esc(META.crs||'EPSG:4326')+'</b>（WGS-84）。</p><p>分段 <b>'+SEG.length+'</b> 段，j='+esc(R.j!=null?R.j:'—')+'；跨高速/铁路等节点用折线交点求值（见 02 脚本）。</p>'],
     ['2 · 时间锚点', '<p>共 <b>'+(D.anchors||[]).length+'</b> 个里程锚点（强 '+strong+' / 弱 '+weak+'，中位间隔 '+(QC.anchor_interval_median_s!=null?QC.anchor_interval_median_s:'—')+' s）；事件 <b>'+EV.length+'</b> 个、节点 <b>'+NODES.length+'</b> 个、分 P <b>'+Math.max(1,parts.length)+'</b> 个。</p><p>常规 15 s 巡检、复杂路段 4 s 加密；原始 [t,s] 锚点按局部间距推断强弱。</p>'],
@@ -1378,7 +1754,7 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
   ];
   $('methodGrid').innerHTML = cards.map(c=>'<div class="method-card"><h3>'+c[0]+'</h3>'+c[1]+'</div>').join('');
   $('mSub').textContent = '全部统计数字（锚点总数、时长、分段、速度尖峰、来源占比、置信度分布）均由 dataset.json 自动生成，无手写硬编码。';
-  $('mChip').textContent = 'engine=' + (META.route_engine||'—');
+  $('mChip').textContent = 'engine=' + (META.route_engine||'osm');
   const rows = [
     ['总时长', DUR + ' s（' + fmt(DUR) + '）' + (parts.length ? '，' + parts.map(p=>'Part'+p.p+' '+mmss(p.end_s-p.start_s+1)).join(' + ') : '')],
     ['路线总里程', TOTAL.toFixed(3) + ' km（顶点 ' + R.lat.length + '）'],
@@ -1391,6 +1767,10 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
     ['来源统计', Object.keys(sb).length ? Object.keys(sb).map(k=>k+'='+sb[k]).join('，') : '—'],
     ['待复核节点', ((QC.missing_osm_nodes||[]).length) + ' 个未挂接 OSM（需按高德→百度→腾讯→官方资料回退核验）'],
     ['坐标系 / 引擎', (META.crs||'EPSG:4326') + ' / ' + (META.route_engine||'—')],
+    ...(MARKS100.length ? [['百米里程点', MARKS100.length.toLocaleString() + ' 个（0.1 km 分辨率，按 HUD 角标与路线内插）']] : []),
+    ...(SIGNS.length ? [['路牌 / 标识目录', SIGNS.length + ' 条（实景 ' + SIGNS.filter(s=>s.src==='real').length + ' / HUD ' + SIGNS.filter(s=>s.src==='hud').length + '）']] : []),
+    ...(EXITS.length ? [['出口 / 服务区 / 枢纽', EXITS.length + ' 条']] : []),
+    ...((HUDTOP.length || REGIONS.length || LIMITS.length || OBJECTS.length) ? [['HUD 叠加总表', '预告 ' + HUDTOP.length + ' · 政区 ' + REGIONS.length + ' · 限速 ' + LIMITS.length + ' · 沿途提示 ' + OBJECTS.length]] : []),
   ];
   $('qcBody').innerHTML = rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('');
   $('footLeft').textContent = '数据来源：Bilibili ' + (META.bvid||'—') + '《' + (META.title||'—') + '》 · 路线 ' + (META.route_engine||'—') + ' · 坐标系 ' + (META.crs||'EPSG:4326');
@@ -1415,15 +1795,24 @@ let renderedTimes=[];
       if(segF!=='all' && String(SEC.seg[t])!==segF) continue;
       renderedTimes.push(t);
       const s=SEC.s[t], sg=SEG[SEC.seg[t]]||{short:'',name:'',color:'#888'}, cf=SEC.conf[t];
+      const v=SEC.v[t];
       const note = cf===2 ? '高置信：锚点密集/强锚点附近' : (cf===1 ? '中置信：锚点间平滑插值' : '低置信：长区间插值或速度异常');
+      const hudCells = '<td class="col-hud"'+(HUD_HAS.hud?'':' style="display:none"')+'>'+(HUD_HAS.hud?(SEC.hud[t]==null?'—':fmtHud(SEC.hud[t])):'—')+'</td>'
+        +'<td class="col-district"'+(HUD_HAS.district?'':' style="display:none"')+'>'+(HUD_HAS.district?esc(SEC.district[t]||'—'):'—')+'</td>'
+        +'<td class="col-limit"'+(HUD_HAS.limit?'':' style="display:none"')+'>'+(HUD_HAS.limit?esc(SEC.limit[t]||'—'):'—')+'</td>'
+        +'<td class="col-top"'+(HUD_HAS.top?'':' style="display:none"')+'>'+(HUD_HAS.top?esc(SEC.top[t]||'—'):'—')+'</td>';
       rows.push('<tr id="row-'+t+'" data-t="'+t+'" data-seg="'+SEC.seg[t]+'">'
-        +'<td>'+fmt(t)+'</td><td>K'+s.toFixed(2)+'</td><td>'+partClock(t)+'</td><td>'+Math.max(0,TOTAL-s).toFixed(2)+' km</td>'
+        +'<td>'+fmt(t)+'</td><td>K'+s.toFixed(2)+'</td>'+hudCells+'<td>'+partClock(t)+'</td><td>'+Math.max(0,TOTAL-s).toFixed(2)+' km</td>'
         +'<td>'+SEC.lat[t].toFixed(5)+'</td><td>'+SEC.lon[t].toFixed(5)+'</td>'
-        +'<td>'+Math.round(SEC.v[t])+' km/h</td>'
+        +'<td>'+(v==null?'—':Math.round(v)+' km/h')+'</td>'
         +'<td><span class="seg-pill"><i style="background:'+esc(sg.color)+'"></i>'+esc(sg.short||sg.name)+'</span></td>'
         +'<td class="note">'+note+' · '+esc(sg.name||'')+'</td>'
         +'<td>'+confLabel[cf]+'</td></tr>');
     }
+    document.querySelectorAll('#tableCard thead .col-hud').forEach(el=>{ el.style.display = HUD_HAS.hud ? '' : 'none'; });
+    document.querySelectorAll('#tableCard thead .col-district').forEach(el=>{ el.style.display = HUD_HAS.district ? '' : 'none'; });
+    document.querySelectorAll('#tableCard thead .col-limit').forEach(el=>{ el.style.display = HUD_HAS.limit ? '' : 'none'; });
+    document.querySelectorAll('#tableCard thead .col-top').forEach(el=>{ el.style.display = HUD_HAS.top ? '' : 'none'; });
     body.innerHTML=rows.join('');
     $('sampleChip').textContent='显示 '+renderedTimes.length+' / '+N+' 行';
     activeRow=null; highlightRow();
@@ -1447,11 +1836,16 @@ let renderedTimes=[];
 })();
 
 /* ---------- boot ---------- */
+window.__seek = seek;
 function boot(){
   resizeCanvas();
   resizeV();
   fitView();
   seek(0);
+  if(location.hash){
+    const ht=parseFloat(location.hash.slice(1));
+    if(isFinite(ht)) seek(clamp(ht,0,DUR));
+  }
 }
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
 })();

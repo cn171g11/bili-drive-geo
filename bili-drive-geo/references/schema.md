@@ -2,6 +2,7 @@
 
 本文件定义 `dataset.json`（即查看器 `window.__DATA__`）的完整字段、单位、坐标系约定与 `source` 枚举。
 `dataset.json` **完全向后兼容**参考 HTML 的 `window.__DATA__`（顶层键 `dur` / `route` / `sec` / `segdefs` / `anchors` / `events` / `part2`），并向外扩展 `meta` / `qc` / `nodes` / `anchor_details`。
+另支持 HUD 逐帧复原布局的可选扩展字段（`marks100` / `signs` / `exits` / `hudTop` / `regions` / `limits` / `objects` 等，见 §14）；`scripts/dataset_compat.py` 会在 04 / 05 读取时自动归一化两种布局。
 
 ---
 
@@ -344,3 +345,58 @@ python scripts/coord_transform.py --selftest
 - `track.geojson` 为兼容视图（路线 + 事件 + 节点 + 强锚点，属性同分层文件）。
 - `--zip` 生成 `<bvid|track>_geojson.zip`：`all.geojson` + `geojson/01..07`。
 - `all.geojson.metadata.qc_summary` 摘要：`anchor_count`、`strong_anchor_count`、`speed_limit_kmh`、`max_speed_kmh`、`speed_spike_count`、`clamp_mode`、`seam_gap_km`、`hud_outlier_count`、`conf_distribution`、`source_breakdown`。
+
+---
+
+## 14. 扩展查看器数据（可选，HUD 逐帧复原布局）
+
+高速 POV 等逐帧复原场景可在 `dataset.json` 中额外提供下列目录；查看器据此自动显示 **百米里程牌目录 / 里程预告·出口·服务区·枢纽 / 路牌标识与警告标识目录 / 画面 HUD 叠加信息总表** 四个区块，并在地图上叠加百米点与路牌标记。字段缺省时对应区块自动隐藏，不影响标准布局。
+
+### 14.1 兼容归一化（`scripts/dataset_compat.py`）
+
+| 目标字段 | 来源 | 规则 |
+|---|---|---|
+| `dur` | `dur` / `meta.dur` / `len(sec.s)-1` | 依次回退 |
+| `sec.s` | `sec.s` / `sec.km` | 缺失时用 `km` 别名 |
+| `sec.conf` | 0..1 浮点 / 0..2 整数 | 浮点按 `≥0.85→2`、`≥0.6→1`、其余 `0` 映射为等级 |
+| `route.j` | `route.j` / `route.s[-1]` | 缺失时取总里程 |
+| `segdefs.lo/hi` | `lo/hi` 或 `km0/km1` | 兼容两种分段命名 |
+| `segdefs.t0/t1` | `t0/t1` 或按 `sec.seg` 推断 | 缺失时从逐秒分段反推 |
+| 条目 `lat/lon` | `km`（route 内插）或 `t`（sec 反查） | `events` 及下列扩展目录缺失坐标时自动补齐 |
+
+### 14.2 `sec` / `segdefs` / `meta` / `events` 扩展字段
+
+| 对象 | 字段 | 说明 |
+|---|---|---|
+| `sec` | `t` | 逐秒时间（缺省即下标 0…dur） |
+| `sec` | `hud` | HUD 里程读数（km，0.1 km 分辨率，可 `null`） |
+| `sec` | `district` / `limit` / `shield` / `top` | 政区、限速牌、路线盾牌、顶部预告栏文本（逐秒） |
+| `segdefs[]` | `idx` / `t0` / `t1` | 分段序号与起止秒；`km0/km1` 与 `lo/hi` 二选一或并存 |
+| `segdefs[]` | `hud0` / `hud1` / `shield` | 分段 HUD 桩号区间与盾牌文本 |
+| `meta` | `km_total` / `trans` | 路线总里程与关键转向点时间（可选） |
+| `events[]` | `tag` / `hud` / `km` / `lat` / `lon` / `seg` | 证据卡标签、HUD 桩号、里程、坐标、所在分段 |
+
+### 14.3 扩展目录
+
+| 键 | 条目字段 | 用途 / 查看器区块 |
+|---|---|---|
+| `marks100` | `hud`, `t`, `km`, `lat`, `lon`, `seg`, `label`, `whole` | 0.1 km 百米里程牌目录、地图百米点 |
+| `signs` | `t`, `kind`, `kindLabel`, `src`（`real`/`hud`）, `text`, `hud`, `km`, `lat`, `lon`, `seg`, `hudLabel` | 路牌标识与警告标识目录、地图路牌标记 |
+| `exits` | `num`, `name`, `kind`（`exit`/`service`/`junction`）, `kindLabel`, `title`, `distText`, `t0`, `t1`, `km`, `lat`, `lon`, `osm`, `off`, `hud`, `hudLabel`, `src` | 里程预告 · 出口 · 服务区 · 枢纽 |
+| `hudTop` | `t0`, `t1`, `hud`, `km`, `lat`, `lon`, `shields`, `exits`, `services`, `bridge`, `hudLabel`, `hudLabel2` | HUD 总表 ① 顶部预告栏 |
+| `regions` | `t`, `name`, `hud`, `km`, `lat`, `lon`, `hudLabel` | HUD 总表 ② 政区 |
+| `limits` | `t`, `text`, `hud`, `km`, `lat`, `lon`, `hudLabel` | HUD 总表 ③ 限速变化 |
+| `objects` | `t0`, `t1`, `kind`, `kindLabel`, `text`, `hud`, `km`, `lat`, `lon`, `hudLabel` | HUD 总表 ④ 沿途桥梁 / 立交 / 警告提示 |
+
+### 14.4 查看器生成
+
+```bash
+python scripts/05_build_viewer.py --dataset dataset.json --out viewer.html \
+  --title "G92 杭州湾环线高速 全程 POV（8倍速）" \
+  --tiles-json tiles.json --evimg-json evimg.json \
+  --tiles-crs EPSG:4326 --tile-source osm --default-basemap offline
+```
+
+- `--title` 可覆盖 `meta.title`（扩展布局常无 `meta.title`）。
+- `--tiles-json` / `--evimg-json` 的值为 base64 字符串（`{"z_x_y": "<base64>"}` / `{"ev_xx": "<base64>"}`），与单文件离线 HTML 内嵌数据一致。
+- 地图叠加层提供“百米点 / 路牌”开关；百米点仅在中高缩放层级绘制，避免全览时过密。
