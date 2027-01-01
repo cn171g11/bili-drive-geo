@@ -1,0 +1,160 @@
+{
+  "stats": {
+    "hud_spikes_fixed": 3,
+    "text_typos_fixed": 91,
+    "exit_num_fixed": 16,
+    "exit_num_filled": 228,
+    "label_voted": 69,
+    "dist_filled_or_fixed": 63,
+    "bridge_moved": 300,
+    "panels_unnumbered": 545,
+    "panels_dropped_garbage": 24,
+    "dedup_tokens": 64,
+    "p_misclass_reclassed": 175,
+    "multi_p_resolved": 99,
+    "top_suspect_seconds": 553,
+    "objects_text_fixed": 33,
+    "objects_ocr_suspect": 9,
+    "other_text_fixed": 1,
+    "hudTop_rows": 893,
+    "limits_rows": 40,
+    "regions_rows": 18,
+    "exits_rows_updated": 2,
+    "segdefs_fields_updated": 55,
+    "round_auto_fixes": 679,
+    "review_items": 372
+  },
+  "fixes": {
+    "hud_spikes": [
+      {
+        "t": 574,
+        "old": 103.42,
+        "new": 24.29
+      },
+      {
+        "t": 1050,
+        "old": 230.34,
+        "new": 300.33
+      },
+      {
+        "t": 1075,
+        "old": 888.08,
+        "new": 84.54
+      }
+    ]
+  },
+  "num_fix_samples": [
+    {
+      "t": 5,
+      "label": "大港",
+      "old": "50",
+      "new": "45",
+      "raw": "出口 50 大港"
+    },
+    {
+      "t": 238,
+      "label": "G1522",
+      "old": "29",
+      "new": "129",
+      "raw": "出口 29 G1522 25km"
+    },
+    {
+      "t": 390,
+      "label": "盐官",
+      "old": "53",
+      "new": "153",
+      "raw": "出口 53 盐官 6km"
+    },
+    {
+      "t": 575,
+      "label": "瓜沥",
+      "old": "96",
+      "new": "196",
+      "raw": "出口 96 瓜沥 8km"
+    },
+    {
+      "t": 580,
+      "label": "瓜沥",
+      "old": "96",
+      "new": "196",
+      "raw": "出口 96 瓜沥 8km"
+    },
+    {
+      "t": 597,
+      "label": "瓜沥",
+      "old": "961",
+      "new": "196",
+      "raw": "出口 961 瓜沥 4km"
+    },
+    {
+      "t": 598,
+      "label": "瓜沥",
+      "old": "96",
+      "new": "196",
+      "raw": "出口 96 瓜沥 4km"
+    },
+    {
+      "t": 614,
+      "label": "瓜沥",
+      "old": "961",
+      "new": "196",
+      "raw": "出口 961 瓜沥 1km"
+    },
+    {
+      "t": 977,
+      "label": "G1504",
+      "old": "3018",
+      "new": "301",
+      "raw": "出口 3018 G1504 16km"
+    },
+    {
+      "t": 981,
+      "label": "G1504",
+      "old": "3018",
+      "new": "301",
+      "raw": "出口 3018 G1504 15km"
+    },
+    {
+      "t": 983,
+      "label": "G1504",
+      "old": "3018",
+      "new": "301",
+      "raw": "出口 3018 G1504 14km"
+    },
+    {
+      "t": 986,
+      "label": "G1504",
+      "old": "3018",
+      "new": "301",
+      "raw": "出口 3018 G1504 13km"
+    },
+    {
+      "t": 991,
+      "label": "G1504",
+      "old": "3018",
+      "new": "301",
+      "raw": "出口 3018 G1504 13km"
+    },
+    {
+      "t": 1006,
+      "label": "G1504",
+      "old": "3018",
+      "new": "301",
+      "raw": "出口 3018 G1504 9km"
+    },
+    {
+      "t": 1012,
+      "label": "G1504",
+      "old": "3018",
+      "new": "301",
+      "raw": "出口 3018 G1504 8km"
+    },
+    {
+      "t": 1013,
+      "label": "G1504",
+      "old": "3018",
+      "new": "301",
+      "raw": "出口 3018 G1504 8km"
+    }
+  ]
+}

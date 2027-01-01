@@ -370,9 +370,11 @@ python scripts/coord_transform.py --selftest
 |---|---|---|
 | `sec` | `t` | 逐秒时间（缺省即下标 0…dur） |
 | `sec` | `hud` | HUD 里程读数（km，0.1 km 分辨率，可 `null`） |
-| `sec` | `district` / `limit` / `shield` / `top` | 政区、限速牌、路线盾牌、顶部预告栏文本（逐秒） |
-| `segdefs[]` | `idx` / `t0` / `t1` | 分段序号与起止秒；`km0/km1` 与 `lo/hi` 二选一或并存 |
-| `segdefs[]` | `hud0` / `hud1` / `shield` | 分段 HUD 桩号区间与盾牌文本 |
+| `sec` | `km` / `district` / `limit` / `shield` / `top` | 路线累计里程（`s` 的别名，标准 HTML 依赖此名）、政区、限速牌、路线盾牌、清洗后的顶部预告栏文本（逐秒数组） |
+| `sec` | `bridge` / `top_suspect` | 与 `top` 等长：拆出的桥梁/隧道长度与桥名标签（逐秒文本）；`top_suspect` 为含未确认出口编号面板（已按牌面原样展示、不加 `出口 N` 前缀）或需回看复核面板内容的整数秒索引数组 |
+| `segdefs[]` | `idx` / `t0` / `t1` | 分段序号与起止**整数秒**闭区间，由 `sec.seg == idx` 的时间范围导出，相邻段首尾相接不重叠 |
+| `segdefs[]` | `km0` / `km1` / `lo` / `hi` | `sec.km[t0]` / `sec.km[t1]`（`lo/hi` 同步），不再沿用切换瞬间小数十进制导致与逐秒数组错位 |
+| `segdefs[]` | `hud0` / `hud1` / `hud_km0` / `hud_km1` / `shield` | `hud0/hud1` 为按 0.1 km 读数四舍五入的 `Kxx+xxx` 桩号，`hud_km0/hud_km1` 保留 `sec.hud` 原始浮点值，`shield` 为盾牌文本 |
 | `meta` | `km_total` / `trans` | 路线总里程与关键转向点时间（可选） |
 | `events[]` | `tag` / `hud` / `km` / `lat` / `lon` / `seg` | 证据卡标签、HUD 桩号、里程、坐标、所在分段 |
 
@@ -382,11 +384,12 @@ python scripts/coord_transform.py --selftest
 |---|---|---|
 | `marks100` | `hud`, `t`, `km`, `lat`, `lon`, `seg`, `label`, `whole` | 0.1 km 百米里程牌目录、地图百米点 |
 | `signs` | `t`, `kind`, `kindLabel`, `src`（`real`/`hud`）, `text`, `hud`, `km`, `lat`, `lon`, `seg`, `hudLabel` | 路牌标识与警告标识目录、地图路牌标记 |
-| `exits` | `num`, `name`, `kind`（`exit`/`service`/`junction`）, `kindLabel`, `title`, `distText`, `t0`, `t1`, `km`, `lat`, `lon`, `osm`, `off`, `hud`, `hudLabel`, `src` | 里程预告 · 出口 · 服务区 · 枢纽 |
-| `hudTop` | `t0`, `t1`, `hud`, `km`, `lat`, `lon`, `shields`, `exits`, `services`, `bridge`, `hudLabel`, `hudLabel2` | HUD 总表 ① 顶部预告栏 |
-| `regions` | `t`, `name`, `hud`, `km`, `lat`, `lon`, `hudLabel` | HUD 总表 ② 政区 |
-| `limits` | `t`, `text`, `hud`, `km`, `lat`, `lon`, `hudLabel` | HUD 总表 ③ 限速变化 |
-| `objects` | `t0`, `t1`, `kind`, `kindLabel`, `text`, `hud`, `km`, `lat`, `lon`, `hudLabel` | HUD 总表 ④ 沿途桥梁 / 立交 / 警告提示 |
+| `exits` | `num`, `name`, `kind`（`exit`/`service`/`junction`）, `kindLabel`, `title`, `distText`, `t0`, `t1`, `km`, `lat`, `lon`, `osm`, `off`, `hud`, `hudLabel`, `hudPass`, `hudPassLabel`, `src` | 里程预告 · 出口 · 服务区 · 枢纽。`t0/t1` 为**首见 / 预告消失时刻**（`t1` 不必然等于驶过出口桩号瞬间）；`hud/hudLabel` 为 `t0` 秒的 `sec.hud` 读数，`hudPass/hudPassLabel` 为 `t1` 秒的 `sec.hud` 读数。HUD 圆牌在部分路段显示 3 位编号（如 `430`/`451`），OSM `ref` 为 4 位（如 `1430`），保留各自来源口径 |
+| `hudTop` | `t0`, `t1`, `hud`, `km`, `lat`, `lon`, `shields`, `exits`, `services`, `bridge`, `hudLabel`, `hudLabel2`, `top`, `ocr_suspect`（可选） | HUD 总表 ① 顶部预告栏。清洗后按 `(shield, top, bridge)` 连续相同区间分组生成，`t0/t1` 为整秒闭区间，`top` 等于区间内每一秒的 `sec.top[t]`，`exits`/`services`/`bridge` 分别对应出口/方向面板、服务区面板与 `sec.bridge`；区间覆盖 `sec.top_suspect` 中的秒时 `ocr_suspect=true` |
+| `regions` | `t`, `name`, `hud`, `km`, `lat`, `lon`, `hudLabel` | HUD 总表 ② 政区。`t` 为整数秒（该政区字符串在 `sec.district` 中首次出现的变化起点秒），保证 `sec.district[t] == name` |
+| `limits` | `t`, `text`, `hud`, `km`, `lat`, `lon`, `hudLabel` | HUD 总表 ③ 限速变化。`t` 为整数秒变化起点，`sec.limit[t] == text`，变化起点集合与 `sec.limit` 完全一致 |
+| `objects` | `t0`, `t1`, `kind`, `kindLabel`, `text`, `hud`, `km`, `lat`, `lon`, `hudLabel`, `ocr_suspect`（可选） | HUD 总表 ④ 沿途桥梁 / 通道与提示信息：包含画面龙门架、桥梁名牌与 HUD 提示 OCR，**不局限于“HUD 右侧栏”**；含疑点残片或已剔除图标误读的条目标 `ocr_suspect: true` 并在页面显示“待核” |
+| `meta.ocr_clean` | `applied`, `top_suspect_seconds`, `objects_ocr_suspect`, `review_items`, `note` | 清洗摘要与口径说明（统计数字由脚本写入，供查看器质检表自动展示） |
 
 ### 14.4 查看器生成
 
@@ -400,3 +403,30 @@ python scripts/05_build_viewer.py --dataset dataset.json --out viewer.html \
 - `--title` 可覆盖 `meta.title`（扩展布局常无 `meta.title`）。
 - `--tiles-json` / `--evimg-json` 的值为 base64 字符串（`{"z_x_y": "<base64>"}` / `{"ev_xx": "<base64>"}`），与单文件离线 HTML 内嵌数据一致。
 - 地图叠加层提供“百米点 / 路牌”开关；百米点仅在中高缩放层级绘制，避免全览时过密。
+
+### 14.5 OCR 清洗与一致性门禁（`clean_dataset.py`）
+
+推荐在 `05_build_viewer.py` 归一化之前先清洗原始 `dataset.json`，或者直接在 `05` 上加 `--clean --check`：
+
+```bash
+# 单独清洗原始数据（幂等：对清洗结果重复执行结果不变）
+python scripts/clean_dataset.py \
+  --dataset raw_dataset.json --output dataset.json \
+  --report ocr_clean_report.json --review-out ocr_review_queue.json --check
+
+# 一键清洗 + 生成 HTML + 门禁（写入 ocr_clean_report.json / ocr_review_queue.json）
+python scripts/05_build_viewer.py --dataset raw_dataset.json --clean --check \
+  --out viewer.html --title "G92 杭州湾环线高速 全程 POV（8倍速）" \
+  --tiles-json tiles.json --evimg-json evimg.json \
+  --tiles-crs EPSG:4326 --tile-source osm --default-basemap offline --skip-gis
+
+# 对已清洗数据与已有 HTML 单独跑门禁
+python scripts/clean_dataset.py --dataset dataset.json --check --html viewer.html
+```
+
+- 清洗动作：修正 HUD 换路边界单秒里程尖峰（同段左邻点线性外推）；`ocr_clean` 错字/竖排交错/上下文前缀清洗；路号截断（如 `G922]`）按邻近盾牌唯一候选恢复；明显少数派误读出口号由同标签距离一致多帧投票修正；桥梁标签拆入 `sec.bridge`。
+- **绝不编造**：编号无法唯一确认的面板去掉 `出口 ?` 前缀、按牌面文字展示并记入 `sec.top_suspect` 与 `ocr_review_queue.json`；纯道路编号面板（如 `G15` 预告方向）不自动补号；不确定的截断路名只标 `ocr_suspect` 不改写。
+- `05` 的 `--check` 与 `clean_dataset.py --check --html` 检查：`sec.top` 零 `?` 与零结构疑点、`sec.hud` 无残留尖峰、`segdefs` 与 `sec` 对齐、`exits` 桩号对齐、`limits/regions` 与逐秒数组一致、`hudTop` 与 `sec` 同步；同时拒绝 HTML 静态文案与页面脚本中与 `meta.dur` 冲突的 `mm:ss`（如 `25:32`）、无 `meta.frame_count` 支撑的“N 帧”、与 `meta.parts` 不符的“N 个分P”、与 `nodes` 不符的“N 个 OSM…”、与 `segdefs` 不符的“划分 N 段”、与 `anchors` 不符的“N 个锚点”，以及“逐帧记录每一个 0.1 km”之类夸大口径。
+- 同版式参考 HTML（含 `sec.km` / `sec.t` / 浮点 `sec.conf` 契约的原版页面）可用 `--reference-html 原.html --patched-html 修正.html --dataset 清洗后dataset.json --check` 生成修正副本；不会改写只读上传原件。
+- `marks100` 的时间与坐标为 0.1 km 刻度序列的相邻锚点内插结果，文案必须如实描述，不得写成“逐帧记录每一个百米刻度”。
+- `nodes` 未提供时不硬编码“N 个 OSM 出口/服务区节点”；`meta.parts` 未提供时不硬编码“共 N 个分P”。

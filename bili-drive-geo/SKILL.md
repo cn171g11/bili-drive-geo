@@ -37,7 +37,7 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 4. **强/弱锚点对齐与加密** — 强锚点=出口/互通/服务区/枢纽/桥隧/铁路交汇/大型路口/分 P 接缝/起终点（`strength:2`）；弱锚点=15 s 巡检（`strength:1` 或原始 `[t,s]`）；复杂路段 4 s 加密。
 5. **轨迹求解与质检** — `python scripts/03_solve_trajectory.py --route route.json --anchors anchors.json --events events.json --segdefs segdefs.json --meta meta.json --hud hud.json --max-speed 90 --clamp-mode warn --outdir <bvid>_output`：PCHIP 插值、HUD 跳变检测、速度尖峰、三维置信度、接缝误差，输出 `dataset.json` + `qc_report.md`。
 6. **GIS 导出（含 GeoJSON 全量交付）** — `python scripts/04_export_gis.py --dataset <bvid>_output/dataset.json --outdir <bvid>_output --zip`：输出 `all.geojson`、`geojson/01_route_segments…07_part2.geojson`（分层）、`track.geojson`（兼容视图）、`track.gpx`、`per_second.csv`，`--zip` 另打包 `<bvid>_geojson.zip`。
-7. **输出 HTML（内置高德矢量/卫星瓦片 + 亮/暗模式）并同步导出 GPX 与 GeoJSON** — `python scripts/05_build_viewer.py --dataset <bvid>_output/dataset.json --out <bvid>_output/viewer.html`。模板内置高德矢量图（`webrd0x style=8`）与卫星图（`webst0x style=6` + 可选路网注记 `style=8`）切换，前端自动执行 `WGS-84 → GCJ-02` 对齐并支持亮色 / 暗色模式；联网环境可加 `--fetch-tiles amap_vec,amap_sat --tile-zooms 10,12,13` 直接把瓦片 base64 内嵌进单文件 HTML，或用 `--tiles-dir` / `--tiles-sat-dir` 注入本地瓦片。当 `dataset.json` 携带 HUD 扩展目录（`marks100` / `signs` / `exits` / `hudTop` / `regions` / `limits` / `objects`）时，查看器自动追加“路线分段与关键节点 / 百米里程牌目录 / 里程预告·出口·服务区·枢纽 / 路牌标识与警告标识目录 / 画面 HUD 叠加信息总表”以及地图百米点/路牌叠加，字段缺省时对应区块隐藏；`scripts/dataset_compat.py` 自动归一化标准布局与 HUD 扩展布局（`meta.dur`、`sec.km`、`segdefs.km0/km1`、0..1 置信度等），可用 `--title` 覆盖页面标题。**默认自动联动 `04_export_gis.py`**，在 HTML 同目录同步写出 `track.gpx`、`track.geojson`、`all.geojson`、`geojson/01..07_*.geojson` 与 `per_second.csv`（加 `--zip-gis` 可一并打包 GeoJSON 压缩包，加 `--skip-gis` 才跳过）。
+7. **输出 HTML（内置高德矢量/卫星瓦片 + 亮/暗模式）并同步导出 GPX 与 GeoJSON** — `python scripts/05_build_viewer.py --dataset <bvid>_output/dataset.json --out <bvid>_output/viewer.html --check`（携带 HUD 扩展目录 `marks100`/`exits`/`hudTop`/`objects` 等时务必先清洗并加 `--clean --check`，同时输出 `ocr_clean_report.json` 与 `ocr_review_queue.json`；清洗在 `dataset_compat.normalize_dataset` 之前执行，也可用 `scripts/clean_dataset.py --dataset ... --output ... --check` 单独执行）。模板内置高德矢量图（`webrd0x style=8`）与卫星图（`webst0x style=6` + 可选路网注记 `style=8`）切换，前端自动执行 `WGS-84 → GCJ-02` 对齐并支持亮色 / 暗色模式；联网环境可加 `--fetch-tiles amap_vec,amap_sat --tile-zooms 10,12,13` 直接把瓦片 base64 内嵌进单文件 HTML，或用 `--tiles-dir` / `--tiles-sat-dir` 注入本地瓦片。当 `dataset.json` 携带 HUD 扩展目录时，查看器自动追加“路线分段与关键节点 / 百米里程牌目录 / 里程预告·出口·服务区·枢纽 / 路牌标识与警告标识目录 / 画面 HUD 叠加信息总表”以及地图百米点/路牌叠加，字段缺省时对应区块隐藏；`scripts/dataset_compat.py` 自动归一化标准布局与 HUD 扩展布局（`meta.dur`、`sec.km`、`segdefs.km0/km1`、0..1 置信度等），可用 `--title` 覆盖页面标题。**默认自动联动 `04_export_gis.py`**，在 HTML 同目录同步写出 `track.gpx`、`track.geojson`、`all.geojson`、`geojson/01..07_*.geojson` 与 `per_second.csv`（加 `--zip-gis` 可一并打包 GeoJSON 压缩包，加 `--skip-gis` 才跳过）。
 
 ## 视频类型与高速 POV HUD 采集配置
 
@@ -89,7 +89,8 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 | HUD 切换跳变 | 切换窗口前后跳变点去抖/过滤，禁止把切换瞬间错值绑定到出口/服务区 | `qc.hud_outliers` / `hud_suspect_anchor_count` |
 | 速度峰值 | 超过道路等级限速阈值（默认 90 km/h）须预警或 `clip/smooth`，不得静默 | `qc.speed_spike_count` / `speed_adjustments` |
 | 置信度 | 三维打分：锚点间隔 + 锚点强度 + 局部速度异常 | `qc.conf_distribution` / `sec.conf` |
-| 页面文案 | 统计数字（锚点总数、时长、引擎名等）由 `dataset.json` 自动生成，禁止硬编码 | `viewer_template.html` 无数字常量 |
+| 页面文案 | 统计数字（锚点总数、时长、分段数、出口条目等）由 `dataset.json` 自动生成，禁止硬编码无数据支撑的帧数、分 P 数、OSM 节点数、锚点数 | `viewer_template.html` 无数字常量；`clean_dataset.py --check --html` |
+| OCR 与跨表一致性 | HUD 文本经清洗与多帧投票；无法确认编号的面板不加 `出口 ?` 也不编造号码，列入 `sec.top_suspect` 与复核队列；`hudTop/limits/regions/exits/segdefs` 与逐秒 `sec` 完全一致 | `scripts/clean_dataset.py --check` / `05_build_viewer.py --clean --check` |
 
 完整交付前检查见 [references/qa_checklist.md](references/qa_checklist.md)。
 
@@ -110,7 +111,8 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 | `scripts/03_solve_trajectory.py` | PCHIP 轨迹求解、HUD 跳变/速度尖峰、置信度、质检报告 |
 | `scripts/check_qc_report.py` | 速度尖峰统计、阈值、模式与报告/数据集警告一致性门禁（含 `--selftest`） |
 | `scripts/04_export_gis.py` | GeoJSON / GPX / CSV 导出（读取时自动归一化扩展布局） |
-| `scripts/05_build_viewer.py` | 生成内置高德矢量/卫星瓦片、亮暗主题与 HUD 扩展目录区块的单文件 `viewer.html`（支持 `--fetch-tiles` 离线内嵌与 `--title`），并默认同步输出 `track.gpx` 与 GeoJSON |
+| `scripts/clean_dataset.py` | 数据集级 OCR 清洗（HUD 尖峰剔除、预告面板错字/编号/距离清洗、拆出 `sec.bridge`、待核 `sec.top_suspect` 与复核队列）、`hudTop/limits/regions/exits/segdefs` 跨表一致重建、`--check`（dataset + HTML 硬编码文案门禁）及参考 HTML 修正版生成（仅标准库，幂等） |
+| `scripts/05_build_viewer.py` | 生成内置高德矢量/卫星瓦片、亮暗主题与 HUD 扩展目录区块的单文件 `viewer.html`（支持 `--fetch-tiles` 离线内嵌与 `--title`，`--clean` 生成前清洗、`--check` 交付门禁），并默认同步输出 `track.gpx` 与 GeoJSON（`--skip-gis` 可跳过） |
 | `scripts/dataset_compat.py` | `dataset.json` 兼容归一化：标准布局 ↔ HUD 扩展布局（`meta.dur`、`sec.km`、`segdefs.km0/km1`、浮点置信度、缺失坐标补齐） |
 
 ## 参考文档

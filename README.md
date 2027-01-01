@@ -24,6 +24,7 @@
 │   ├── references/                  # schema、地标规则、QA 清单
 │   └── scripts/                     # 求解、导出与质检脚本
 ├── BV1ZJU8zDEkZ_output/             # 示例输出（对应 B 站视频 BV1ZJU8zDEkZ）
+├── BV1tXypz3E76_output/             # G92 杭州湾示例（原始存档、清洗后 dataset、报告与复核队列）
 ├── LICENSE
 └── README.md
 ```
@@ -50,6 +51,16 @@ python bili-drive-geo/scripts/check_qc_report.py --selftest
 ```
 
 检查器会拒绝摘要与数据集中的尖峰数、阈值、处理模式不一致的情况，并要求未截平的尖峰出现在数据集警告与报告清单中。
+
+携带 HUD 扩展目录（`sec.top` / `exits` / `hudTop` / `objects` 等）的数据集，交付 HTML 前请执行 OCR 清洗与跨表一致性门禁：
+
+```bash
+python bili-drive-geo/scripts/05_build_viewer.py --dataset raw_dataset.json --clean --check --skip-gis --out viewer.html
+python bili-drive-geo/scripts/clean_dataset.py --dataset dataset.json --check --html viewer.html
+python bili-drive-geo/scripts/clean_dataset.py --selftest
+```
+
+`clean_dataset.py` 负责 OCR 错字与 HUD 边界尖峰清洗、跨表索引同步，并把无法确认的出口编号原样保留牌面文字、列入 `top_suspect` 与 `ocr_review_queue.json`（不编造编号）；门禁会拦截残留 `?`、跨表不一致以及页面硬编码的时长、帧数、分 P 数、锚点数等冲突文案。
 
 ## 示例输出
 

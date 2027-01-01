@@ -246,6 +246,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--evimg-dir", type=Path, default=None, help="证据图目录（文件名 = key）")
     ap.add_argument("--skip-gis", action="store_true", help="仅生成 HTML（默认同步输出 track.gpx 与 GeoJSON）")
     ap.add_argument("--zip-gis", action="store_true", help="同步打包 <bvid>_geojson.zip")
+    ap.add_argument("--clean", action="store_true", help="生成前先用 clean_dataset.clean_dataset 清洗 OCR 并重建跨表一致性（在 normalize_dataset 之前执行）")
+    ap.add_argument("--check", action="store_true", help="对数据集与生成 HTML 执行 clean_dataset 一致性/文案门禁，有 error 返回非零")
+    ap.add_argument("--clean-report", type=Path, default=None, help="--clean 时清洗报告输出路径（默认 <out目录>/ocr_clean_report.json）")
+    ap.add_argument("--review-out", type=Path, default=None, help="--clean 时复核队列输出路径（默认 <out目录>/ocr_review_queue.json）")
     args = ap.parse_args(argv)
 
     if not args.dataset.exists():
@@ -254,8 +258,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if not args.template.exists():
         print("ERROR: 模板不存在：%s" % args.template, file=sys.stderr)
         return 2
+    clean_report = None
     try:
-        D = normalize_dataset(json.loads(args.dataset.read_text(encoding="utf-8")))
+        D_in = json.loads(args.dataset.read_text(encoding="utf-8"))
+        if args.clean:
+            from clean_dataset import clean_dataset
+            D_in, clean_report = clean_dataset(D_in)
+        D = normalize_dataset(D_in)
     except (ValueError, TypeError) as exc:
         print("ERROR: dataset 无法归一化：%s" % exc, file=sys.stderr)
         return 2
@@ -323,6 +332,30 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         print("  扩展数据: " + ", ".join("%s=%d" % (k, v) for k, v in ext.items()))
     print("  tiles_vec=%d  tiles_sat=%d  evimg=%d  crs=%s  default_theme=%s  default_basemap=%s" % (
         len(tiles_vec), len(tiles_sat), len(evimg), tiles_crs, args.default_theme, args.default_basemap))
+
+    if clean_report is not None:
+        rep_path = args.clean_report or (out.parent / "ocr_clean_report.json")
+        rev_path = args.review_out or (out.parent / "ocr_review_queue.json")
+        rep_path.parent.mkdir(parents=True, exist_ok=True)
+        rev_path.parent.mkdir(parents=True, exist_ok=True)
+        rep_out = {k: v for k, v in clean_report.items() if k != "review"}
+        rep_path.write_text(json.dumps(rep_out, ensure_ascii=False, indent=2), encoding="utf-8")
+        rev_path.write_text(json.dumps(clean_report.get("review", []), ensure_ascii=False, indent=2), encoding="utf-8")
+        st = clean_report.get("stats") or {}
+        print("  --clean: round_auto_fixes=%s top_suspect_seconds=%s review_items=%s -> %s , %s" % (
+            st.get("round_auto_fixes"), st.get("top_suspect_seconds"),
+            st.get("review_items"), rep_path, rev_path))
+
+    if args.check:
+        from clean_dataset import check_dataset, check_html
+        issues = check_dataset(D) + check_html(html, D)
+        errs = [x for x in issues if x.get("level") == "error"]
+        for e in errs[:30]:
+            print("CHECK ERROR [%s] %s" % (e.get("code"), e.get("msg")), file=sys.stderr)
+        if errs:
+            print("ERROR: --check 未通过（%d 个 error）" % len(errs), file=sys.stderr)
+            return 1
+        print("  --check OK: 0 error（数据集一致性 + HTML 文案门禁通过）")
 
     if not args.skip_gis:
         import subprocess

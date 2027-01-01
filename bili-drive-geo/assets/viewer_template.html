@@ -493,7 +493,7 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
       </div>
       <div class="mini-stats" id="statExits"></div>
     </div>
-    <div class="table-wrap"><table class="sec-table" id="tExits"><thead><tr><th>#</th><th>类型</th><th>编号/名称</th><th>HUD 预告</th><th>首次出现</th><th>通过时间</th><th>HUD 桩号</th><th>坐标</th><th>OSM 节点</th><th>来源</th><th>地图</th></tr></thead><tbody></tbody></table></div>
+    <div class="table-wrap"><table class="sec-table" id="tExits"><thead><tr><th>#</th><th>类型</th><th>编号/名称</th><th>HUD 预告</th><th>首见时间</th><th>预告消失</th><th>首见 HUD</th><th>消失时 HUD</th><th>坐标</th><th>OSM 节点</th><th>来源</th><th>地图</th></tr></thead><tbody></tbody></table></div>
   </section>
 
   <section class="card section" id="secSigns" style="display:none">
@@ -525,7 +525,7 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
     </div>
     <div id="hudTopWrap" style="display:none">
       <h3 class="subhead">① 顶部预告栏（盾牌 / 出口 / 服务区 / 里程）</h3>
-      <div class="table-wrap" style="max-height:420px"><table class="sec-table" id="tTop"><thead><tr><th>#</th><th>时间</th><th>HUD 里程</th><th>盾牌</th><th>出口预告</th><th>服务区</th><th>桥梁/节点</th></tr></thead><tbody></tbody></table></div>
+      <div class="table-wrap" style="max-height:420px"><table class="sec-table" id="tTop"><thead><tr><th>#</th><th>时间</th><th>首秒 HUD 里程</th><th>盾牌</th><th>出口/方向预告</th><th>服务区</th><th>桥梁/提示</th></tr></thead><tbody></tbody></table></div>
     </div>
     <div id="hudRegWrap" style="display:none">
       <h3 class="subhead">② 政区（HUD 右上角）</h3>
@@ -536,8 +536,8 @@ table.sec-table{width:100%; border-collapse:collapse; font-size:12.3px; font-var
       <div class="table-wrap" style="max-height:360px"><table class="sec-table" id="tLim"><thead><tr><th>#</th><th>时间</th><th>限速牌</th><th>HUD 里程</th><th>坐标</th></tr></thead><tbody></tbody></table></div>
     </div>
     <div id="hudObjWrap" style="display:none">
-      <h3 class="subhead">④ 沿途桥梁 / 通道 / 立交与警告提示（HUD 右侧栏）</h3>
-      <div class="table-wrap" style="max-height:420px"><table class="sec-table" id="tObj"><thead><tr><th>#</th><th>时间</th><th>类型</th><th>内容</th><th>HUD 里程</th><th>坐标</th></tr></thead><tbody></tbody></table></div>
+      <h3 class="subhead">④ 沿途桥梁 / 通道与提示信息（含画面标识与 HUD 文本 OCR）</h3>
+      <div class="table-wrap" style="max-height:420px"><table class="sec-table" id="tObj"><thead><tr><th>#</th><th>时间</th><th>类型</th><th>状态</th><th>内容</th><th>HUD 里程</th><th>坐标</th></tr></thead><tbody></tbody></table></div>
     </div>
   </section>
 
@@ -617,6 +617,7 @@ if(!D || !D.sec || !D.route || !D.sec.s || !D.sec.s.length){
   return;
 }
 const SEC = D.sec, R = D.route, SEG = D.segdefs || [], EV = (D.events || []).slice().sort((a,b)=>a.t-b.t);
+const TOP_SUSPECT_SET = new Set(SEC.top_suspect || []);
 const PART2 = D.part2 || [], NODES = D.nodes || [];
 const META = Object.assign({bvid:'', title:'', record_date:'', parts:[], crs:'EPSG:4326', route_engine:''}, D.meta || {});
 const QC = Object.assign({}, D.qc || {});
@@ -1398,7 +1399,7 @@ function updateInfo(){
   if(HUD_HAS.district){ $('iDistrictCell').style.display=''; $('iDistrict').textContent = SEC.district[t]||'—'; }
   if(HUD_HAS.limit){ $('iLimitCell').style.display=''; $('iLimit').textContent = SEC.limit[t]||'—'; }
   if(HUD_HAS.shield){ $('iShieldCell').style.display=''; $('iShield').textContent = SEC.shield[t]||'—'; }
-  if(HUD_HAS.top){ $('iTopCell').style.display=''; $('iTop').textContent = SEC.top[t]||'—'; }
+  if(HUD_HAS.top){ $('iTopCell').style.display=''; $('iTop').textContent = (SEC.top[t]||'—') + (TOP_SUSPECT_SET.has(t)?'（含待核项）':''); }
   $('iSeg').textContent=sg.name||'—'; $('iSegDesc').textContent=sg.desc||''; segDot.style.background=sg.color;
   const nx=nextEvent(t);
   $('iNext').innerHTML = nx ? ('下一地标：<b>'+fmt(nx.t)+' · '+esc(nx.title)+'</b>') : ('已到终点（'+fmt(DUR)+'）；共 '+N.toLocaleString()+' 秒已全部复原。');
@@ -1610,7 +1611,7 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
   const tb=document.querySelector('#t100 tbody');
   const segSel=$('f100seg');
   SEG.forEach((sg,i)=>{ const o=document.createElement('option'); o.value=i; o.textContent=sg.short||sg.name; segSel.appendChild(o); });
-  $('sub100').innerHTML = '依据 HUD 里程角标（0.1 km）逐帧记录每一个百米刻度，并按路线线形换算为实地坐标。共 <b id="cnt100">'+MARKS100.length.toLocaleString()+'</b> 个百米点。';
+  $('sub100').innerHTML = '依据 HUD 里程角标（0.1 km）刻度序列整理（各刻度时间与坐标由相邻锚点内插，非逐帧独立实测），并按路线线形换算为实地坐标。共 <b id="cnt100">'+MARKS100.length.toLocaleString()+'</b> 个百米点。';
   const kmCount = MARKS100.filter(m=>(m.whole!=null ? !!m.whole : (m.hud!=null && Math.round(m.hud*10)%10===0))).length;
   $('stat100').innerHTML = '<div class="ms"><b>'+MARKS100.length.toLocaleString()+'</b> 个百米点</div><div class="ms"><b>'+kmCount.toLocaleString()+'</b> 个整公里牌</div><div class="ms"><b>0.1 km</b> 分辨率</div>';
   let page=0; const PAGE=300; let lastRows=[];
@@ -1661,12 +1662,13 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
   if(!EXITS.length){ $('secExits').style.display='none'; return; }
   $('secExits').style.display='';
   const tb=document.querySelector('#tExits tbody');
-  $('subExits').textContent = 'HUD 顶部预告栏逐条整理：出口/服务区/枢纽编号、名称、预告距离、出现与通过时间，并挂接 OSM 节点坐标。';
+  $('subExits').textContent = 'HUD 顶部预告栏逐条整理：首见为预告首次出现时刻，预告消失为该条下屏/末见时刻（非必然等于驶过出口桩号瞬间，故同时列出首见 HUD 与消失时 HUD 读数）；OSM 编号与 HUD 圆牌位数口径可能不同，各自保留原显示。';
   $('statExits').innerHTML = '<div class="ms"><b>'+EXITS.length+'</b> 条</div>';
   const kindCls = k => (k==='service' ? 'service' : (k==='junction' ? 'junction' : 'exit'));
   tb.innerHTML = EXITS.map((x,i)=>{
     const la=x.lat, lo=x.lon;
-    return '<tr'+(x.t0!=null?(' data-t="'+x.t0+'"'):'')+'><td>'+(i+1)+'</td><td><span class="kind-tag '+kindCls(x.kind)+'">'+esc(x.kindLabel||x.kind||'—')+'</span></td><td><b>'+esc(x.title||x.name||'—')+'</b></td><td>'+esc(x.distText||'—')+'</td><td>'+(x.t0!=null?fmt(x.t0):'—')+'</td><td>'+(x.t1!=null?fmt(x.t1):'—')+'</td><td>'+esc(x.hudLabel||fmtHud(x.hud))+'</td><td>'+((la!=null&&lo!=null)?Number(la).toFixed(5)+', '+Number(lo).toFixed(5):'—')+'</td><td class="note">'+esc(x.osm||'—')+'</td><td>'+esc(x.src==='real'?'实景 + HUD':'HUD')+'</td><td>'+((la!=null&&lo!=null)?'<a href="https://www.openstreetmap.org/?mlat='+Number(la).toFixed(6)+'&mlon='+Number(lo).toFixed(6)+'#map=15/'+Number(la).toFixed(5)+'/'+Number(lo).toFixed(5)+'" target="_blank" rel="noopener">OSM</a>':'—')+'</td></tr>';
+    const hpTxt = x.hudPassLabel ? x.hudPassLabel : ((SEC.hud && x.t1!=null && SEC.hud[clamp(Math.round(x.t1),0,DUR)]!=null) ? fmtHud(SEC.hud[clamp(Math.round(x.t1),0,DUR)]) : '—');
+    return '<tr'+(x.t0!=null?(' data-t="'+x.t0+'"'):'')+'><td>'+(i+1)+'</td><td><span class="kind-tag '+kindCls(x.kind)+'">'+esc(x.kindLabel||x.kind||'—')+'</span></td><td><b>'+esc(x.title||x.name||'—')+'</b></td><td>'+esc(x.distText||'—')+'</td><td>'+(x.t0!=null?fmt(x.t0):'—')+'</td><td>'+(x.t1!=null?fmt(x.t1):'—')+'</td><td>'+esc(x.hudLabel||fmtHud(x.hud))+'</td><td>'+esc(hpTxt)+'</td><td>'+((la!=null&&lo!=null)?Number(la).toFixed(5)+', '+Number(lo).toFixed(5):'—')+'</td><td class="note">'+esc(x.osm||'—')+'</td><td>'+esc(x.src==='real'?'实景 + HUD':'HUD')+'</td><td>'+((la!=null&&lo!=null)?'<a href="https://www.openstreetmap.org/?mlat='+Number(la).toFixed(6)+'&mlon='+Number(lo).toFixed(6)+'#map=15/'+Number(la).toFixed(5)+'/'+Number(lo).toFixed(5)+'" target="_blank" rel="noopener">OSM</a>':'—')+'</td></tr>';
   }).join('');
   tb.addEventListener('click',(e)=>{ if(e.target.closest('a')) return; const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
 })();
@@ -1703,7 +1705,7 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
 (function buildHudTables(){
   if(!(HUDTOP.length || REGIONS.length || LIMITS.length || OBJECTS.length)){ $('secHud').style.display='none'; return; }
   $('secHud').style.display='';
-  $('subHud').textContent = '逐项保留画面 HUD 原始读数（顶部预告 / 政区 / 限速 / 沿途提示），与实景/OSM 信息分开标注。';
+  $('subHud').textContent = '顶部预告、政区、限速与逐秒字段严格同步，已经 OCR 错字归一化与多帧投票清洗；④ 为沿途桥梁/通道与提示（含实景龙门架、桥梁名牌与 HUD 文本），与实景同源内容如实标注来源；编号无法唯一确认的预告面板保留牌面文字，所在区间标“含待核编号”，④ 中未确认项标“待核”。';
   $('statHud').innerHTML =
     '<div class="ms"><b>'+HUDTOP.length+'</b> 个预告状态</div>'+
     '<div class="ms"><b>'+REGIONS.length+'</b> 次政区</div>'+
@@ -1712,7 +1714,7 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
   if(HUDTOP.length){
     $('hudTopWrap').style.display='';
     const tb=document.querySelector('#tTop tbody');
-    tb.innerHTML=HUDTOP.map((h,i)=>'<tr'+(h.t0!=null?(' data-t="'+h.t0+'"'):'')+'><td>'+(i+1)+'</td><td>'+(h.t0!=null?fmt(h.t0):'—')+'–'+(h.t1!=null?fmt(h.t1):'—')+'</td><td>'+esc(h.hudLabel||fmtHud(h.hud))+'</td><td>'+esc(h.shields||'—')+'</td><td class="note">'+esc(h.exits||'—')+'</td><td class="note">'+esc(h.services||'—')+'</td><td class="note">'+esc(h.bridge||'—')+'</td></tr>').join('');
+    tb.innerHTML=HUDTOP.map((h,i)=>'<tr'+(h.t0!=null?(' data-t="'+h.t0+'"'):'')+'><td>'+(i+1)+'</td><td>'+(h.t0!=null?fmt(h.t0):'—')+'–'+(h.t1!=null?fmt(h.t1):'—')+(h.ocr_suspect?' <span class="kind-tag warn">含待核编号</span>':'')+'</td><td>'+esc(h.hudLabel||fmtHud(h.hud))+'</td><td>'+esc(h.shields||'—')+'</td><td class="note">'+esc(h.exits||'—')+'</td><td class="note">'+esc(h.services||'—')+'</td><td class="note">'+esc(h.bridge||'—')+'</td></tr>').join('');
     tb.addEventListener('click',(e)=>{ const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
   }
   if(REGIONS.length){
@@ -1730,7 +1732,7 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
   if(OBJECTS.length){
     $('hudObjWrap').style.display='';
     const tb=document.querySelector('#tObj tbody');
-    tb.innerHTML=OBJECTS.map((r,i)=>'<tr'+(r.t0!=null?(' data-t="'+r.t0+'"'):'')+'><td>'+(i+1)+'</td><td>'+(r.t0!=null?fmt(r.t0):'—')+'–'+(r.t1!=null?fmt(r.t1):'—')+'</td><td><span class="kind-tag '+(r.kind==='warning'?'warn':'')+'">'+esc(r.kindLabel||r.kind||'—')+'</span></td><td class="note">'+esc(r.text||'')+'</td><td>'+esc(r.hudLabel||fmtHud(r.hud))+'</td><td>'+((r.lat!=null&&r.lon!=null)?Number(r.lat).toFixed(5)+', '+Number(r.lon).toFixed(5):'—')+'</td></tr>').join('');
+    tb.innerHTML=OBJECTS.map((r,i)=>'<tr'+(r.t0!=null?(' data-t="'+r.t0+'"'):'')+'><td>'+(i+1)+'</td><td>'+(r.t0!=null?fmt(r.t0):'—')+'–'+(r.t1!=null?fmt(r.t1):'—')+'</td><td><span class="kind-tag '+(r.kind==='warning'?'warn':'')+'">'+esc(r.kindLabel||r.kind||'—')+'</span></td><td>'+(r.ocr_suspect?'<span class="kind-tag warn">待核</span>':'—')+'</td><td class="note">'+esc(r.text||'')+'</td><td>'+esc(r.hudLabel||fmtHud(r.hud))+'</td><td>'+((r.lat!=null&&r.lon!=null)?Number(r.lat).toFixed(5)+', '+Number(r.lon).toFixed(5):'—')+'</td></tr>').join('');
     tb.addEventListener('click',(e)=>{ const tr=e.target.closest('tr'); if(tr && tr.dataset.t) seek(parseFloat(tr.dataset.t)); });
   }
 })();
@@ -1748,7 +1750,7 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
   const meanV = QC.mean_speed_kmh!=null ? QC.mean_speed_kmh : (_vVals.length ? _vVals.reduce((a,b)=>a+b,0)/_vVals.length : 0);
   const cards = [
     ['1 · 路线几何', '<p>路线来自 <b>'+esc(META.route_engine||'osm')+'</b> 矢量：<b>'+R.lat.length+'</b> 个折点、<b>'+TOTAL.toFixed(3)+'</b> km，坐标系 <b>'+esc(META.crs||'EPSG:4326')+'</b>（WGS-84）。</p><p>分段 <b>'+SEG.length+'</b> 段，j='+esc(R.j!=null?R.j:'—')+'；跨高速/铁路等节点用折线交点求值（见 02 脚本）。</p>'],
-    ['2 · 时间锚点', '<p>共 <b>'+(D.anchors||[]).length+'</b> 个里程锚点（强 '+strong+' / 弱 '+weak+'，中位间隔 '+(QC.anchor_interval_median_s!=null?QC.anchor_interval_median_s:'—')+' s）；事件 <b>'+EV.length+'</b> 个、节点 <b>'+NODES.length+'</b> 个、分 P <b>'+Math.max(1,parts.length)+'</b> 个。</p><p>常规 15 s 巡检、复杂路段 4 s 加密；原始 [t,s] 锚点按局部间距推断强弱。</p>'],
+    ['2 · 时间锚点', '<p>共 <b>'+(D.anchors||[]).length+'</b> 个里程锚点（强 '+strong+' / 弱 '+weak+'，中位间隔 '+(QC.anchor_interval_median_s!=null?QC.anchor_interval_median_s:'—')+' s）；事件 <b>'+EV.length+'</b> 个、节点 <b>'+NODES.length+'</b> 个'+(parts.length?('、分 P <b>'+parts.length+'</b> 个'):'')+'。</p><p>锚点间隔分布见 QC 中位间隔；原始 [t,s] 锚点按局部间距推断强弱。</p>'],
     ['3 · 逐秒里程与速度', '<p>在 t–s 锚点上做保形 PCHIP 插值，逐秒求 s(t) 与 v(t)=s′(t)。最高 <b>'+Number(maxV).toFixed(1)+'</b> km/h，平均 '+Number(meanV).toFixed(1)+' km/h，超过 '+VWARN+' km/h 的尖峰 <b>'+spikes+'</b> 秒（clamp-mode='+esc(QC.clamp_mode||'warn')+'）。</p><p>速度异常参与置信度惩罚，不静默输出。</p>'],
     ['4 · 精度与质检', '<p>分 P 接缝误差 <b>'+(QC.seam_gap_km!=null?Number(QC.seam_gap_km).toFixed(4)+' km':'—')+'</b>；HUD 跳变点 <b>'+(QC.hud_outlier_count!=null?QC.hud_outlier_count:'—')+'</b> 个；置信度高/中/低 = '+conf.high+' / '+conf.mid+' / '+conf.low+'。</p><p>来源统计：'+Object.keys(sb).map(k=>esc(k)+' '+sb[k]).join(' · ')+'。</p>'],
   ];
@@ -1768,6 +1770,7 @@ $('expCsv').onclick=()=>download((META.bvid||'track')+'_per_second.csv','text/cs
     ['待复核节点', ((QC.missing_osm_nodes||[]).length) + ' 个未挂接 OSM（需按高德→百度→腾讯→官方资料回退核验）'],
     ['坐标系 / 引擎', (META.crs||'EPSG:4326') + ' / ' + (META.route_engine||'—')],
     ...(MARKS100.length ? [['百米里程点', MARKS100.length.toLocaleString() + ' 个（0.1 km 分辨率，按 HUD 角标与路线内插）']] : []),
+    ...(META.ocr_clean ? [['OCR 清洗', '已清洗并标待核：待核秒 ' + (META.ocr_clean.top_suspect_seconds||0) + ' s · objects 待核 ' + (META.ocr_clean.objects_ocr_suspect||0) + ' 条 · 复核项 ' + (META.ocr_clean.review_items||0) + ' 组（详见 ocr_review_queue.json）']] : []),
     ...(SIGNS.length ? [['路牌 / 标识目录', SIGNS.length + ' 条（实景 ' + SIGNS.filter(s=>s.src==='real').length + ' / HUD ' + SIGNS.filter(s=>s.src==='hud').length + '）']] : []),
     ...(EXITS.length ? [['出口 / 服务区 / 枢纽', EXITS.length + ' 条']] : []),
     ...((HUDTOP.length || REGIONS.length || LIMITS.length || OBJECTS.length) ? [['HUD 叠加总表', '预告 ' + HUDTOP.length + ' · 政区 ' + REGIONS.length + ' · 限速 ' + LIMITS.length + ' · 沿途提示 ' + OBJECTS.length]] : []),
