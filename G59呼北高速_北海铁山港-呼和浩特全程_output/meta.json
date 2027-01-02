@@ -1,0 +1,62 @@
+{
+ "bvid": "BV1a72nz5EPw",
+ "title": "【2795km北海至呼和浩特·全新贯通的南北大通道！】G59呼北高速(全程)(铁山港~保全街)自驾行车记录POV",
+ "record_date": "2026-11",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0,
+   "end_s": 12337,
+   "duration_s": 12338,
+   "video": "BV1a72nz5EPw p1（2026-11，1080p，12337 s，作者叠加政区/路名牌 HUD）",
+   "source": "bilibili playurl qn=80"
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osm+graph",
+ "speed_warn_kmh": 120.0,
+ "playback_speed": 8.0,
+ "playback_speed_estimated": false,
+ "speed_note": "视频为 8× 加速；轨迹按视频秒求解，sec.v 已除以倍速 8 折算为实际驾驶车速 (km/h)，sec.v_raw_video_kmh 为视频时间推进速度。",
+ "desc": "G59 呼北高速（反向）全程 POV；简介记载全长 2803.084 km、途经内蒙古/山西/河南/湖北/湖南/广西六省区、录制 2026 年 11 月、播放倍速 8 倍；作者 RDS_小霸王 等联合制作",
+ "dur": 12337,
+ "frame_interval_s": 15.0,
+ "dense_interval_s": 4.0,
+ "dense_range": [],
+ "source": "bili-api",
+ "frame_plan_file": "frame_plan.json",
+ "notes": [],
+ "hud_layout": "generic_hud",
+ "qc_summary": {
+  "official_km": 2803.084,
+  "total_km": 2720.255,
+  "method": "2 fps 全片 24672 帧（8 段并行）→ 三区域 4 s 低采样全片 OCR（top/road/next 各 3084 行）→ 63 段政区 + 69 个下一出口站名 + 11 段限速 + 12 段方向牌 → OSM relation 8164085 分段 Dijkstra + 桂林共线走廊与呼市接驳真实几何拼接成 19185 顶点 / 2720.255 km 全线 → 8× 匀速 s(t) → 03 解算",
+  "speed_calibration": "简介明确「播放倍速：8倍」（非估算）。路线 2720.255 km ÷ (12329−8) s × 3600 ÷ 8 ≈ 99.3 km/h 实际平均速度；按简介全长 2803.084 km ÷ (12337 s × 8 / 3600) ≈ 102.2 km/h；限速牌 80/100/120 与高速工况吻合；三者共同确认 8×",
+  "caveat": "无 0.1 km 里程读数/导航剩余公里数；逐秒里程为 HUD 切换 + OSM 节点联合标定的插值曲线",
+  "frame_plan": "01 通用抽帧计划；实际 HUD OCR 采用 2 fps 抽帧 + 4 s 低采样多区域",
+  "km_total": 2720.255,
+  "exit_count": 5,
+  "calibration": "简介明确「播放倍速：8倍」（非估算）。路线 2720.255 km ÷ (12329−8) s × 3600 ÷ 8 ≈ 99.3 km/h 实际平均速度；按简介全长 2803.084 km ÷ (12337 s × 8 / 3600) ≈ 102.2 km/h；限速牌 80/100/120 与高速工况吻合；三者共同确认 8×"
+ },
+ "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝色政区牌 + 左下白底路名牌（中文/拼音）+ 右上水印；无 0.1 km 里程读数、无剩余公里数、无速度表",
+ "frame_count": 24672,
+ "km_total": 2720.255,
+ "hud_capture": {
+  "frames": "ffmpeg fps=2 全片抽帧 → 24672 帧（1920×1080），t=(i-1)/2；三区域 step=8（4 s 间隔）全片 OCR，各 3084 行",
+  "ocr_region": "top=(0,0,900,200) 顶部蓝/绿描边政区牌；road=(0,880,450,1080) 左下白底国家高速盾牌/方向牌/路名牌与政区中文卡；next=(700,930,1220,1080) 中下方「下一出口」信息卡（站名、连接线、圆形限速）",
+  "marks100": "无 0.1 km 里程读数，marks100=[]；下一出口卡给出站名/限速/连接线，不是剩余公里数"
+ },
+ "source_notes": "OSM Overpass：relation 8164085（G59 呼北高速）6501 个 way member 分 17 批取 out geom（6499 条含几何）+ 桂林走廊 `way[ref~G59]|name~呼北高速` 补查 + 呼市接驳 bbox 查询；端点图 `key=(round(lat,6),round(lon,6))` + 0.2 km 保守桥接 + 按连通分量分段 Dijkstra（8 段共 2538.196 km）。断带 24.547N→25.627N 无 ref=G59 的独立 way，改用该走廊内**实际存在的 motorway 几何**（G65 包茂/G72;G76 泉南/S2201 桂林绕城/G78 汕昆/G59，BR=2.0，170.495 km）接续；呼市末端 9.924 km 用 G59 + motorway_link 真实几何补齐；段间 5 处 0.210–0.448 km 微小间隙直接拼接。合计 19185 顶点 / 2720.255 km，起点 (21.56378,109.50981) 北海铁山港，终点 (40.76066,111.80554) 呼和浩特赛罕区",
+ "hud_layout_choice": "非 G92 面板版式：sec.hud 为文本摘要、sec.top 为牌面整句、sec.remain_km 全空；clean_dataset 走通用分支",
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 0
+  }
+ }
+}

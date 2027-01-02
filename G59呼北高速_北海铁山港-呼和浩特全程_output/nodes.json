@@ -1,0 +1,72 @@
+[
+ {
+  "name": "博白服务区",
+  "kind": "service",
+  "t": 423.5,
+  "s": 91.727,
+  "km": 91.727,
+  "lat": 22.15613,
+  "lon": 109.957271,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "OSM way(845363804/845363805) 博白服务区，投影偏差 0.079 km；对应 next 区「博白」站名 372–400 s；路线投影 s=91.727 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "name": "东岳观服务区",
+  "kind": "service",
+  "t": 5034.4,
+  "s": 1109.747,
+  "km": 1109.747,
+  "lat": 29.527976,
+  "lon": 111.028797,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "OSM way(1436359967) 东岳观服务区，投影偏差 0.095 km；对应 next 区「东岳观」4780–4792 s；路线投影 s=1109.747 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "name": "宜都东",
+  "kind": "junction",
+  "t": 5601.3,
+  "s": 1234.889,
+  "km": 1234.889,
+  "lat": 30.370615,
+  "lon": 111.485509,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "OSM node(5172643572) 宜都东，投影偏差 0.000 km；对应 next 区「宜都东」5392–5420 s；路线投影 s=1234.889 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "name": "寺坪服务区",
+  "kind": "service",
+  "t": 6567.8,
+  "s": 1448.283,
+  "km": 1448.283,
+  "lat": 31.995235,
+  "lon": 111.119147,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "OSM way(1094507934) 寺坪服务区，投影偏差 0.084 km；对应 next 区「寺坪」6340–6428 s；路线投影 s=1448.283 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "name": "大宁",
+  "kind": "junction",
+  "t": 9385.3,
+  "s": 2070.35,
+  "km": 2070.35,
+  "lat": 36.466213,
+  "lon": 110.786885,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "OSM node(9856594396) 大宁互通，投影偏差 0.000 km；对应 next 区「大宁站」9176–9276 s；路线投影 s=2070.350 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ }
+]
