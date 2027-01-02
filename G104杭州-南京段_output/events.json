@@ -8,7 +8,9 @@
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧核对：HUD 里程 0.0km、行政区「浙江省 萧山县 长河镇」；视频简介「本集起点为萧山江一村(现杭州市滨江区)」",
   "img": "ev_01_start",
-  "s": 0.0
+  "s": 0.0,
+  "lat": 30.200766,
+  "lon": 120.191523
  },
  {
   "t": 5,
@@ -17,7 +19,9 @@
   "source": "real_sign",
   "raw_crs": "EPSG:4326",
   "img": "ev_00_intro",
-  "desc": "片头文字卡：本系列以原始路线还原为主；本期大部分G104现行路线已改线修建新一级路，故多走小路；行政区划采用上世纪旧称仅供娱乐；句容以后走80年代划为104国道后的句淳公路，途经江陵(江宁)东山镇；部分路段UP也曾走错；视频约4倍速，实际驾驶约9小时。"
+  "desc": "片头文字卡：本系列以原始路线还原为主；本期大部分G104现行路线已改线修建新一级路，故多走小路；行政区划采用上世纪旧称仅供娱乐；句容以后走80年代划为104国道后的句淳公路，途经江陵(江宁)东山镇；部分路段UP也曾走错；视频约4倍速，实际驾驶约9小时。",
+  "lat": 30.200766,
+  "lon": 120.191523
  },
  {
   "t": 95,
@@ -26,7 +30,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.1879189,
+  "lon": 120.1624451
  },
  {
   "t": 145,
@@ -36,7 +42,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "HUD 横幅原文；桥名/长度/建成年份与实景桥栏一致；t=145 里程 5.9 km，t=170 里程 7.4 km",
-  "img": "ev_02_qiantang_bridge"
+  "img": "ev_02_qiantang_bridge",
+  "lat": 30.1932241,
+  "lon": 120.1356409
  },
  {
   "t": 160,
@@ -45,7 +53,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.2001296,
+  "lon": 120.1321751
  },
  {
   "t": 305,
@@ -54,7 +64,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.2404302,
+  "lon": 120.1537713
  },
  {
   "t": 370,
@@ -64,7 +76,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=370 隧道入口门楣「西湖隧道」；t=380 隧道内；t=390 出隧道后道路牌变「环城西路」",
-  "img": "ev_03_xihu_tunnel"
+  "img": "ev_03_xihu_tunnel",
+  "lat": 30.2576937,
+  "lon": 120.1548952
  },
  {
   "t": 385,
@@ -73,7 +87,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.2666267,
+  "lon": 120.1523354
  },
  {
   "t": 390,
@@ -83,7 +99,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=390 HUD 蓝牌「环城西路」+ 行政区「浙江省 杭州市 下城区」",
-  "img": "ev_04_huancheng_west"
+  "img": "ev_04_huancheng_west",
+  "lat": 30.268929,
+  "lon": 120.15166
  },
  {
   "t": 420,
@@ -92,7 +110,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.2786841,
+  "lon": 120.1484105
  },
  {
   "t": 505,
@@ -101,7 +121,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.304896,
+  "lon": 120.126196
  },
  {
   "t": 630,
@@ -110,7 +132,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.3402772,
+  "lon": 120.0938211
  },
  {
   "t": 725,
@@ -119,7 +143,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.366176,
+  "lon": 120.064184
  },
  {
   "t": 840,
@@ -128,7 +154,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.3849694,
+  "lon": 120.0169868
  },
  {
   "t": 900,
@@ -138,7 +166,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=910 横幅原文；shield OCR 在 t=905-940 为空；t=945 恢复 G104",
-  "img": "ev_05_liangzhu_detour"
+  "img": "ev_05_liangzhu_detour",
+  "lat": 30.3882864,
+  "lon": 120.0019847
  },
  {
   "t": 960,
@@ -147,7 +177,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.3974081,
+  "lon": 119.9674668
  },
  {
   "t": 1090,
@@ -156,7 +188,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.3995449,
+  "lon": 119.9531658
  },
  {
   "t": 1150,
@@ -165,7 +199,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.4094036,
+  "lon": 119.9291374
  },
  {
   "t": 1325,
@@ -174,7 +210,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.4618629,
+  "lon": 119.9462573
  },
  {
   "t": 1485,
@@ -183,7 +221,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.5368794,
+  "lon": 119.9598093
  },
  {
   "t": 1685,
@@ -192,7 +232,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.5642367,
+  "lon": 119.9533345
  },
  {
   "t": 1700,
@@ -202,7 +244,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=1710 横幅原文；shield OCR 在 t=1705-1715 为空",
-  "img": "ev_06_sanqiao_closed"
+  "img": "ev_06_sanqiao_closed",
+  "lat": 30.5702402,
+  "lon": 119.9538964
  },
  {
   "t": 1800,
@@ -211,7 +255,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.6288558,
+  "lon": 119.9665246
  },
  {
   "t": 1975,
@@ -220,7 +266,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.7032254,
+  "lon": 120.0558937
  },
  {
   "t": 2175,
@@ -229,7 +277,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.8143063,
+  "lon": 120.0674698
  },
  {
   "t": 2265,
@@ -238,7 +288,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.8622876,
+  "lon": 120.101716
  },
  {
   "t": 2375,
@@ -247,7 +299,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.8892282,
+  "lon": 120.0480942
  },
  {
   "t": 2380,
@@ -257,7 +311,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=2400、t=2690 双盾牌；shield OCR「G3 O / G318 + G104」",
-  "img": "ev_07_g318"
+  "img": "ev_07_g318",
+  "lat": 30.8911058,
+  "lon": 120.0460979
  },
  {
   "t": 2480,
@@ -266,7 +322,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.9219714,
+  "lon": 120.0043513
  },
  {
   "t": 2630,
@@ -275,7 +333,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.9813934,
+  "lon": 119.9412711
  },
  {
   "t": 2690,
@@ -284,7 +344,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 30.9991633,
+  "lon": 119.9138888
  },
  {
   "t": 2800,
@@ -293,7 +355,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.0226675,
+  "lon": 119.9121204
  },
  {
   "t": 2920,
@@ -302,7 +366,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.0715199,
+  "lon": 119.9180647
  },
  {
   "t": 3135,
@@ -311,7 +377,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.1731647,
+  "lon": 119.9135637
  },
  {
   "t": 3140,
@@ -321,7 +389,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=3135 浙江长兴夹浦乡 157.6km；t=3140 江苏宜兴洑东乡 158.1km，画面收费站",
-  "img": "ev_08_province"
+  "img": "ev_08_province",
+  "lat": 31.1748559,
+  "lon": 119.9130183
  },
  {
   "t": 3265,
@@ -330,7 +400,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.2251413,
+  "lon": 119.8519453
  },
  {
   "t": 3345,
@@ -339,7 +411,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.2593739,
+  "lon": 119.8369076
  },
  {
   "t": 3450,
@@ -348,7 +422,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.3231907,
+  "lon": 119.8249524
  },
  {
   "t": 3565,
@@ -357,7 +433,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.3689018,
+  "lon": 119.8109652
  },
  {
   "t": 3610,
@@ -366,7 +444,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.394396,
+  "lon": 119.804243
  },
  {
   "t": 3655,
@@ -375,7 +455,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.3885018,
+  "lon": 119.7905126
  },
  {
   "t": 3795,
@@ -384,7 +466,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.409128,
+  "lon": 119.7104195
  },
  {
   "t": 3880,
@@ -393,7 +477,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.3970731,
+  "lon": 119.6598065
  },
  {
   "t": 3970,
@@ -403,7 +489,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=3985 横幅原文；shield OCR 在 t=3970-4005 为空",
-  "img": "ev_09_xushe_bridge"
+  "img": "ev_09_xushe_bridge",
+  "lat": 31.3921133,
+  "lon": 119.6263003
  },
  {
   "t": 4040,
@@ -412,7 +500,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.395435,
+  "lon": 119.5816816
  },
  {
   "t": 4135,
@@ -421,7 +511,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.4011695,
+  "lon": 119.5287851
  },
  {
   "t": 4150,
@@ -430,7 +522,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.4036591,
+  "lon": 119.5196101
  },
  {
   "t": 4235,
@@ -439,7 +533,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.4217318,
+  "lon": 119.4914874
  },
  {
   "t": 4325,
@@ -448,7 +544,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.4291954,
+  "lon": 119.4726846
  },
  {
   "t": 4390,
@@ -457,7 +555,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.431458,
+  "lon": 119.437006
  },
  {
   "t": 4400,
@@ -466,7 +566,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.430162,
+  "lon": 119.4284869
  },
  {
   "t": 4510,
@@ -475,7 +577,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.4256065,
+  "lon": 119.350572
  },
  {
   "t": 4540,
@@ -484,7 +588,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.4393523,
+  "lon": 119.3429719
  },
  {
   "t": 4595,
@@ -493,7 +599,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.4676565,
+  "lon": 119.3191892
  },
  {
   "t": 4680,
@@ -502,7 +610,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.5114239,
+  "lon": 119.2852487
  },
  {
   "t": 4765,
@@ -511,7 +621,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.5688044,
+  "lon": 119.2453412
  },
  {
   "t": 4860,
@@ -520,7 +632,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.6452685,
+  "lon": 119.2343111
  },
  {
   "t": 4965,
@@ -529,7 +643,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.7195543,
+  "lon": 119.2258044
  },
  {
   "t": 4970,
@@ -538,7 +654,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.7237753,
+  "lon": 119.2235496
  },
  {
   "t": 5120,
@@ -547,7 +665,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.8077085,
+  "lon": 119.1889268
  },
  {
   "t": 5220,
@@ -556,7 +676,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.8504172,
+  "lon": 119.1802497
  },
  {
   "t": 5380,
@@ -565,7 +687,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.941005,
+  "lon": 119.1606739
  },
  {
   "t": 5555,
@@ -574,7 +698,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.9274433,
+  "lon": 119.1136243
  },
  {
   "t": 5645,
@@ -583,7 +709,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.924621,
+  "lon": 119.0719381
  },
  {
   "t": 5790,
@@ -592,7 +720,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.9324746,
+  "lon": 118.9884225
  },
  {
   "t": 6005,
@@ -601,7 +731,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.9449055,
+  "lon": 118.8809095
  },
  {
   "t": 6130,
@@ -610,7 +742,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.9574364,
+  "lon": 118.8468139
  },
  {
   "t": 6245,
@@ -619,7 +753,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.9637044,
+  "lon": 118.8132333
  },
  {
   "t": 6300,
@@ -628,7 +764,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 31.9825633,
+  "lon": 118.7983866
  },
  {
   "t": 6390,
@@ -637,7 +775,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 32.0082112,
+  "lon": 118.7761573
  },
  {
   "t": 6390,
@@ -647,7 +787,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=6390 双盾牌 + 行政区；OCR 盾牌自 t=6390 起含 G205（部分帧被遮挡未识别）",
-  "img": "ev_10_qinhuai"
+  "img": "ev_10_qinhuai",
+  "lat": 32.0082112,
+  "lon": 118.7761573
  },
  {
   "t": 6430,
@@ -657,7 +799,9 @@
   "source": "real_sign",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=6430 画面明城墙；实际经过中华门东侧/中华路一带",
-  "img": "ev_11_zhonghuamen"
+  "img": "ev_11_zhonghuamen",
+  "lat": 32.0143665,
+  "lon": 118.7770681
  },
  {
   "t": 6490,
@@ -666,7 +810,9 @@
   "kind": "city",
   "source": "hud",
   "raw_crs": "EPSG:4326",
-  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s",
+  "lat": 32.0226684,
+  "lon": 118.7755831
  },
  {
   "t": 6620,
@@ -676,7 +822,9 @@
   "source": "hud",
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=6620 行政区 + 346.1km",
-  "img": "ev_12_baixia"
+  "img": "ev_12_baixia",
+  "lat": 32.0420616,
+  "lon": 118.7794036
  },
  {
   "t": 6645,
@@ -687,6 +835,8 @@
   "raw_crs": "EPSG:4326",
   "verify_note": "原帧 t=6640-6645 里程 346.2km；视频 6650 起淡出",
   "img": "ev_13_end",
-  "s": 346.2
+  "s": 346.2,
+  "lat": 32.0420616,
+  "lon": 118.7794036
  }
 ]

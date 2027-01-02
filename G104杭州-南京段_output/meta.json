@@ -1,25 +1,27 @@
 {
-  "bvid": "BV1jxaf6GEob",
-  "title": "【穿过两座历史古都】G104国道京福线下行全程POV第5集(杭州-南京段)行车POV",
-  "record_date": "2025-09-30",
-  "parts": [
-    {
-      "p": 1,
-      "start_s": 0.0,
-      "end_s": 6656.0,
-      "duration_s": 6657.0
-    }
-  ],
-  "part_offsets": [
-    0
-  ],
-  "dur": 6656,
-  "crs": "EPSG:4326",
-  "route_engine": "",
-  "frame_interval_s": 15.0,
-  "dense_interval_s": 4.0,
-  "dense_range": [],
-  "source": "offline-manifest",
-  "frame_plan_file": "frame_plan.json",
-  "notes": []
+ "bvid": "BV1jxaf6GEob",
+ "title": "【穿过两座历史古都】G104国道京福线下行全程POV第5集(杭州-南京段)行车POV",
+ "record_date": "2025-09-30",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0.0,
+   "end_s": 6656.0,
+   "duration_s": 6657.0
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "dur": 6656,
+ "crs": "EPSG:4326",
+ "route_engine": "brouter-shortest + osrm + 旧G104沿线老街小巷人工核对 + 视频里程尺标定（route v2）",
+ "frame_interval_s": 15.0,
+ "dense_interval_s": 4.0,
+ "dense_range": [],
+ "source": "offline-manifest",
+ "frame_plan_file": "frame_plan.json",
+ "notes": [],
+ "route_version": "v2",
+ "route_note": "v2 路线修正：原 OSRM 22 点折线几何 377.84km（偏离旧G104、多处走新路/高架/城市外围绕行），现按视频里程尺、行政区旧称、路名牌/桥隧/景区标识与原帧小地图逐段核对，用 BRouter shortest/OSRM 沿旧G104及沿线老街小巷重建（杭州莫干山路—良渚古城外围—瓶窑老街—彭公—上柏—武康—三桥/埭溪/青山—湖州老城—李家巷—长兴雉城—夹浦—洑东—丁蜀/川埠/铜峰—宜兴—红塔/徐丰—徐舍—潘家坝—溧阳平陵路—南渡/旧县/上兴/袁巷/天王—句容—石狮/土桥/淳化—东山—卡子门—中华门—新街口）；几何长 356.77km，按 36 个视频里程尺/地标点分段标定到 HUD 里程 346.2km。已知残留：良渚古城遗址公园段作者因老104封闭有约1.5km 掉头绕行未复刻（按可通行道路抄近）；东山—中华门段约1.3km 的一处老门东/夫子庙小绕行未单独引入。"
 }

@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","name":"part2","metadata":{"bvid":"BV1jxaf6GEob","crs":"EPSG:4326","route_engine":"osrm-pairwise + 视频里程尺分段标定","layer":"part2","count":0},"features":[]}
+{"type": "FeatureCollection", "name": "part2", "metadata": {"bvid": "BV1jxaf6GEob", "crs": "EPSG:4326", "route_engine": "osrm-pairwise + 视频里程尺分段标定", "layer": "part2", "count": 0}, "features": []}
