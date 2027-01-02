@@ -1,0 +1,30 @@
+[
+ {
+  "name": "G2003罗城",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 37.75031,
+  "lon": 112.478564,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 G5京昆高速"
+ },
+ {
+  "name": "吴堡黄河大桥",
+  "kind": "end",
+  "t": 1467.0,
+  "s": 226.539,
+  "km": 226.539,
+  "lat": 37.451069,
+  "lon": 110.701611,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 榆林市G20青银高速"
+ }
+]

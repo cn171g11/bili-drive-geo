@@ -1,0 +1,30 @@
+[
+ {
+  "name": "沙尔沁互通",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 40.554809,
+  "lon": 110.253773,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 包头市G6京藏高速"
+ },
+ {
+  "name": "蒙陕界",
+  "kind": "end",
+  "t": 1206.0,
+  "s": 194.425,
+  "km": 194.425,
+  "lat": 39.066229,
+  "lon": 109.785483,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 榆林市G65包茂高速"
+ }
+]

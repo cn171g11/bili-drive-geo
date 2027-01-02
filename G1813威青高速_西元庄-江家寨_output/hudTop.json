@@ -1,0 +1,62 @@
+[
+ {
+  "t0": 0,
+  "t1": 119,
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 36.331453,
+  "lon": 120.345844,
+  "shields": "G20",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G20 济南/银川方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 120,
+  "t1": 1319,
+  "hud": null,
+  "hudLabel": "",
+  "km": 18.47,
+  "lat": 36.421097,
+  "lon": 120.311217,
+  "shields": "G1813",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G1813 威海方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1320,
+  "t1": 1574,
+  "hud": null,
+  "hudLabel": "",
+  "km": 203.172,
+  "lat": 37.076407,
+  "lon": 121.918728,
+  "shields": "G18",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G18 威海方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1575,
+  "t1": 1591,
+  "hud": null,
+  "hudLabel": "",
+  "km": 242.421,
+  "lat": 37.362892,
+  "lon": 122.157826,
+  "shields": "G20",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G20 济南/银川方向",
+  "ocr_suspect": false
+ }
+]

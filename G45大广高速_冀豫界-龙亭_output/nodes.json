@@ -1,0 +1,30 @@
+[
+ {
+  "name": "冀豫界",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 36.216369,
+  "lon": 115.144462,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 邯郸市G45大广高速"
+ },
+ {
+  "name": "龙亭",
+  "kind": "end",
+  "t": 1273.0,
+  "s": 193.159,
+  "km": 193.159,
+  "lat": 34.849577,
+  "lon": 114.365055,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 开封市安远门大道"
+ }
+]

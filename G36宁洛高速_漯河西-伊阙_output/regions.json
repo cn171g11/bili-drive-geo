@@ -1,0 +1,122 @@
+[
+ {
+  "t": 0,
+  "name": "河南省漯河市源汇区",
+  "full": "河南省漯河市源汇区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 33.540311,
+  "lon": 114.001525,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 150,
+  "name": "河南省漯河市舞阳县",
+  "full": "河南省漯河市舞阳县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 23.548,
+  "lat": 33.51034,
+  "lon": 113.775774,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 300,
+  "name": "河南省平顶山市叶县",
+  "full": "河南省平顶山市叶县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 47.095,
+  "lat": 33.564974,
+  "lon": 113.538473,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 450,
+  "name": "河南省平顶山市湛河区",
+  "full": "河南省平顶山市湛河区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 70.643,
+  "lat": 33.670125,
+  "lon": 113.320961,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 540,
+  "name": "河南省平顶山市新华区",
+  "full": "河南省平顶山市新华区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 84.772,
+  "lat": 33.761042,
+  "lon": 113.22041,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 600,
+  "name": "河南省平顶山市宝丰县",
+  "full": "河南省平顶山市宝丰县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 94.191,
+  "lat": 33.779055,
+  "lon": 113.150132,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 780,
+  "name": "河南省平顶山市汝州市",
+  "full": "河南省平顶山市汝州市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 122.448,
+  "lat": 33.940617,
+  "lon": 113.033034,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1110,
+  "name": "河南省洛阳市汝阳县",
+  "full": "河南省洛阳市汝阳县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 174.253,
+  "lat": 34.236934,
+  "lon": 112.623844,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1170,
+  "name": "河南省洛阳市伊川县",
+  "full": "河南省洛阳市伊川县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 183.672,
+  "lat": 34.291584,
+  "lon": 112.549032,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1350,
+  "name": "河南省洛阳市洛龙区",
+  "full": "河南省洛阳市洛龙区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 211.929,
+  "lat": 34.514307,
+  "lon": 112.473452,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

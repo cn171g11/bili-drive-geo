@@ -1,0 +1,30 @@
+[
+ {
+  "name": "曹范北",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 36.633248,
+  "lon": 117.374523,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 旅游路"
+ },
+ {
+  "name": "峡山北枢纽",
+  "kind": "end",
+  "t": 1400.0,
+  "s": 213.462,
+  "km": 213.462,
+  "lat": 36.588436,
+  "lon": 119.556025,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 G20青银高速"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "t0": 0,
+  "t1": 1692,
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 40.047266,
+  "lon": 119.816203,
+  "shields": "",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "沈阳/哈尔滨方向",
+  "ocr_suspect": false
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "name": "杭垓",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 30.562064,
+  "lon": 119.42274,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 湖州市黄麻线"
+ },
+ {
+  "name": "白滩港大桥",
+  "kind": "end",
+  "t": 1353.0,
+  "s": 183.126,
+  "km": 183.126,
+  "lat": 30.948392,
+  "lon": 120.999316,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 上海市金山区S32申嘉湖高速"
+ }
+]

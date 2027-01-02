@@ -1,0 +1,58 @@
+{
+ "bvid": "BV1Vm421J7Ri",
+ "title": "【268km·纵贯冀西！】G5京昆高速(河北段)(京冀界~冀晋界/神水泉隧道)自驾行车记录〔POV525〕（京冀界→神水泉隧道，G5京昆高速）",
+ "owner": "RDS_小霸王",
+ "author": "RDS_小霸王",
+ "url": "https://www.bilibili.com/video/BV1Vm421J7Ri/",
+ "record_date": "2024-2",
+ "dur": 1781,
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0,
+   "end_s": 1781,
+   "duration_s": 1782
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osrm",
+ "speed_warn_kmh": 130.0,
+ "playback_speed": 5.0,
+ "playback_speed_estimated": true,
+ "speed_note": "作者简介未显式标注倍速；按 RDS_小霸王 2024–2026 高速 POV 系列惯例/简介记录里程 267.7 km ÷ 时长 1781 s 校核，采用 5× 估算（playback_speed_estimated=true，按 5× 折算平均车速约 108.2 km/h）。sec.v 已除以 5 折算，sec.v_raw_video_kmh 保留视频时间速度。",
+ "hud_layout": "generic_hud",
+ "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝/绿描边政区牌 + 左下白底路名牌（高速盾牌+方向+英文）+ 中下“下一出口”白卡与圆形限速牌 + 右上/左侧水印；无 0.1 km 里程读数、无速度表、无小地图",
+ "km_total": 280.659,
+ "official_km": 267.7,
+ "desc": "河北高速POV(159)\n\n拍摄日期：2024.2\n行车路线：https://surl.amap.com/2gOZ8E4U60t\n记录里程：267.7km\n途经省市：河北省保定市、石家庄市\n\n途经道路：\nG5京昆高速\n(中间部分路段与S71西柏坡高速共线)\n\n特别鸣谢：@sucresucre 提供原素材\n\n本期刷新个人单期最长距离POV记录",
+ "source_notes": "路线：作者简介高德路线短链（https://surl.amap.com/2gOZ8E4U60t）解析起终点/途经点坐标（北京市房山区G5京昆高速(39.52505,115.74796)；G5京昆高速(38.83340,115.05611)；阳泉市G5京昆高速(38.06896,113.85293)），OSRM 公共路由（OSM 数据）生成 280.66 km 折线（2023 顶点），与简介记录里程 267.7 km 相差 +4.8%。抽帧 480p（852×480，qn=32）每 15 s 一帧共 120 帧，RapidOCR 识别顶部政区（每 30 s 全采）、左下路名牌（像素变化触发）、中下“下一出口”卡（像素变化触发）。倍速：简介未标注，按系列惯例取 5×（估算，playback_speed_estimated=true）。锚点仅起终点（OSRM 路线 km）与 15 s 插值弱锚点；政区/出口/限速事件时刻来自 15–30 s OCR 采样（±15–30 s），里程为匀速 s(t) 插值，非 HUD 里程读数。",
+ "hud_capture": {
+  "frames": "480p（852×480，qn=32）每 15 s 抽帧，共 120 帧（t=0…1781）；顶部政区每 30 s OCR，路名牌/下一出口卡像素变化触发 OCR",
+  "ocr_region": "top=(0,0,520,85) 顶部政区牌；road=(0,372,235,480) 左下路名牌；next=(302,398,578,480) 中下“下一出口”卡（含量限圆牌）",
+  "windows": "15 s 定步长 + 像素变化触发（路名牌/下一出口）",
+  "marks100": "无 0.1 km 里程读数，marks100=[]；不编造百米点"
+ },
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 2
+  }
+ },
+ "qc_summary": {
+  "dur_s": 1781,
+  "total_km": 280.659,
+  "official_km": 267.7,
+  "playback_speed": 5.0,
+  "playback_speed_estimated": true,
+  "route_note": "OSRM 280.66 km vs 简介 267.7 km（+4.8%）",
+  "station_count": 22,
+  "region_count": 12,
+  "speed_warn_kmh": 130.0,
+  "speed_warn_note": "高速工况限速 120 km/h（部分路段 100/110）；5× 折算后视频匀速推进，最高 120–125 km/h，阈值 130 km/h；未做静默修改"
+ }
+}

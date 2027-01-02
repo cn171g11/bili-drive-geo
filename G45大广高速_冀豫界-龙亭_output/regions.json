@@ -1,0 +1,110 @@
+[
+ {
+  "t": 0,
+  "name": "河南省濮阳市南乐县",
+  "full": "河南省濮阳市南乐县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 36.216369,
+  "lon": 115.144462,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 150,
+  "name": "河南省濮阳市清丰县",
+  "full": "河南省濮阳市清丰县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 22.76,
+  "lat": 36.087238,
+  "lon": 115.125593,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 330,
+  "name": "河南省濮阳市华龙区",
+  "full": "河南省濮阳市华龙区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 50.073,
+  "lat": 35.87927,
+  "lon": 115.002241,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 450,
+  "name": "河南省濮阳市濮阳县",
+  "full": "河南省濮阳市濮阳县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 68.281,
+  "lat": 35.731767,
+  "lon": 114.922965,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 540,
+  "name": "河南省安阳市滑县",
+  "full": "河南省安阳市滑县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 81.937,
+  "lat": 35.617824,
+  "lon": 114.880262,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 810,
+  "name": "河南省新乡市长垣市",
+  "full": "河南省新乡市长垣市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 122.906,
+  "lat": 35.323504,
+  "lon": 114.632193,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 930,
+  "name": "河南省新乡市封丘县",
+  "full": "河南省新乡市封丘县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 141.114,
+  "lat": 35.165574,
+  "lon": 114.596358,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1170,
+  "name": "河南省开封市顺河回族区",
+  "full": "河南省开封市顺河回族区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 177.53,
+  "lat": 34.851981,
+  "lon": 114.505131,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1230,
+  "name": "河南省开封市龙亭区",
+  "full": "河南省开封市龙亭区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 186.635,
+  "lat": 34.835313,
+  "lon": 114.419268,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "t0": 0,
+  "t1": 209,
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 22.300486,
+  "lon": 113.427763,
+  "shields": "S32",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "S32 阳江方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 210,
+  "t1": 1386,
+  "hud": null,
+  "hudLabel": "",
+  "km": 29.371,
+  "lat": 22.20957,
+  "lon": 113.209701,
+  "shields": "S32",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "斗门服务区",
+  "ocr_suspect": false
+ }
+]

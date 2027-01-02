@@ -1,0 +1,30 @@
+[
+ {
+  "name": "盘锦枢纽",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 41.22087,
+  "lon": 121.948851,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 盘锦市G16丹锡高速"
+ },
+ {
+  "name": "辽冀界",
+  "kind": "end",
+  "t": 1592.0,
+  "s": 245.685,
+  "km": 245.685,
+  "lat": 40.047471,
+  "lon": 119.817777,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 秦皇岛市G1京哈高速"
+ }
+]

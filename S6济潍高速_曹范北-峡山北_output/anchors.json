@@ -1,0 +1,2812 @@
+[
+ {
+  "t": 0.0,
+  "s": 0.0,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "起点：曹范北",
+  "note": "高德路线短链起点 https://surl.amap.com/mDnXxNV12ay9，OSRM 路线 0 km；视频 0s 起 HUD 完整",
+  "suspect": false
+ },
+ {
+  "t": 5.0,
+  "s": 0.7624,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 10.0,
+  "s": 1.5247,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 15.0,
+  "s": 2.2871,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 20.0,
+  "s": 3.0495,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 25.0,
+  "s": 3.8118,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 30.0,
+  "s": 4.5742,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 35.0,
+  "s": 5.3365,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 40.0,
+  "s": 6.0989,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 45.0,
+  "s": 6.8613,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 50.0,
+  "s": 7.6236,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 55.0,
+  "s": 8.386,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 60.0,
+  "s": 9.1484,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 65.0,
+  "s": 9.9107,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 70.0,
+  "s": 10.6731,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 75.0,
+  "s": 11.4354,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 80.0,
+  "s": 12.1978,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 85.0,
+  "s": 12.9602,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 90.0,
+  "s": 13.7225,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 95.0,
+  "s": 14.4849,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 100.0,
+  "s": 15.2473,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 105.0,
+  "s": 16.0096,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 110.0,
+  "s": 16.772,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 115.0,
+  "s": 17.5343,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 120.0,
+  "s": 18.2967,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 125.0,
+  "s": 19.0591,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 130.0,
+  "s": 19.8214,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 135.0,
+  "s": 20.5838,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 140.0,
+  "s": 21.3462,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 145.0,
+  "s": 22.1085,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 150.0,
+  "s": 22.8709,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 155.0,
+  "s": 23.6332,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 160.0,
+  "s": 24.3956,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 165.0,
+  "s": 25.158,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 170.0,
+  "s": 25.9203,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 175.0,
+  "s": 26.6827,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 180.0,
+  "s": 27.4451,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 185.0,
+  "s": 28.2074,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 190.0,
+  "s": 28.9698,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 195.0,
+  "s": 29.7322,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 200.0,
+  "s": 30.4945,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 205.0,
+  "s": 31.2569,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 210.0,
+  "s": 32.0192,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 215.0,
+  "s": 32.7816,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 220.0,
+  "s": 33.544,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 225.0,
+  "s": 34.3063,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 230.0,
+  "s": 35.0687,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 235.0,
+  "s": 35.8311,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 240.0,
+  "s": 36.5934,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 245.0,
+  "s": 37.3558,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 250.0,
+  "s": 38.1181,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 255.0,
+  "s": 38.8805,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 260.0,
+  "s": 39.6429,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 265.0,
+  "s": 40.4052,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 270.0,
+  "s": 41.1676,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 275.0,
+  "s": 41.93,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 280.0,
+  "s": 42.6923,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 285.0,
+  "s": 43.4547,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 290.0,
+  "s": 44.217,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 295.0,
+  "s": 44.9794,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 300.0,
+  "s": 45.7418,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 305.0,
+  "s": 46.5041,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 310.0,
+  "s": 47.2665,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 315.0,
+  "s": 48.0289,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 320.0,
+  "s": 48.7912,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 325.0,
+  "s": 49.5536,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 330.0,
+  "s": 50.3159,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 335.0,
+  "s": 51.0783,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 340.0,
+  "s": 51.8407,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 345.0,
+  "s": 52.603,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 350.0,
+  "s": 53.3654,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 355.0,
+  "s": 54.1278,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 360.0,
+  "s": 54.8901,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 365.0,
+  "s": 55.6525,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 370.0,
+  "s": 56.4149,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 375.0,
+  "s": 57.1772,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 380.0,
+  "s": 57.9396,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 385.0,
+  "s": 58.7019,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 390.0,
+  "s": 59.4643,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 395.0,
+  "s": 60.2267,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 400.0,
+  "s": 60.989,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 405.0,
+  "s": 61.7514,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 410.0,
+  "s": 62.5138,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 415.0,
+  "s": 63.2761,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 420.0,
+  "s": 64.0385,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 425.0,
+  "s": 64.8008,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 430.0,
+  "s": 65.5632,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 435.0,
+  "s": 66.3256,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 440.0,
+  "s": 67.0879,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 445.0,
+  "s": 67.8503,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 450.0,
+  "s": 68.6127,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 455.0,
+  "s": 69.375,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 460.0,
+  "s": 70.1374,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 465.0,
+  "s": 70.8997,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 470.0,
+  "s": 71.6621,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 475.0,
+  "s": 72.4245,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 480.0,
+  "s": 73.1868,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 485.0,
+  "s": 73.9492,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 490.0,
+  "s": 74.7116,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 495.0,
+  "s": 75.4739,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 500.0,
+  "s": 76.2363,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 505.0,
+  "s": 76.9986,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 510.0,
+  "s": 77.761,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 515.0,
+  "s": 78.5234,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 520.0,
+  "s": 79.2857,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 525.0,
+  "s": 80.0481,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 530.0,
+  "s": 80.8105,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 535.0,
+  "s": 81.5728,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 540.0,
+  "s": 82.3352,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 545.0,
+  "s": 83.0976,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 550.0,
+  "s": 83.8599,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 555.0,
+  "s": 84.6223,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 560.0,
+  "s": 85.3846,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 565.0,
+  "s": 86.147,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 570.0,
+  "s": 86.9094,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 575.0,
+  "s": 87.6717,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 580.0,
+  "s": 88.4341,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 585.0,
+  "s": 89.1965,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 590.0,
+  "s": 89.9588,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 595.0,
+  "s": 90.7212,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 600.0,
+  "s": 91.4835,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 605.0,
+  "s": 92.2459,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 610.0,
+  "s": 93.0083,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 615.0,
+  "s": 93.7706,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 620.0,
+  "s": 94.533,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 625.0,
+  "s": 95.2954,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 630.0,
+  "s": 96.0577,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 635.0,
+  "s": 96.8201,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 640.0,
+  "s": 97.5824,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 645.0,
+  "s": 98.3448,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 650.0,
+  "s": 99.1072,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 655.0,
+  "s": 99.8695,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 660.0,
+  "s": 100.6319,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 665.0,
+  "s": 101.3943,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 670.0,
+  "s": 102.1566,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 675.0,
+  "s": 102.919,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 680.0,
+  "s": 103.6813,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 685.0,
+  "s": 104.4437,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 690.0,
+  "s": 105.2061,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 695.0,
+  "s": 105.9684,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 700.0,
+  "s": 106.7308,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 705.0,
+  "s": 107.4932,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 710.0,
+  "s": 108.2555,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 715.0,
+  "s": 109.0179,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 720.0,
+  "s": 109.7803,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 725.0,
+  "s": 110.5426,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 730.0,
+  "s": 111.305,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 735.0,
+  "s": 112.0673,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 740.0,
+  "s": 112.8297,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 745.0,
+  "s": 113.5921,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 750.0,
+  "s": 114.3544,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 755.0,
+  "s": 115.1168,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 760.0,
+  "s": 115.8792,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 765.0,
+  "s": 116.6415,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 770.0,
+  "s": 117.4039,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 775.0,
+  "s": 118.1662,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 780.0,
+  "s": 118.9286,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 785.0,
+  "s": 119.691,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 790.0,
+  "s": 120.4533,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 795.0,
+  "s": 121.2157,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 800.0,
+  "s": 121.9781,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 805.0,
+  "s": 122.7404,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 810.0,
+  "s": 123.5028,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 815.0,
+  "s": 124.2651,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 820.0,
+  "s": 125.0275,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 825.0,
+  "s": 125.7899,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 830.0,
+  "s": 126.5522,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 835.0,
+  "s": 127.3146,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 840.0,
+  "s": 128.077,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 845.0,
+  "s": 128.8393,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 850.0,
+  "s": 129.6017,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 855.0,
+  "s": 130.364,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 860.0,
+  "s": 131.1264,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 865.0,
+  "s": 131.8888,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 870.0,
+  "s": 132.6511,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 875.0,
+  "s": 133.4135,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 880.0,
+  "s": 134.1759,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 885.0,
+  "s": 134.9382,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 890.0,
+  "s": 135.7006,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 895.0,
+  "s": 136.463,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 900.0,
+  "s": 137.2253,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 905.0,
+  "s": 137.9877,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 910.0,
+  "s": 138.75,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 915.0,
+  "s": 139.5124,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 920.0,
+  "s": 140.2748,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 925.0,
+  "s": 141.0371,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 930.0,
+  "s": 141.7995,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 935.0,
+  "s": 142.5619,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 940.0,
+  "s": 143.3242,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 945.0,
+  "s": 144.0866,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 950.0,
+  "s": 144.8489,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 955.0,
+  "s": 145.6113,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 960.0,
+  "s": 146.3737,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 965.0,
+  "s": 147.136,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 970.0,
+  "s": 147.8984,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 975.0,
+  "s": 148.6608,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 980.0,
+  "s": 149.4231,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 985.0,
+  "s": 150.1855,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 990.0,
+  "s": 150.9478,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 995.0,
+  "s": 151.7102,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1000.0,
+  "s": 152.4726,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1005.0,
+  "s": 153.2349,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1010.0,
+  "s": 153.9973,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1015.0,
+  "s": 154.7597,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1020.0,
+  "s": 155.522,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1025.0,
+  "s": 156.2844,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1030.0,
+  "s": 157.0467,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1035.0,
+  "s": 157.8091,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1040.0,
+  "s": 158.5715,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1045.0,
+  "s": 159.3338,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1050.0,
+  "s": 160.0962,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1055.0,
+  "s": 160.8586,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1060.0,
+  "s": 161.6209,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1065.0,
+  "s": 162.3833,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1070.0,
+  "s": 163.1457,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1075.0,
+  "s": 163.908,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1080.0,
+  "s": 164.6704,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1085.0,
+  "s": 165.4327,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1090.0,
+  "s": 166.1951,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1095.0,
+  "s": 166.9575,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1100.0,
+  "s": 167.7198,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1105.0,
+  "s": 168.4822,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1110.0,
+  "s": 169.2446,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1115.0,
+  "s": 170.0069,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1120.0,
+  "s": 170.7693,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1125.0,
+  "s": 171.5316,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1130.0,
+  "s": 172.294,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1135.0,
+  "s": 173.0564,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1140.0,
+  "s": 173.8187,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1145.0,
+  "s": 174.5811,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1150.0,
+  "s": 175.3435,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1155.0,
+  "s": 176.1058,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1160.0,
+  "s": 176.8682,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1165.0,
+  "s": 177.6305,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1170.0,
+  "s": 178.3929,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1175.0,
+  "s": 179.1553,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1180.0,
+  "s": 179.9176,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1185.0,
+  "s": 180.68,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1190.0,
+  "s": 181.4424,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1195.0,
+  "s": 182.2047,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1200.0,
+  "s": 182.9671,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1205.0,
+  "s": 183.7294,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1210.0,
+  "s": 184.4918,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1215.0,
+  "s": 185.2542,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1220.0,
+  "s": 186.0165,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1225.0,
+  "s": 186.7789,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1230.0,
+  "s": 187.5413,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1235.0,
+  "s": 188.3036,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1240.0,
+  "s": 189.066,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1245.0,
+  "s": 189.8284,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1250.0,
+  "s": 190.5907,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1255.0,
+  "s": 191.3531,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1260.0,
+  "s": 192.1154,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1265.0,
+  "s": 192.8778,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1270.0,
+  "s": 193.6402,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1275.0,
+  "s": 194.4025,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1280.0,
+  "s": 195.1649,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1285.0,
+  "s": 195.9273,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1290.0,
+  "s": 196.6896,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1295.0,
+  "s": 197.452,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1300.0,
+  "s": 198.2143,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1305.0,
+  "s": 198.9767,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1310.0,
+  "s": 199.7391,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1315.0,
+  "s": 200.5014,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1320.0,
+  "s": 201.2638,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1325.0,
+  "s": 202.0262,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1330.0,
+  "s": 202.7885,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1335.0,
+  "s": 203.5509,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1340.0,
+  "s": 204.3132,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1345.0,
+  "s": 205.0756,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1350.0,
+  "s": 205.838,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1355.0,
+  "s": 206.6003,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1360.0,
+  "s": 207.3627,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1365.0,
+  "s": 208.1251,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1370.0,
+  "s": 208.8874,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1375.0,
+  "s": 209.6498,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1380.0,
+  "s": 210.4121,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1385.0,
+  "s": 211.1745,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1390.0,
+  "s": 211.9369,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1395.0,
+  "s": 212.6992,
+  "strength": 1,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "路径等距插值弱锚点",
+  "note": "在起终点强锚点间按里程线性插值",
+  "suspect": false
+ },
+ {
+  "t": 1400.0,
+  "s": 213.462,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "终点：峡山北枢纽",
+  "note": "高德路线短链终点，OSRM 路线 213.46 km；简介记录里程 210.9 km；视频 1400s 结束",
+  "suspect": false
+ }
+]

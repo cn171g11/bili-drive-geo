@@ -1,0 +1,98 @@
+[
+ {
+  "t": 0,
+  "name": "山西省太原市晋源区",
+  "full": "山西省太原市晋源区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 37.75031,
+  "lon": 112.478564,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 150,
+  "name": "山西省太原市清徐县",
+  "full": "山西省太原市清徐县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 23.163,
+  "lat": 37.62525,
+  "lon": 112.301688,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 240,
+  "name": "山西省吕梁市交城县",
+  "full": "山西省吕梁市交城县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 37.062,
+  "lat": 37.6208,
+  "lon": 112.28062,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 330,
+  "name": "山西省吕梁市文水县",
+  "full": "山西省吕梁市文水县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 50.96,
+  "lat": 37.530082,
+  "lon": 112.179652,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 450,
+  "name": "山西省吕梁市汾阳市",
+  "full": "山西省吕梁市汾阳市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 69.49,
+  "lat": 37.44842,
+  "lon": 112.011581,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 810,
+  "name": "山西省吕梁市离石区",
+  "full": "山西省吕梁市离石区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 125.083,
+  "lat": 37.321098,
+  "lon": 111.562158,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1170,
+  "name": "山西省吕梁市柳林县",
+  "full": "山西省吕梁市柳林县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 180.675,
+  "lat": 37.505659,
+  "lon": 111.086383,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1455,
+  "name": "陕西省榆林市吴堡县",
+  "full": "陕西省榆林市吴堡县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 224.685,
+  "lat": 37.448818,
+  "lon": 110.716001,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

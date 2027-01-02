@@ -1,0 +1,30 @@
+[
+ {
+  "name": "西元庄",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 36.331453,
+  "lon": 120.345844,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 青岛市G20青银高速"
+ },
+ {
+  "name": "江家寨立交桥",
+  "kind": "end",
+  "t": 1591.0,
+  "s": 244.883,
+  "km": 244.883,
+  "lat": 37.373875,
+  "lon": 122.156707,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 威海市温泉路"
+ }
+]

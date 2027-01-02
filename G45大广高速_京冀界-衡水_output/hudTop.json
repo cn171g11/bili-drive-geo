@@ -1,0 +1,47 @@
+[
+ {
+  "t0": 0,
+  "t1": 1349,
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 39.498115,
+  "lon": 116.292916,
+  "shields": "G45",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G45 衡水/广州方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1350,
+  "t1": 1409,
+  "hud": null,
+  "hudLabel": "",
+  "km": 223.251,
+  "lat": 37.810504,
+  "lon": 115.69298,
+  "shields": "G45",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G45 开封/广州方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1410,
+  "t1": 1424,
+  "hud": null,
+  "hudLabel": "",
+  "km": 233.173,
+  "lat": 37.749863,
+  "lon": 115.751751,
+  "shields": "G45",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "衡水服务区",
+  "ocr_suspect": false
+ }
+]

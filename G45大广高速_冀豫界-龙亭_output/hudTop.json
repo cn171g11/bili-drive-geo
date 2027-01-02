@@ -1,0 +1,47 @@
+[
+ {
+  "t0": 0,
+  "t1": 1169,
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 36.216369,
+  "lon": 115.144462,
+  "shields": "G45",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G45 广州方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1170,
+  "t1": 1259,
+  "hud": null,
+  "hudLabel": "",
+  "km": 177.53,
+  "lat": 34.851981,
+  "lon": 114.505131,
+  "shields": "G45",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "郑州/霍尔果斯方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1260,
+  "t1": 1273,
+  "hud": null,
+  "hudLabel": "",
+  "km": 191.187,
+  "lat": 34.847854,
+  "lon": 114.372053,
+  "shields": "G45",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G45 广州方向",
+  "ocr_suspect": false
+ }
+]

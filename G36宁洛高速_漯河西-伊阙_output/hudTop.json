@@ -1,0 +1,47 @@
+[
+ {
+  "t0": 60,
+  "t1": 929,
+  "hud": null,
+  "hudLabel": "",
+  "km": 9.419,
+  "lat": 33.5307,
+  "lon": 113.923202,
+  "shields": "G36",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G36 洛阳方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 960,
+  "t1": 1289,
+  "hud": null,
+  "hudLabel": "",
+  "km": 150.705,
+  "lat": 34.11016,
+  "lon": 112.821002,
+  "shields": "G36",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G36 洛阳方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1290,
+  "t1": 1349,
+  "hud": null,
+  "hudLabel": "",
+  "km": 202.51,
+  "lat": 34.452511,
+  "lon": 112.510217,
+  "shields": "G36",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G36 连霍高速方向",
+  "ocr_suspect": false
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "bvid": "BV1b1421b7fH",
+ "title": "【179km·横贯冀西北！】G6京藏高速(河北段)(京冀界~冀蒙界)自驾行车记录〔POV568〕（京冀界→冀蒙界，G6京藏高速）",
+ "owner": "RDS_小霸王",
+ "author": "RDS_小霸王",
+ "url": "https://www.bilibili.com/video/BV1b1421b7fH/",
+ "record_date": "2024-7",
+ "dur": 1328,
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0,
+   "end_s": 1328,
+   "duration_s": 1329
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osrm",
+ "speed_warn_kmh": 130.0,
+ "playback_speed": 5.0,
+ "playback_speed_estimated": true,
+ "speed_note": "作者简介未显式标注倍速；按 RDS_小霸王 2024–2026 高速 POV 系列惯例/简介记录里程 179.4 km ÷ 时长 1328 s 校核，采用 5× 估算（playback_speed_estimated=true，按 5× 折算平均车速约 97.3 km/h）。sec.v 已除以 5 折算，sec.v_raw_video_kmh 保留视频时间速度。",
+ "hud_layout": "generic_hud",
+ "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝/绿描边政区牌 + 左下白底路名牌（高速盾牌+方向+英文）+ 中下“下一出口”白卡与圆形限速牌 + 右上/左侧水印；无 0.1 km 里程读数、无速度表、无小地图",
+ "km_total": 187.466,
+ "official_km": 179.4,
+ "desc": "河北高速POV(172)\n\n拍摄日期：2024.7\n行车路线：https://surl.amap.com/W5GjDWzbaA\n记录里程：179.4km\n途经省市：河北省张家口市\n\n途经道路：\nG6京藏高速\n\n京冀界至下花园服务区段画面有些失焦，观看稍有影响，已对其进行后期补救\n\n开启内蒙行系列！",
+ "source_notes": "路线：作者简介高德路线短链（https://surl.amap.com/W5GjDWzbaA）解析起终点/途经点坐标（北京市延庆区G6京藏高速(40.35918,115.88781)；G6京藏高速(40.56038,115.15338)；乌兰察布市G6京藏高速(40.77032,114.09628)），OSRM 公共路由（OSM 数据）生成 187.47 km 折线（954 顶点），与简介记录里程 179.4 km 相差 +4.5%。抽帧 480p（852×480，qn=32）每 15 s 一帧共 90 帧，RapidOCR 识别顶部政区（每 30 s 全采）、左下路名牌（像素变化触发）、中下“下一出口”卡（像素变化触发）。倍速：简介未标注，按系列惯例取 5×（估算，playback_speed_estimated=true）。锚点仅起终点（OSRM 路线 km）与 15 s 插值弱锚点；政区/出口/限速事件时刻来自 15–30 s OCR 采样（±15–30 s），里程为匀速 s(t) 插值，非 HUD 里程读数。",
+ "hud_capture": {
+  "frames": "480p（852×480，qn=32）每 15 s 抽帧，共 90 帧（t=0…1328）；顶部政区每 30 s OCR，路名牌/下一出口卡像素变化触发 OCR",
+  "ocr_region": "top=(0,0,520,85) 顶部政区牌；road=(0,372,235,480) 左下路名牌；next=(302,398,578,480) 中下“下一出口”卡（含量限圆牌）",
+  "windows": "15 s 定步长 + 像素变化触发（路名牌/下一出口）",
+  "marks100": "无 0.1 km 里程读数，marks100=[]；不编造百米点"
+ },
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 3
+  }
+ },
+ "qc_summary": {
+  "dur_s": 1328,
+  "total_km": 187.466,
+  "official_km": 179.4,
+  "playback_speed": 5.0,
+  "playback_speed_estimated": true,
+  "route_note": "OSRM 187.47 km vs 简介 179.4 km（+4.5%）",
+  "station_count": 16,
+  "region_count": 7,
+  "speed_warn_kmh": 130.0,
+  "speed_warn_note": "高速工况限速 120 km/h（部分路段 100/110）；5× 折算后视频匀速推进，最高 120–125 km/h，阈值 130 km/h；未做静默修改"
+ }
+}

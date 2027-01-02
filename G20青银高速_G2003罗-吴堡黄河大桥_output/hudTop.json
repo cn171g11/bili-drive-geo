@@ -1,0 +1,32 @@
+[
+ {
+  "t0": 0,
+  "t1": 269,
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 37.75031,
+  "lon": 112.478564,
+  "shields": "G20",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G20 临汾方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 270,
+  "t1": 1467,
+  "hud": null,
+  "hudLabel": "",
+  "km": 41.694,
+  "lat": 37.597662,
+  "lon": 112.239566,
+  "shields": "G20",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G20 银川方向",
+  "ocr_suspect": false
+ }
+]

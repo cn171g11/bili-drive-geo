@@ -1,0 +1,26 @@
+[
+ {
+  "t": 0,
+  "name": "广东省中山市",
+  "full": "广东省中山市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 22.300486,
+  "lon": 113.427763,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 90,
+  "name": "广东省珠海市斗门区",
+  "full": "广东省珠海市斗门区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 12.588,
+  "lat": 22.260951,
+  "lon": 113.359715,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

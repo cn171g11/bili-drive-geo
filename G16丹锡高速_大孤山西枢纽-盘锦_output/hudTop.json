@@ -1,0 +1,47 @@
+[
+ {
+  "t0": 780,
+  "t1": 1244,
+  "hud": null,
+  "hudLabel": "",
+  "km": 111.874,
+  "lat": 40.672261,
+  "lon": 122.941804,
+  "shields": "G16",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G16 海城/锡林浩特方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1245,
+  "t1": 1484,
+  "hud": null,
+  "hudLabel": "",
+  "km": 178.568,
+  "lat": 40.913988,
+  "lon": 122.259087,
+  "shields": "G16",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G16 盘锦方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1485,
+  "t1": 1593,
+  "hud": null,
+  "hudLabel": "",
+  "km": 212.991,
+  "lat": 41.1207,
+  "lon": 121.997235,
+  "shields": "G16",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G16 锦州方向",
+  "ocr_suspect": false
+ }
+]

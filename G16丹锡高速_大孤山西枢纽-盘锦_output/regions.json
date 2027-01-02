@@ -1,0 +1,86 @@
+[
+ {
+  "t": 0,
+  "name": "辽宁省丹东市东港市",
+  "full": "辽宁省丹东市东港市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 39.932692,
+  "lon": 123.587957,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 150,
+  "name": "辽宁省鞍山市岩满族自治县",
+  "full": "辽宁省鞍山市岩满族自治县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 21.514,
+  "lat": 40.04475,
+  "lon": 123.429727,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 660,
+  "name": "辽宁省鞍山市海城市",
+  "full": "辽宁省鞍山市海城市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 94.663,
+  "lat": 40.578471,
+  "lon": 123.082707,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1080,
+  "name": "辽宁省营口市大石桥市",
+  "full": "辽宁省营口市大石桥市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 154.903,
+  "lat": 40.844289,
+  "lon": 122.509983,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1140,
+  "name": "辽宁省营口市站前区",
+  "full": "辽宁省营口市站前区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 163.508,
+  "lat": 40.863761,
+  "lon": 122.412523,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1200,
+  "name": "辽宁省盘锦市大注区",
+  "full": "辽宁省盘锦市大注区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 172.114,
+  "lat": 40.875118,
+  "lon": 122.31473,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1560,
+  "name": "辽宁省盘锦市盘山县",
+  "full": "辽宁省盘锦市盘山县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 223.748,
+  "lat": 41.214856,
+  "lon": 121.972845,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

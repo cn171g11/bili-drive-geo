@@ -1,0 +1,86 @@
+[
+ {
+  "t": 0,
+  "name": "河北省张家口市怀来县",
+  "full": "河北省张家口市怀来县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 40.357971,
+  "lon": 115.887459,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 420,
+  "name": "河北省张家口市下花园区",
+  "full": "河北省张家口市下花园区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 59.289,
+  "lat": 40.499554,
+  "lon": 115.305513,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 540,
+  "name": "河北省张家口市宣化区",
+  "full": "河北省张家口市宣化区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 76.229,
+  "lat": 40.554175,
+  "lon": 115.146,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 780,
+  "name": "河北省张家口市桥西区",
+  "full": "河北省张家口市桥西区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 110.108,
+  "lat": 40.609352,
+  "lon": 114.85854,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 870,
+  "name": "河北省张家口市万全区",
+  "full": "河北省张家口市万全区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 122.813,
+  "lat": 40.64723,
+  "lon": 114.726683,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1110,
+  "name": "河北省张家口市怀安县",
+  "full": "河北省张家口市怀安县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 156.692,
+  "lat": 40.661501,
+  "lon": 114.351457,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1290,
+  "name": "河北省张家口市尚义县",
+  "full": "河北省张家口市尚义县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 182.102,
+  "lat": 40.73675,
+  "lon": 114.134569,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

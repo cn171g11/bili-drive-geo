@@ -1,0 +1,17 @@
+[
+ {
+  "t0": 0,
+  "t1": 1615,
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 37.589926,
+  "lon": 110.061116,
+  "shields": "G20",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G20 银川方向",
+  "ocr_suspect": false
+ }
+]

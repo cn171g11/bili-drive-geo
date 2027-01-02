@@ -1,0 +1,58 @@
+[
+ {
+  "t0": 0.0,
+  "t1": 1592.0,
+  "kind": "hud_static",
+  "kindLabel": "顶部政区牌",
+  "text": "顶部左上角蓝/绿描边白字政区牌（省/市/县区，随行驶逐级切换）",
+  "note": "逐秒见 sec.district / regions.json",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 41.22087,
+  "lon": 121.948851,
+  "ocr_suspect": false
+ },
+ {
+  "t0": 0.0,
+  "t1": 1592.0,
+  "kind": "hud_static",
+  "kindLabel": "左下路名牌",
+  "text": "左下角白底路名牌：国家/省级高速盾牌 + 行驶方向（中文）+ 高速英文名",
+  "note": "逐秒见 sec.top / sec.shield / hudTop.json",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 41.22087,
+  "lon": 121.948851,
+  "ocr_suspect": false
+ },
+ {
+  "t0": 0.0,
+  "t1": 1592.0,
+  "kind": "hud_static",
+  "kindLabel": "中下“下一出口”卡",
+  "text": "中下方白底“下一出口：编号 站名”卡 + 右侧红圈限速圆牌（110/120/100/80 等）",
+  "note": "逐次见 exits.json / limits.json / sec.limit",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 41.22087,
+  "lon": 121.948851,
+  "ocr_suspect": false
+ },
+ {
+  "t0": 0.0,
+  "t1": 1592.0,
+  "kind": "hud_static",
+  "kindLabel": "UP 主水印",
+  "text": "右上/左侧水印：RDS_小霸王 bilibili",
+  "note": "全片固定",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 41.22087,
+  "lon": 121.948851,
+  "ocr_suspect": false
+ }
+]

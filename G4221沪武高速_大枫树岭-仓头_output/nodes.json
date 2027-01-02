@@ -1,0 +1,30 @@
+[
+ {
+  "name": "大枫树岭隧道",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 30.805865,
+  "lon": 115.859012,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 黄冈市G4221沪武高速"
+ },
+ {
+  "name": "仓头服务区",
+  "kind": "end",
+  "t": 1640.0,
+  "s": 253.51,
+  "km": 253.51,
+  "lat": 31.376329,
+  "lon": 117.951483,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 芜湖市S11巢黄高速"
+ }
+]

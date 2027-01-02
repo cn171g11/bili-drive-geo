@@ -1,0 +1,30 @@
+[
+ {
+  "name": "月环立交",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 22.300486,
+  "lon": 113.427763,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 中山市G0425广澳高速"
+ },
+ {
+  "name": "奕垌立交",
+  "kind": "end",
+  "t": 1386.0,
+  "s": 193.849,
+  "km": 193.849,
+  "lat": 21.926837,
+  "lon": 112.022424,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 阳江市G15沈海高速"
+ }
+]

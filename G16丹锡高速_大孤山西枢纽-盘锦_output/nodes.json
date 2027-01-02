@@ -1,0 +1,30 @@
+[
+ {
+  "name": "大孤山西枢纽立交",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 39.932692,
+  "lon": 123.587957,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 丹东市G11鹤大高速"
+ },
+ {
+  "name": "盘锦枢纽",
+  "kind": "end",
+  "t": 1593.0,
+  "s": 228.481,
+  "km": 228.481,
+  "lat": 41.234188,
+  "lon": 121.937609,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 G16丹锡高速"
+ }
+]

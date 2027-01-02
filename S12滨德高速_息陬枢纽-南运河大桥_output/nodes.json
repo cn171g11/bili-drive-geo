@@ -1,0 +1,30 @@
+[
+ {
+  "name": "息陬枢纽立交",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 35.539437,
+  "lon": 117.038813,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 济宁市G1511日兰高速"
+ },
+ {
+  "name": "南运河大桥",
+  "kind": "end",
+  "t": 1784.0,
+  "s": 253.708,
+  "km": 253.708,
+  "lat": 37.517045,
+  "lon": 116.279395,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 衡水市S12滨德高速"
+ }
+]

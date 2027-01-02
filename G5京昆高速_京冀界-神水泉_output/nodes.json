@@ -1,0 +1,30 @@
+[
+ {
+  "name": "京冀界",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 39.524933,
+  "lon": 115.748005,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 北京市房山区G5京昆高速"
+ },
+ {
+  "name": "神水泉隧道",
+  "kind": "end",
+  "t": 1781.0,
+  "s": 280.659,
+  "km": 280.659,
+  "lat": 38.069055,
+  "lon": 113.852918,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 阳泉市G5京昆高速"
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "t": 0,
+  "name": "浙江省湖州市安吉县",
+  "full": "浙江省湖州市安吉县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 30.562064,
+  "lon": 119.42274,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

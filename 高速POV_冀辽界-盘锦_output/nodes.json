@@ -1,0 +1,30 @@
+[
+ {
+  "name": "冀辽界",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 40.047266,
+  "lon": 119.816203,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 秦皇岛市G1京哈高速"
+ },
+ {
+  "name": "盘锦枢纽",
+  "kind": "end",
+  "t": 1692.0,
+  "s": 234.391,
+  "km": 234.391,
+  "lat": 41.23559,
+  "lon": 121.934421,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 盘锦市G1京哈高速"
+ }
+]

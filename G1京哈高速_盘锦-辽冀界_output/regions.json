@@ -1,0 +1,86 @@
+[
+ {
+  "t": 0,
+  "name": "辽宁省盘锦市盘山县",
+  "full": "辽宁省盘锦市盘山县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 41.22087,
+  "lon": 121.948851,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 210,
+  "name": "辽宁省锦州市凌海市",
+  "full": "辽宁省锦州市凌海市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 32.408,
+  "lat": 41.224997,
+  "lon": 121.708443,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 450,
+  "name": "辽宁省锦州市太和区",
+  "full": "辽宁省锦州市太和区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 69.446,
+  "lat": 41.076988,
+  "lon": 121.317475,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 600,
+  "name": "辽宁省葫芦岛市南票区",
+  "full": "辽宁省葫芦岛市南票区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 92.595,
+  "lat": 40.975908,
+  "lon": 121.078444,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 720,
+  "name": "辽宁省葫芦岛市连山区",
+  "full": "辽宁省葫芦岛市连山区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 111.114,
+  "lat": 40.8613,
+  "lon": 120.92162,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 870,
+  "name": "辽宁省葫芦岛市兴城市",
+  "full": "辽宁省葫芦岛市兴城市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 134.263,
+  "lat": 40.715795,
+  "lon": 120.730562,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1230,
+  "name": "辽宁省葫芦岛市绥中县",
+  "full": "辽宁省葫芦岛市绥中县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 189.82,
+  "lat": 40.341035,
+  "lon": 120.316087,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

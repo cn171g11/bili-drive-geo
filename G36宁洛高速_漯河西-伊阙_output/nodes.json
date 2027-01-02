@@ -1,0 +1,30 @@
+[
+ {
+  "name": "漯河西",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 33.540311,
+  "lon": 114.001525,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 漯河市107国道"
+ },
+ {
+  "name": "伊阙",
+  "kind": "end",
+  "t": 1372.0,
+  "s": 215.383,
+  "km": 215.383,
+  "lat": 34.526544,
+  "lon": 112.465418,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 洛阳市鹤鸣大道"
+ }
+]

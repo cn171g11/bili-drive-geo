@@ -1,0 +1,62 @@
+[
+ {
+  "t": 0,
+  "name": "山东省济南市章丘区",
+  "full": "山东省济南市章丘区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 36.633248,
+  "lon": 117.374523,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 240,
+  "name": "山东省淄博市淄川区",
+  "full": "山东省淄博市淄川区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 36.593,
+  "lat": 36.630513,
+  "lon": 117.738198,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 510,
+  "name": "山东省潍坊市青州市",
+  "full": "山东省潍坊市青州市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 77.761,
+  "lat": 36.571836,
+  "lon": 118.163555,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 660,
+  "name": "山东省潍坊市",
+  "full": "山东省潍坊市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 100.632,
+  "lat": 36.584765,
+  "lon": 118.40251,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1380,
+  "name": "山东省潍坊市昌邑市",
+  "full": "山东省潍坊市昌邑市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 210.412,
+  "lat": 36.587359,
+  "lon": 119.523048,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

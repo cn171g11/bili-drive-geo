@@ -1,0 +1,74 @@
+[
+ {
+  "t": 0,
+  "name": "安徽省安庆市岳西县",
+  "full": "安徽省安庆市岳西县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 30.805865,
+  "lon": 115.859012,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 510,
+  "name": "安徽省安庆市潜山市",
+  "full": "安徽省安庆市潜山市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 78.836,
+  "lat": 30.85544,
+  "lon": 116.650276,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 690,
+  "name": "安徽省安庆市桐城市",
+  "full": "安徽省安庆市桐城市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 106.66,
+  "lat": 30.94363,
+  "lon": 116.916424,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1080,
+  "name": "安徽省合肥市庐江县",
+  "full": "安徽省合肥市庐江县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 166.946,
+  "lat": 31.315893,
+  "lon": 117.317927,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1350,
+  "name": "安徽省合合肥市巢湖市",
+  "full": "安徽省合合肥市巢湖市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 208.682,
+  "lat": 31.401876,
+  "lon": 117.733029,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1440,
+  "name": "安徽省芜湖市无为市",
+  "full": "安徽省芜湖市无为市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 222.595,
+  "lat": 31.442343,
+  "lon": 117.862524,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

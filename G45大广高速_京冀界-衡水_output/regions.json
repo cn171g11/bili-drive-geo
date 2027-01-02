@@ -1,0 +1,98 @@
+[
+ {
+  "t": 0,
+  "name": "河北省廊坊市固安县",
+  "full": "河北省廊坊市固安县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 39.498115,
+  "lon": 116.292916,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 300,
+  "name": "河北省雄安新区雄县",
+  "full": "河北省雄安新区雄县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 49.611,
+  "lat": 39.088005,
+  "lon": 116.263245,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 480,
+  "name": "河北省沧州市任丘市",
+  "full": "河北省沧州市任丘市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 79.378,
+  "lat": 38.843578,
+  "lon": 116.154345,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 690,
+  "name": "河北省保定市高阳县",
+  "full": "河北省保定市高阳县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 114.106,
+  "lat": 38.605279,
+  "lon": 115.940944,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 810,
+  "name": "河北省沧州市肃宁县",
+  "full": "河北省沧州市肃宁县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 133.95,
+  "lat": 38.506723,
+  "lon": 115.87651,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 960,
+  "name": "河北省衡水市饶阳县",
+  "full": "河北省衡水市饶阳县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 158.756,
+  "lat": 38.368228,
+  "lon": 115.710127,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1140,
+  "name": "河北省街水市深州市",
+  "full": "河北省街水市深州市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 188.523,
+  "lat": 38.111818,
+  "lon": 115.637604,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1350,
+  "name": "河北省街水市桃城区",
+  "full": "河北省街水市桃城区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 223.251,
+  "lat": 37.810504,
+  "lon": 115.69298,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

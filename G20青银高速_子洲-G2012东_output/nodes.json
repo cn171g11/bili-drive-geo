@@ -1,0 +1,30 @@
+[
+ {
+  "name": "子洲",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 37.589926,
+  "lon": 110.061116,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 榆林市G20青银高速"
+ },
+ {
+  "name": "G2012东郭庄",
+  "kind": "end",
+  "t": 1615.0,
+  "s": 255.01,
+  "km": 255.01,
+  "lat": 37.736453,
+  "lon": 107.489005,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 榆林市G20青银高速"
+ }
+]

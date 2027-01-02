@@ -1,0 +1,86 @@
+[
+ {
+  "t": 0,
+  "name": "山东省青岛市城阳区",
+  "full": "山东省青岛市城阳区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 36.331453,
+  "lon": 120.345844,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 60,
+  "name": "山东省青岛市即墨区",
+  "full": "山东省青岛市即墨区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 9.235,
+  "lat": 36.383681,
+  "lon": 120.282187,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 480,
+  "name": "山东省烟台市莱阳市",
+  "full": "山东省烟台市莱阳市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 73.881,
+  "lat": 36.659321,
+  "lon": 120.832812,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 570,
+  "name": "山东省烟台市海阳市",
+  "full": "山东省烟台市海阳市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 87.733,
+  "lat": 36.671021,
+  "lon": 120.983881,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 930,
+  "name": "山东省威海市乳山市",
+  "full": "山东省威海市乳山市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 143.144,
+  "lat": 36.806984,
+  "lon": 121.382492,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1200,
+  "name": "山东省威海市文登区",
+  "full": "山东省威海市文登区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 184.702,
+  "lat": 36.964459,
+  "lon": 121.778096,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1470,
+  "name": "山东省威海市环翠区",
+  "full": "山东省威海市环翠区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 226.259,
+  "lat": 37.245576,
+  "lon": 122.055201,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]
