@@ -1,0 +1,283 @@
+[
+  {
+    "target": "event",
+    "index": 0,
+    "t": 15,
+    "name": "起点：杭州市滨江区长河街道江一村（原萧山县）",
+    "source": "real_sign",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [
+      {
+        "field": "title",
+        "token": "原萧山县",
+        "candidate": "萧山县",
+        "similarity": 0.857
+      },
+      {
+        "field": "desc",
+        "token": "现杭州市滨江区",
+        "candidate": "今杭州市滨江区",
+        "similarity": 0.857
+      },
+      {
+        "field": "verify_note",
+        "token": "现杭州市滨江区",
+        "candidate": "今杭州市滨江区",
+        "similarity": 0.857
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 7,
+    "t": 390,
+    "name": "环城西路（西湖隧道北口，下城区）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "title",
+        "token": "下城区",
+        "candidate": "下城",
+        "similarity": 0.8
+      },
+      {
+        "field": "desc",
+        "token": "下城区",
+        "candidate": "下城",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 13,
+    "t": 900,
+    "name": "良渚遗址公园内老 G104 封闭，绕行",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串",
+      "verify_note:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 20,
+    "t": 1700,
+    "name": "德清三桥段 104 国道口封闭，绕行一圈",
+    "source": "hud",
+    "issues": [
+      "verify_note:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 26,
+    "t": 2380,
+    "name": "湖州—长兴段与 G318 共线（HUD 显示 G318+G104）",
+    "source": "hud",
+    "issues": [
+      "verify_note:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 42,
+    "t": 3970,
+    "name": "徐舍大桥已拆除，改走新桥",
+    "source": "hud",
+    "issues": [
+      "verify_note:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 70,
+    "t": 6430,
+    "name": "南京明城墙·中华门附近",
+    "source": "real_sign",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "title",
+        "token": "中华门附近",
+        "candidate": "中华门",
+        "similarity": 0.75
+      },
+      {
+        "field": "desc",
+        "token": "秦淮区",
+        "candidate": "秦淮",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 1,
+    "t": 145,
+    "name": "钱塘江大桥",
+    "source": "hud",
+    "issues": [
+      "verify_note:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 3,
+    "t": 1485,
+    "name": "德清县 武康镇（今德清县武康街道）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "name",
+        "token": "武康镇",
+        "candidate": "武康",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 4,
+    "t": 2265,
+    "name": "湖州市 城区",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "name",
+        "token": "城区",
+        "candidate": "上城区",
+        "similarity": 0.8
+      },
+      {
+        "field": "verify_note",
+        "token": "湖州市区",
+        "candidate": "湖州市",
+        "similarity": 0.857
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 5,
+    "t": 2690,
+    "name": "长兴县 雉城镇（今长兴县雉城街道）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "name",
+        "token": "雉城镇",
+        "candidate": "雉城",
+        "similarity": 0.8
+      },
+      {
+        "field": "verify_note",
+        "token": "长兴县城",
+        "candidate": "长兴县",
+        "similarity": 0.857
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 6,
+    "t": 3140,
+    "name": "浙苏省界（太湖收费站）·宜兴县洑东乡",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "进入江苏省",
+        "candidate": "江苏省",
+        "similarity": 0.75
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 7,
+    "t": 3565,
+    "name": "宜兴县 宜城镇（今宜兴市宜城街道）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "name",
+        "token": "宜城镇",
+        "candidate": "宜城",
+        "similarity": 0.8
+      },
+      {
+        "field": "verify_note",
+        "token": "宜兴县城",
+        "candidate": "宜兴县",
+        "similarity": 0.857
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 8,
+    "t": 4150,
+    "name": "溧阳县 马垫乡（今溧阳市溧城街道马垫）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "name",
+        "token": "马垫乡",
+        "candidate": "马垫",
+        "similarity": 0.8
+      },
+      {
+        "field": "verify_note",
+        "token": "溧阳县城",
+        "candidate": "溧阳县",
+        "similarity": 0.857
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 10,
+    "t": 6130,
+    "name": "江宁县 东山镇（今南京市江宁区东山街道）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "name",
+        "token": "东山镇",
+        "candidate": "东山",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  }
+]

@@ -1,0 +1,692 @@
+[
+ {
+  "t": 15,
+  "title": "起点：萧山江一村（今杭州市滨江区）·江南大道×长河路口",
+  "desc": "片头说明「本集起点为萧山江一村（现杭州市滨江区）」，t=15 小地图箭头在江南大道长河路口，里程尺 0.0km",
+  "kind": "start",
+  "source": "real_sign",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧核对：HUD 里程 0.0km、行政区「浙江省 萧山县 长河镇」；视频简介「本集起点为萧山江一村(现杭州市滨江区)」",
+  "img": "ev_01_start",
+  "s": 0.0
+ },
+ {
+  "t": 5,
+  "kind": "intro",
+  "title": "片头说明：老G104原始路线还原（第5集 萧山-南京，全程约340km，视频约4倍速，驾驶约9小时）",
+  "source": "real_sign",
+  "raw_crs": "EPSG:4326",
+  "img": "ev_00_intro",
+  "desc": "片头文字卡：本系列以原始路线还原为主；本期大部分G104现行路线已改线修建新一级路，故多走小路；行政区划采用上世纪旧称仅供娱乐；句容以后走80年代划为104国道后的句淳公路，途经江陵(江宁)东山镇；部分路段UP也曾走错；视频约4倍速，实际驾驶约9小时。"
+ },
+ {
+  "t": 95,
+  "title": "行政区：浙江省萧山县浦沿镇",
+  "desc": "HUD 底部行政区划显示「浙江省萧山县浦沿镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 145,
+  "title": "钱塘江大桥（1453米，建于1937年）",
+  "desc": "HUD 横幅「钱塘江大桥 1453米 建于1937年」自 t≈145 显示至 t≈170；跨钱塘江，由萧山县浦沿镇进入杭州市西湖区。",
+  "kind": "bridge",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "HUD 横幅原文；桥名/长度/建成年份与实景桥栏一致；t=145 里程 5.9 km，t=170 里程 7.4 km",
+  "img": "ev_02_qiantang_bridge"
+ },
+ {
+  "t": 160,
+  "title": "行政区：浙江省杭州市西湖区",
+  "desc": "HUD 底部行政区划显示「浙江省杭州市西湖区」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 305,
+  "title": "行政区：浙江省杭州市上城区",
+  "desc": "HUD 底部行政区划显示「浙江省杭州市上城区」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 370,
+  "title": "西湖隧道（替代原湖滨路线）",
+  "desc": "HUD 蓝牌显示「西湖隧道」，横幅说明：最早经过西湖湖滨的路线已禁行机动车，80 年代改走延安路隧道，本集走贴近原线的西湖隧道。隧道段 t≈370-388。",
+  "kind": "tunnel",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=370 隧道入口门楣「西湖隧道」；t=380 隧道内；t=390 出隧道后道路牌变「环城西路」",
+  "img": "ev_03_xihu_tunnel"
+ },
+ {
+  "t": 385,
+  "title": "行政区：浙江省杭州市下城区",
+  "desc": "HUD 底部行政区划显示「浙江省杭州市下城区」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 390,
+  "title": "环城西路（西湖隧道北口，下城区）",
+  "desc": "HUD 道路牌显示「环城西路」，行政区 下城区，里程 16.4 km。",
+  "kind": "info",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=390 HUD 蓝牌「环城西路」+ 行政区「浙江省 杭州市 下城区」",
+  "img": "ev_04_huancheng_west"
+ },
+ {
+  "t": 420,
+  "title": "行政区：浙江省杭州市拱墅区",
+  "desc": "HUD 底部行政区划显示「浙江省杭州市拱墅区」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 505,
+  "title": "行政区：浙江省杭州市西湖区祥符",
+  "desc": "HUD 底部行政区划显示「浙江省杭州市西湖区祥符」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 630,
+  "title": "行政区：浙江省余杭县勾庄乡",
+  "desc": "HUD 底部行政区划显示「浙江省余杭县勾庄乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 725,
+  "title": "行政区：浙江省余杭县良渚镇",
+  "desc": "HUD 底部行政区划显示「浙江省余杭县良渚镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 840,
+  "title": "行政区：浙江省余杭县长命乡",
+  "desc": "HUD 底部行政区划显示「浙江省余杭县长命乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 900,
+  "title": "良渚遗址公园内老 G104 封闭，绕行",
+  "desc": "HUD 横幅「这段老104国道处于良渚遗址公园内，无法通行，只能绕路」；t≈900-945 盾牌隐藏，该段视频时间轴里程跳进（视频加速/剪辑），导致速度 QC 尖峰（见 qc_report）。",
+  "kind": "warning",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=910 横幅原文；shield OCR 在 t=905-940 为空；t=945 恢复 G104",
+  "img": "ev_05_liangzhu_detour"
+ },
+ {
+  "t": 960,
+  "title": "行政区：浙江省余杭县瓶窑镇",
+  "desc": "HUD 底部行政区划显示「浙江省余杭县瓶窑镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 1090,
+  "title": "行政区：浙江省余杭县北湖乡",
+  "desc": "HUD 底部行政区划显示「浙江省余杭县北湖乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 1150,
+  "title": "行政区：浙江省余杭县彭公乡",
+  "desc": "HUD 底部行政区划显示「浙江省余杭县彭公乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 1325,
+  "title": "行政区：浙江省德清县上柏乡",
+  "desc": "HUD 底部行政区划显示「浙江省德清县上柏乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 1485,
+  "title": "行政区：浙江省德清县武康镇",
+  "desc": "HUD 底部行政区划显示「浙江省德清县武康镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 1685,
+  "title": "行政区：浙江省德清县三桥乡",
+  "desc": "HUD 底部行政区划显示「浙江省德清县三桥乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 1700,
+  "title": "德清三桥段 104 国道口封闭，绕行一圈",
+  "desc": "HUD 横幅「这段104国道口封闭了，绕一圈」；t≈1700-1720 盾牌隐藏（行政区：德清县三桥乡）。",
+  "kind": "warning",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=1710 横幅原文；shield OCR 在 t=1705-1715 为空",
+  "img": "ev_06_sanqiao_closed"
+ },
+ {
+  "t": 1800,
+  "title": "行政区：浙江省湖州市埭溪镇",
+  "desc": "HUD 底部行政区划显示「浙江省湖州市埭溪镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 1975,
+  "title": "行政区：浙江省湖州市青山乡",
+  "desc": "HUD 底部行政区划显示「浙江省湖州市青山乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 2175,
+  "title": "行政区：浙江省湖州市道场乡",
+  "desc": "HUD 底部行政区划显示「浙江省湖州市道场乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 2265,
+  "title": "行政区：浙江省湖州市城区",
+  "desc": "HUD 底部行政区划显示「浙江省湖州市城区」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 2375,
+  "title": "行政区：浙江省湖州市城区龙溪乡",
+  "desc": "HUD 底部行政区划显示「浙江省湖州市城区龙溪乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 2380,
+  "title": "湖州—长兴段与 G318 共线（HUD 显示 G318+G104）",
+  "desc": "HUD 道路盾牌显示 G318 与 G104 双盾牌（t≈2380-2385、2415-2470、2565-2570 及 t≈2690 附近）。",
+  "kind": "info",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=2400、t=2690 双盾牌；shield OCR「G3 O / G318 + G104」",
+  "img": "ev_07_g318"
+ },
+ {
+  "t": 2480,
+  "title": "行政区：浙江省长兴县李家巷镇",
+  "desc": "HUD 底部行政区划显示「浙江省长兴县李家巷镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 2630,
+  "title": "行政区：浙江省长兴县下箬寺乡",
+  "desc": "HUD 底部行政区划显示「浙江省长兴县下箬寺乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 2690,
+  "title": "行政区：浙江省长兴县雉城镇",
+  "desc": "HUD 底部行政区划显示「浙江省长兴县雉城镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 2800,
+  "title": "行政区：浙江省长兴县后漾乡",
+  "desc": "HUD 底部行政区划显示「浙江省长兴县后漾乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 2920,
+  "title": "行政区：浙江省长兴县夹浦乡",
+  "desc": "HUD 底部行政区划显示「浙江省长兴县夹浦乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3135,
+  "title": "行政区：江苏省宜兴县洑东乡",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县洑东乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3140,
+  "title": "浙苏省界：进入江苏省宜兴县洑东乡",
+  "desc": "HUD 行政区由「浙江省 长兴县 夹浦乡」变为「江苏省 宜兴县 洑东乡」；画面为 G104 太湖省界收费站。",
+  "kind": "landmark",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=3135 浙江长兴夹浦乡 157.6km；t=3140 江苏宜兴洑东乡 158.1km，画面收费站",
+  "img": "ev_08_province"
+ },
+ {
+  "t": 3265,
+  "title": "行政区：江苏省宜兴县丁蜀镇",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县丁蜀镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3345,
+  "title": "行政区：江苏省宜兴县川埠乡",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县川埠乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3450,
+  "title": "行政区：江苏省宜兴县铜峰乡",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县铜峰乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3565,
+  "title": "行政区：江苏省宜兴县宜城镇",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县宜城镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3610,
+  "title": "行政区：江苏省宜兴县十里牌乡",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县十里牌乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3655,
+  "title": "行政区：江苏省宜兴县红塔镇",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县红塔镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3795,
+  "title": "行政区：江苏省宜兴县宜丰乡",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县宜丰乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3880,
+  "title": "行政区：江苏省宜兴县徐舍镇",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县徐舍镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 3970,
+  "title": "徐舍大桥已拆除，改走新桥",
+  "desc": "HUD 横幅「老的徐舍大桥已经拆除」；t≈3970-4010 盾牌隐藏（行政区：宜兴县徐舍镇）。",
+  "kind": "warning",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=3985 横幅原文；shield OCR 在 t=3970-4005 为空",
+  "img": "ev_09_xushe_bridge"
+ },
+ {
+  "t": 4040,
+  "title": "行政区：江苏省宜兴县潘家坝乡",
+  "desc": "HUD 底部行政区划显示「江苏省宜兴县潘家坝乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4135,
+  "title": "行政区：江苏省溧阳县城南乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县城南乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4150,
+  "title": "行政区：江苏省溧阳县马垫乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县马垫乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4235,
+  "title": "行政区：江苏省溧阳县城南乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县城南乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4325,
+  "title": "行政区：江苏省溧阳县清安乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县清安乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4390,
+  "title": "行政区：江苏省溧阳县蒋店乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县蒋店乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4400,
+  "title": "行政区：江苏省溧阳县新昌乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县新昌乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4510,
+  "title": "行政区：江苏省溧阳县大溪乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县大溪乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4540,
+  "title": "行政区：江苏省溧阳县南渡镇",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县南渡镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4595,
+  "title": "行政区：江苏省溧阳县旧县乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县旧县乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4680,
+  "title": "行政区：江苏省溧阳县上兴镇",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县上兴镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4765,
+  "title": "行政区：江苏省溧阳县永和乡",
+  "desc": "HUD 底部行政区划显示「江苏省溧阳县永和乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4860,
+  "title": "行政区：江苏省句容县袁巷乡",
+  "desc": "HUD 底部行政区划显示「江苏省句容县袁巷乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4965,
+  "title": "行政区：江苏省句容县磨盘乡",
+  "desc": "HUD 底部行政区划显示「江苏省句容县磨盘乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 4970,
+  "title": "行政区：江苏省句容县天王镇",
+  "desc": "HUD 底部行政区划显示「江苏省句容县天王镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 5120,
+  "title": "行政区：江苏省句容县后白乡",
+  "desc": "HUD 底部行政区划显示「江苏省句容县后白乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 5220,
+  "title": "行政区：江苏省句容县二圣乡",
+  "desc": "HUD 底部行政区划显示「江苏省句容县二圣乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 5380,
+  "title": "行政区：江苏省句容县环城乡",
+  "desc": "HUD 底部行政区划显示「江苏省句容县环城乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 5555,
+  "title": "行政区：江苏省句容县石狮乡",
+  "desc": "HUD 底部行政区划显示「江苏省句容县石狮乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 5645,
+  "title": "行政区：江苏省江宁县土桥乡",
+  "desc": "HUD 底部行政区划显示「江苏省江宁县土桥乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 5790,
+  "title": "行政区：江苏省江宁县淳化乡",
+  "desc": "HUD 底部行政区划显示「江苏省江宁县淳化乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 6005,
+  "title": "行政区：江苏省江宁县上坊乡",
+  "desc": "HUD 底部行政区划显示「江苏省江宁县上坊乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 6130,
+  "title": "行政区：江苏省江宁县东山镇",
+  "desc": "HUD 底部行政区划显示「江苏省江宁县东山镇」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 6245,
+  "title": "行政区：江苏省江宁县东山乡",
+  "desc": "HUD 底部行政区划显示「江苏省江宁县东山乡」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 6300,
+  "title": "行政区：江苏省南京市雨花台区",
+  "desc": "HUD 底部行政区划显示「江苏省南京市雨花台区」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 6390,
+  "title": "行政区：江苏省南京市秦淮区",
+  "desc": "HUD 底部行政区划显示「江苏省南京市秦淮区」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 6390,
+  "title": "进入南京市秦淮区（G205+G104 共线）",
+  "desc": "HUD 行政区「江苏省 南京市 秦淮区」，道路盾牌变为 G205+G104 双盾牌。",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=6390 双盾牌 + 行政区；OCR 盾牌自 t=6390 起含 G205（部分帧被遮挡未识别）",
+  "img": "ev_10_qinhuai"
+ },
+ {
+  "t": 6430,
+  "title": "南京明城墙·中华门附近",
+  "desc": "画面左侧出现明城墙，HUD 行政区 秦淮区，里程 342.8 km。",
+  "kind": "landmark",
+  "source": "real_sign",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=6430 画面明城墙；实际经过中华门东侧/中华路一带",
+  "img": "ev_11_zhonghuamen"
+ },
+ {
+  "t": 6490,
+  "title": "行政区：江苏省南京市白下区",
+  "desc": "HUD 底部行政区划显示「江苏省南京市白下区」（作者采用上世纪旧行政区划名称，仅供参考）",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "5s 采样帧 OCR；变化时刻精度 ±5s"
+ },
+ {
+  "t": 6620,
+  "title": "南京市白下区（今秦淮区）",
+  "desc": "HUD 行政区显示「江苏省 南京市 白下区」（上世纪区划名），里程 346.1 km。",
+  "kind": "city",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=6620 行政区 + 346.1km",
+  "img": "ev_12_baixia"
+ },
+ {
+  "t": 6645,
+  "title": "终点：南京市白下区（今秦淮区）新街口",
+  "desc": "HUD 里程到达 346.2 km（全程总里程），画面在新街口附近路口，视频随后淡出结束。",
+  "kind": "end",
+  "source": "real_sign",
+  "raw_crs": "EPSG:4326",
+  "verify_note": "原帧 t=6640-6645 里程 346.2km；视频 6650 起淡出",
+  "img": "ev_13_end",
+  "s": 346.2
+ }
+]
