@@ -1,0 +1,60 @@
+{
+ "bvid": "BV1YK2DzPEo3",
+ "title": "伴随白昼与夜幕的转变,让这一年进行收官,在桂林的山山水水中向着桂林高新出发~",
+ "record_date": "2026-10-04",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0.0,
+   "end_s": 369.0,
+   "duration_s": 370.0
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osm",
+ "speed_warn_kmh": 120.0,
+ "playback_speed": 4.0,
+ "playback_speed_estimated": false,
+ "speed_note": "视频简介标注“拍摄倍速:4”，为 UP 主后期 4× 加速；轨迹按视频秒求解，sec.v 已除以 4 折算为实际驾驶车速（km/h），sec.v_raw_video_kmh 为视频时间推进速度。",
+ "desc": "POV69:池头枢纽→桂林高新\n\n途经:桂林市临桂区、雁山区、灵川县\n拍摄时间: 2026.10.04\n拍摄倍速:4\n视频里程:38km\n\n本视频共经过3个高速互通,无服务区\n\n【音乐列表】\n1.CMJ - 遇川\n2.明日未来 - 繁星小镇\n\n视频编号:NO.2026316912318927\n再见,本人最后一部老编号视频...",
+ "dur": 369,
+ "hud_layout": "generic_hud",
+ "km_total": 39.195,
+ "qc_summary": {
+  "dur_s": 369,
+  "video_seconds": 369.6,
+  "total_km": 39.195,
+  "author_km_note": "作者简介称视频里程 38km；OSM 拼接 39.195 km（含高新互通匝道 0.31 km 与收费站），差异约 1.2 km，按 OSM 线形为准",
+  "playback_speed": 4.0,
+  "route_waypoints": [
+   "池头枢纽",
+   "马面枢纽(分流点)",
+   "象山互通",
+   "高新互通",
+   "高新互通出口匝道",
+   "桂林高新收费站"
+  ],
+  "frame_plan": "01 通用抽帧计划；实际 HUD OCR 采用 2fps 全片（739 帧）"
+ },
+ "hud_type": "高速 POV（作者叠加信息 HUD：左下路线面板/中下下一出口/右下政区+BGM/右上倒计时卡，无 0.1km 里程读数）",
+ "frame_count": 739,
+ "hud_capture": {
+  "frames": "ffmpeg fps=2 → 739 帧（1920×1080），t=(i-1)/2，保存完整帧",
+  "ocr_region": "bottom=(0,760,1920,1080) 全宽底部 HUD，2fps 帧全量 OCR（RapidOCR）",
+  "windows": "状态切换点按 0.5s 帧序相邻核对（±0.5s）",
+  "marks100": "无 0.1km 里程读数，marks100=[]（不编造百米点）"
+ },
+ "source_notes": "路线 OSM（Overpass/OSM 矢量，WGS-84）；互通/收费站节点 OSM motorway_junction/toll_booth（ref 508/37/20）；桥名仅 HUD 名牌（OSM 无对应名称）；政区/限速/BGM/出口预告来自 HUD OCR",
+ "hud_layout_choice": "非 G92 面板版式：sec.hud 为文本摘要、sec.top 为整句，clean_dataset 走通用分支（只做文本级清洗）",
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 0
+  }
+ }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "target": "event",
+    "index": 0,
+    "t": 0.0,
+    "name": "片头：3D 路线飞览（南平建阳 >> 三明沙县）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "desc",
+        "token": "顺昌等",
+        "candidate": "顺昌",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 1,
+    "t": 22.0,
+    "name": "起点：建阳立交匝道汇入 G7013 沙南高速（三明方向）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "；OSRM",
+        "candidate": "OSM",
+        "similarity": 0.75
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 7,
+    "t": 213.5,
+    "name": "政区变化：建阳区 → 顺昌县",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "title",
+        "token": "顺昌县",
+        "candidate": "顺昌",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 8,
+    "t": 255.5,
+    "name": "顺昌出口（叠加牌：顺昌 出口 89）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "未命名",
+        "candidate": "未命名节点",
+        "similarity": 0.75
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 9,
+    "t": 324.0,
+    "name": "洋墩出口 54",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "未命名",
+        "candidate": "未命名节点",
+        "similarity": 0.75
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 13,
+    "t": 433.5,
+    "name": "张墩枢纽：与 G7021 宁武高速 / S10 宁光高速共线开始",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "title",
+        "token": "张墩枢纽：与",
+        "candidate": "张墩枢纽",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 15,
+    "t": 478.0,
+    "name": "合掌岩出口 101（龙门架标注“未开通”）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "title",
+        "token": "合掌岩出口",
+        "candidate": "合掌岩",
+        "similarity": 0.75
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 19,
+    "t": 561.5,
+    "name": "顺昌南/富金湖出口",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "title",
+        "token": "富金湖出口",
+        "candidate": "富金湖",
+        "similarity": 0.75
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 26,
+    "t": 727.0,
+    "name": "终点：夏茂枢纽/接 G70 福银高速（梨村方向）",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "OSRM",
+        "candidate": "OSM",
+        "similarity": 0.857
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 1,
+    "t": 93.0,
+    "name": "徐市（出口 89）",
+    "source": "hud",
+    "issues": [
+      "verify_note:出口距离缺少数值仅有 km"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 2,
+    "t": 255.5,
+    "name": "顺昌（出口 89，编号存疑）",
+    "source": "osm",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "未命名",
+        "candidate": "未命名节点",
+        "similarity": 0.75
+      },
+      {
+        "field": "verify_note",
+        "token": "89”",
+        "candidate": "89",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 3,
+    "t": 324.0,
+    "name": "洋墩（出口 54）",
+    "source": "osm",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "未命名",
+        "candidate": "未命名节点",
+        "similarity": 0.75
+      },
+      {
+        "field": "verify_note",
+        "token": "54”",
+        "candidate": "54",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 7,
+    "t": 493.5,
+    "name": "华阳山枢纽（出口 100）",
+    "source": "hud",
+    "issues": [
+      "verify_note:出口距离缺少数值仅有 km"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 10,
+    "t": 727.0,
+    "name": "夏茂枢纽/福银高速（终点）",
+    "source": "osm",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "OSRM",
+        "candidate": "OSM",
+        "similarity": 0.857
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  }
+]

@@ -1,0 +1,57 @@
+{
+ "bvid": "BV15LS8zEEK9",
+ "title": "穿八闽之地，品沙县小吃。G7013沙南高速沙县方向（南平建阳》》三明沙县）无伤通过",
+ "record_date": "",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0.0,
+   "end_s": 735.0,
+   "duration_s": 736.0
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osm+osrm",
+ "speed_warn_kmh": 120.0,
+ "playback_speed": 5.0,
+ "playback_speed_estimated": true,
+ "speed_note": "标题/简介未标注倍速；由 11 座隧道名牌长度与 HUD 横幅时长标定视频时间速度 0.114–0.157 km/s（410–565 km/h），结合设计时速 100 km/h 与 HUD 限速牌 110/100 取 5×（估算，误差约 ±10%）。sec.v 已除以倍速 5 折算为实际驾驶车速（平均约 103 km/h，最高约 111 km/h），sec.v_raw_video_kmh 保留视频时间推进速度。",
+ "desc": "本视频正常周更，非节日专辑。本人基于信仰对圣诞节的兴趣不太高，但是为了尊重文化多样性，你们愿意发\"圣诞节快乐″也可以，但是我就不回应了。\n沙南高速（G7013）是连接三明沙县与南平建阳的高速公路，于2025年12月9日全线通车。它打通了闽北内陆与沿海的便捷通道，通车后沙县至南平通行时间从2.5小时缩短至1.5小时。\n基本概况\n· 路线走向：起于三明沙县夏茂镇，终于南平建阳区，与福银高速、京台高速相接。· 里程规模：全长约 101.2公里（南平段93.5公里，三明段7.7公里）。· 技术标准：双向四车道，设计时速 100公里。· 投资与难度：南平段总投资 128.68亿元，桥隧比高达 49.2%。\n沿线设施\n· 互通立交：设 10处（含华阳山、张墩、建阳3处枢纽互通）。· 服务区：设 3处（元坑古镇、合掌岩、宋慈），融入竹木生态与地方文化特色。\n通车影响\n· 时空压缩：建阳至顺昌通行时间由90分钟压缩至 50分钟，里程从150公里缩至80公里。· 货运增效：通车一年后（2026年1-10月），南平段货车占比升至 51.5%，成为货运主干道；往厦门方向物流时间节省 15%-20%。· 路网意义：填补了南平建阳与顺昌之间无直通高速的空白，串联起武夷山与鼓浪屿两大旅游区。\n特特别鸣谢素材提供:@岩酪-yylaods",
+ "dur": 735,
+ "hud_layout": "generic_hud",
+ "km_total": 101.266,
+ "qc_summary": {
+  "dur_s": 735,
+  "video_seconds": 735.8,
+  "total_km": 101.266,
+  "official_km": 101.2,
+  "playback_speed": 5.0,
+  "playback_speed_estimated": true,
+  "route_note": "OSRM 路线（OSM 数据）全长 101.56 km（OSRM 自报 101.265 km），与官方 101.2 km 一致；70% 顶点与 G7013 relation 几何完全重合，其余为张墩—华阳山共线段（G7013 relation 缺 G7021 承载几何）",
+  "frame_plan": "01 通用抽帧计划；实际 HUD OCR 采用 2fps 全片（1472 帧）",
+  "km_total": 101.266,
+  "exit_count": 10,
+  "bridge_tunnel_banners": 61
+ },
+ "hud_type": "高速 POV（作者叠加信息 HUD：左下当前高速盾牌/限速圆牌、中下方向与下一出口链牌、右中桥隧名牌横幅、右下出口进度条+省市区；无 0.1km 里程读数）",
+ "frame_count": 1472,
+ "hud_capture": {
+  "frames": "ffmpeg fps=2 → 1472 帧（1920×1080），t=(i)/2，保存完整帧",
+  "ocr_region": "bottom=(0,760,1920,1080) 全宽底部 HUD 2fps 全量 OCR；limit=(0,340,200,640) 左侧限速圆牌 2fps；mid=(0,520,1920,800) 中部龙门架/叠加字幕 1fps",
+  "windows": "状态切换点按 0.5s 帧序相邻核对（±0.5s）",
+  "marks100": "无 0.1km 里程读数，marks100=[]（不编造百米点）"
+ },
+ "source_notes": "路线 OSRM（OSM 数据）101.266 km；互通/枢纽节点 OSM motorway_junction（建阳立交/徐市(HUD)/顺昌/洋墩/埔上/张墩(HUD)/合掌岩 101/华阳山(HUD)/郑坊/夏茂）；桥隧名牌仅 HUD（OSM 无对应名称几何）；政区/限速/盾牌/方向链牌/出口进度条来自 HUD OCR",
+ "hud_layout_choice": "非 G92 面板版式：sec.hud 为文本摘要、sec.top 为整句，clean_dataset 走通用分支（只做文本级清洗）",
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 0
+  }
+ }
+}
