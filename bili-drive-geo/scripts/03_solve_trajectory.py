@@ -140,14 +140,35 @@ def load_anchors(path: Path, dur: float, warnings: List[str]) -> List[Dict[str, 
     out: List[Dict[str, Any]] = []
     for it in raw:
         if isinstance(it, (list, tuple)) and len(it) >= 2:
-            out.append({"t": float(it[0]), "s": float(it[1]), "strength": 0, "source": "", "raw_crs": "EPSG:4326", "name": ""})
+            out.append({"t": float(it[0]), "s": float(it[1]), "strength": 0, "_explicit_strength": False,
+                        "source": "", "raw_crs": "EPSG:4326", "name": "", "note": "", "suspect": False})
         elif isinstance(it, dict) and "t" in it and "s" in it:
+            sv_raw = it.get("strength")
+            sv = 0
+            explicit = False
+            if sv_raw not in (None, ""):
+                try:
+                    sv_f = float(sv_raw)
+                except (TypeError, ValueError):
+                    sv_f = 0.0
+                if sv_f >= 2:
+                    sv = 2
+                    explicit = True
+                    if not (isinstance(sv_raw, (int, float)) and sv_raw in (2, 2.0)):
+                        warnings.append("anchor t=%s strength=%s 按强锚点(2)处理（支持 ≥2 的数值，统一记 2）" % (it["t"], sv_raw))
+                elif sv_f == 1:
+                    sv = 1
+                    explicit = True
+                elif sv_f != 0:
+                    warnings.append("anchor t=%s strength=%s 非法（仅 1=弱 / ≥2=强 / 省略=自动推断），已按自动推断处理" % (it["t"], sv_raw))
             out.append({
                 "t": float(it["t"]), "s": float(it["s"]),
-                "strength": int(it.get("strength") or 0),
+                "strength": sv, "_explicit_strength": explicit,
                 "source": str(it.get("source") or ""),
                 "raw_crs": str(it.get("raw_crs") or "EPSG:4326"),
                 "name": str(it.get("name") or ""),
+                "note": str(it.get("note") or ""),
+                "suspect": bool(it.get("suspect", False)),
             })
     if not out:
         raise ValueError("anchors.json 为空或格式无法识别")
@@ -157,7 +178,12 @@ def load_anchors(path: Path, dur: float, warnings: List[str]) -> List[Dict[str, 
     for a in out:
         if ded and abs(a["t"] - ded[-1]["t"]) < 1e-9:
             ded[-1]["s"] = (ded[-1]["s"] + a["s"]) / 2.0
-            ded[-1]["strength"] = max(ded[-1]["strength"], a["strength"])
+            if a["strength"] > ded[-1]["strength"]:
+                ded[-1]["strength"] = a["strength"]
+                ded[-1]["_explicit_strength"] = a.get("_explicit_strength", False)
+            if not ded[-1].get("note") and a.get("note"):
+                ded[-1]["note"] = a["note"]
+            ded[-1]["suspect"] = bool(ded[-1].get("suspect")) or bool(a.get("suspect"))
         else:
             ded.append(dict(a))
     out = ded
@@ -169,14 +195,16 @@ def load_anchors(path: Path, dur: float, warnings: List[str]) -> List[Dict[str, 
     # 覆盖首尾
     if out[0]["t"] > 0:
         warnings.append("anchors 未覆盖 t=0，已用首锚点 (%.1f, %.3f) 延拓" % (out[0]["t"], out[0]["s"]))
-        out.insert(0, {"t": 0.0, "s": out[0]["s"], "strength": 1, "source": out[0]["source"], "raw_crs": "EPSG:4326", "name": ""})
+        out.insert(0, {"t": 0.0, "s": out[0]["s"], "strength": 1, "_explicit_strength": True, "source": out[0]["source"], "raw_crs": "EPSG:4326", "name": "", "note": "", "suspect": False})
     if out[-1]["t"] < dur:
         warnings.append("anchors 未覆盖 t=%.0f，已用末锚点 (%.1f, %.3f) 延拓" % (dur, out[-1]["t"], out[-1]["s"]))
-        out.append({"t": float(dur), "s": out[-1]["s"], "strength": 1, "source": out[-1]["source"], "raw_crs": "EPSG:4326", "name": ""})
-    # strength 推断：原始 [t,s] 未给 strength 时，局部间距 ≤5 s 视为强锚点（加密巡点），否则弱锚点
+        out.append({"t": float(dur), "s": out[-1]["s"], "strength": 1, "_explicit_strength": True, "source": out[-1]["source"], "raw_crs": "EPSG:4326", "name": "", "note": "", "suspect": False})
+    # strength 推断：仅对未显式给出 strength（0/省略）的原始 [t,s] 锚点，局部间距 ≤5 s 视为强锚点（加密巡点），否则弱锚点
     ts = [a["t"] for a in out]
     for i, a in enumerate(out):
-        if a["strength"] in (1, 2):
+        if a.get("_explicit_strength") and a["strength"] in (1, 2):
+            continue
+        if a["strength"] in (1, 2) and not a.get("_explicit_strength", False) and a.get("source") in ("video_start", "video_end"):
             continue
         gp = ts[i] - ts[i - 1] if i > 0 else 1e9
         gn = ts[i + 1] - ts[i] if i < len(ts) - 1 else 1e9
@@ -531,7 +559,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--nodes", type=Path, default=None)
     ap.add_argument("--hud", type=Path, default=None)
     ap.add_argument("--outdir", type=Path, default=Path("trajectory"))
-    ap.add_argument("--max-speed", type=float, default=90.0, help="限速阈值 km/h（默认 90）")
+    ap.add_argument("--max-speed", type=float, default=90.0, help="限速阈值 km/h（实际驾驶车速口径，默认 90；加速视频自动按倍速折算到视频时间）")
+    ap.add_argument("--playback-speed", type=float, default=None, help="视频加速倍率（如 4/6/8）；缺省读取 meta.playback_speed，再缺省按 1.0 不折算")
+    ap.add_argument("--keep-video-speed", action="store_true", help="即使给出倍速也以视频时间推进速度作为 sec.v（sec.v_raw_video_kmh 始终保留）")
     ap.add_argument("--clamp-mode", choices=["warn", "clip", "smooth"], default="warn")
     ap.add_argument("--spike-margin", type=int, default=2, help="尖峰/置信度惩罚窗口半径（秒，默认 2）")
     args = ap.parse_args(argv)
@@ -548,6 +578,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     rg = RouteGeom(rlat, rlon, rs)
     total_km = float(rs[-1])
     meta_in = load_json(args.meta, {}) or {}
+    ps_meta = meta_in.get("playback_speed")
+    try:
+        playback = float(args.playback_speed if args.playback_speed is not None else (ps_meta if ps_meta not in (None, "") else 1.0))
+    except (TypeError, ValueError):
+        playback = 1.0
+    if not math.isfinite(playback) or playback <= 0:
+        ap.error("倍速必须为正数（--playback-speed 或 meta.playback_speed）")
+    speed_scale = 1.0 if (args.keep_video_speed or playback == 1.0) else playback
     parts = meta_in.get("parts") or []
     anchors = load_anchors(args.anchors, 0.0, warnings)  # dur 稍后确定
     events = load_json(args.events, []) or []
@@ -603,7 +641,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     for t in range(dur + 1):
         if s_arr[t] > total_km:
             s_arr[t] = total_km
-    v_arr = compute_speed(s_arr)
+    v_video = compute_speed(s_arr)  # 视频时间推进速度 km/h
+    v_arr = [x / speed_scale for x in v_video]  # 实际驾驶车速口径（若给出倍速）
+    v_limit_video = args.max_speed * speed_scale
 
     # 4) HUD 跳变检测
     hud = load_hud(args.hud)
@@ -612,7 +652,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     hud_glitches_repaired = 0
     if hud:
         s_of_t = lambda tt: pchip.eval(float(tt))  # noqa: E731
-        hud_outliers = detect_hud_outliers(hud, s_of_t, args.max_speed)
+        hud_outliers = detect_hud_outliers(hud, s_of_t, v_limit_video)
         hud_clean, hud_glitches_repaired = clean_hud_series(hud)
     # 跳变附近的 hud 锚点标记 suspect（去抖：不把切换瞬间错值当强锚点）
     outlier_ts = [o["t"] for o in hud_outliers]
@@ -649,8 +689,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     spikes_before = [{"t": t, "v_kmh": round(v_arr[t], 1), "s_km": round(s_arr[t], 3)} for t in spike_idx]
     adjustments: List[Dict[str, Any]] = []
     if args.clamp_mode != "warn" and spike_idx:
-        s_arr, adjustments = clamp_speed(s_arr, args.max_speed, args.clamp_mode, args.spike_margin)
-        v_arr = compute_speed(s_arr)
+        s_arr, adjustments = clamp_speed(s_arr, v_limit_video, args.clamp_mode, args.spike_margin)
+        v_video = compute_speed(s_arr)
+        v_arr = [x / speed_scale for x in v_video]
         spike_idx = find_spikes(v_arr, args.max_speed)
     spikes_after = [{"t": t, "v_kmh": round(v_arr[t], 1), "s_km": round(s_arr[t], 3)} for t in spike_idx]
     spike_windows = [{"t0": a, "t1": b, "max_v_kmh": round(max(v_arr[a:b + 1]), 1)} for a, b in group_windows(spike_idx)]
@@ -770,6 +811,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         "crs": "EPSG:4326",
         "route_engine": meta_in.get("route_engine") or route.get("engine") or "osm",
         "speed_warn_kmh": args.max_speed,
+        "playback_speed": round(playback, 3),
+        "playback_speed_estimated": bool(meta_in.get("playback_speed_estimated", False)),
+        "speed_note": (meta_in.get("speed_note") or (
+            "视频为 %.3g× 加速；轨迹按视频秒求解，sec.v 已除以倍速 %.3g 折算为实际驾驶车速 (km/h)，sec.v_raw_video_kmh 为视频时间推进速度。" % (playback, playback)
+            if playback != 1.0 else "轨迹按视频秒求解，sec.v 为实际推进速度 (km/h)。")),
     }
     qc = {
         "dur_s": dur,
@@ -781,6 +827,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         "max_speed_kmh": round(max(v_arr), 1),
         "mean_speed_kmh": round(sum(v_arr) / max(1, len(v_arr)), 1),
         "speed_limit_kmh": args.max_speed,
+        "playback_speed": round(playback, 3),
+        "speed_scale_applied": round(speed_scale, 3),
+        "v_raw_video_max_kmh": round(max(v_video), 1),
+        "v_raw_video_mean_kmh": round(sum(v_video) / max(1, len(v_video)), 1),
+        "speed_note": meta_out["speed_note"],
         "speed_spike_count": len(spikes_after),
         "speed_spikes": spikes_after[:300],
         "speed_spike_windows": spike_windows[:100],
@@ -822,6 +873,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             "lat": lat_arr,
             "lon": lon_arr,
             "v": [round(x, 1) for x in v_arr],
+            "v_raw_video_kmh": [round(x, 1) for x in v_video],
             "seg": seg_idx,
             "conf": conf,
         },
@@ -836,6 +888,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             "t": round(a["t"], 2), "s": round(a["s"], 4), "strength": a["strength"],
             "source": norm_source(a.get("source")), "raw_crs": a.get("raw_crs") or "EPSG:4326",
             "name": a.get("name") or "", "suspect": bool(a.get("suspect")),
+            "note": a.get("note") or "",
         } for a in anchors],
     }
     (args.outdir / "dataset.json").write_text(json.dumps(dataset, ensure_ascii=False), encoding="utf-8")
@@ -856,6 +909,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     lines.append("")
     lines.append("## 速度")
     lines.append("- 最高 %.1f km/h，平均 %.1f km/h，阈值 %s km/h" % (qc["max_speed_kmh"], qc["mean_speed_kmh"], speed_limit_text))
+    if playback != 1.0:
+        lines.append("- 加速倍率：×%g%s；sec.v 已按该倍率折算（视频时间推进速度最高 %.1f km/h，原始值保留在 sec.v_raw_video_kmh）" % (
+            playback, "（估算）" if meta_out.get("playback_speed_estimated") else "", qc["v_raw_video_max_kmh"]))
+    else:
+        lines.append("- 加速倍率：×1（未折算；视频时间推进速度最高 %.1f km/h）" % qc["v_raw_video_max_kmh"])
     lines.append("- 速度尖峰：%d 个（clamp-mode=%s；处理前 %d 个，调整窗口 %d 个）" % (
         qc["speed_spike_count"], args.clamp_mode, len(spikes_before), len(adjustments)))
     if spikes_after:

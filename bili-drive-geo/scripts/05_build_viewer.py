@@ -32,6 +32,8 @@ import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
+from dataset_compat import extended_counts, normalize_dataset
+
 PLACEHOLDER_DATA = "/*__INJECT_DATA__*/null"
 PLACEHOLDER_TILES = "/*__INJECT_TILES__*/{}"
 PLACEHOLDER_TILES_SAT = "/*__INJECT_TILES_SAT__*/{}"
@@ -227,6 +229,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap = argparse.ArgumentParser(description="生成单文件 viewer.html（内置高德矢量/卫星瓦片与亮暗主题）")
     ap.add_argument("--dataset", type=Path, required=True)
     ap.add_argument("--template", type=Path, default=Path(__file__).resolve().parent.parent / "assets" / "viewer_template.html")
+    ap.add_argument("--title", default=None, help="覆盖页面标题（写入 meta.title；缺省用 dataset.meta.title）")
     ap.add_argument("--out", type=Path, default=None, help="输出 viewer.html（默认 dataset 同目录）")
     ap.add_argument("--tiles-json", type=Path, default=None, help="矢量/主瓦片 JSON（key=z_x_y -> base64 或图片路径）")
     ap.add_argument("--tiles-dir", type=Path, default=None, help="矢量/主瓦片目录（文件名 z_x_y.jpg/png）")
@@ -243,6 +246,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--evimg-dir", type=Path, default=None, help="证据图目录（文件名 = key）")
     ap.add_argument("--skip-gis", action="store_true", help="仅生成 HTML（默认同步输出 track.gpx 与 GeoJSON）")
     ap.add_argument("--zip-gis", action="store_true", help="同步打包 <bvid>_geojson.zip")
+    ap.add_argument("--clean", action="store_true", help="生成前先用 clean_dataset.clean_dataset 清洗 OCR 并重建跨表一致性（在 normalize_dataset 之前执行）")
+    ap.add_argument("--check", action="store_true", help="对数据集与生成 HTML 执行 clean_dataset 一致性/文案门禁，有 error 返回非零")
+    ap.add_argument("--clean-report", type=Path, default=None, help="--clean 时清洗报告输出路径（默认 <out目录>/ocr_clean_report.json）")
+    ap.add_argument("--review-out", type=Path, default=None, help="--clean 时复核队列输出路径（默认 <out目录>/ocr_review_queue.json）")
+    ap.add_argument("--cleaned-dataset-out", type=Path, default=None, help="--clean 时清洗后数据集输出路径（默认 <out目录>/<dataset名>_cleaned.json），并供 04 导出 GIS 使用")
     args = ap.parse_args(argv)
 
     if not args.dataset.exists():
@@ -251,10 +259,25 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if not args.template.exists():
         print("ERROR: 模板不存在：%s" % args.template, file=sys.stderr)
         return 2
-    D = json.loads(args.dataset.read_text(encoding="utf-8"))
+    clean_report = None
+    cleaned_ds_path = None
+    try:
+        D_in = json.loads(args.dataset.read_text(encoding="utf-8"))
+        if args.clean:
+            from clean_dataset import clean_dataset
+            D_in, clean_report = clean_dataset(D_in)
+        D = normalize_dataset(D_in)
+    except (ValueError, TypeError) as exc:
+        print("ERROR: dataset 无法归一化：%s" % exc, file=sys.stderr)
+        return 2
+    if args.title:
+        D.setdefault("meta", {})["title"] = args.title
     missing = [k for k in ("dur", "route", "sec", "segdefs") if k not in D]
     if missing:
         print("ERROR: dataset 缺少必需键：%s" % ", ".join(missing), file=sys.stderr)
+        return 2
+    if not D["sec"].get("s"):
+        print("ERROR: dataset 缺少 sec.s（或 sec.km）", file=sys.stderr)
         return 2
     tpl = args.template.read_text(encoding="utf-8")
     for ph in (PLACEHOLDER_DATA, PLACEHOLDER_TILES):
@@ -303,11 +326,47 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
     print("viewer.html -> %s (%.2f MB)" % (out, out.stat().st_size / 1048576.0))
+    gis_dataset = args.dataset
+    if clean_report is not None:
+        cleaned_ds_path = args.cleaned_dataset_out or (out.parent / (args.dataset.stem + "_cleaned.json"))
+        cleaned_ds_path.parent.mkdir(parents=True, exist_ok=True)
+        cleaned_ds_path.write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding="utf-8")
+        gis_dataset = cleaned_ds_path
+        print("  --clean: 清洗后数据集 -> %s（GIS 导出将使用该文件）" % cleaned_ds_path)
     print("  dataset: %d 秒, %d 段, %d 事件, %d 节点, %d 锚点" % (
         int(D.get("dur", 0)) + 1, len(D.get("segdefs") or []), len(D.get("events") or []),
         len(D.get("nodes") or []), len(D.get("anchors") or [])))
+    ext = extended_counts(D)
+    if ext:
+        print("  扩展数据: " + ", ".join("%s=%d" % (k, v) for k, v in ext.items()))
     print("  tiles_vec=%d  tiles_sat=%d  evimg=%d  crs=%s  default_theme=%s  default_basemap=%s" % (
         len(tiles_vec), len(tiles_sat), len(evimg), tiles_crs, args.default_theme, args.default_basemap))
+
+    if clean_report is not None:
+        rep_path = args.clean_report or (out.parent / "ocr_clean_report.json")
+        rev_path = args.review_out or (out.parent / "ocr_review_queue.json")
+        rep_path.parent.mkdir(parents=True, exist_ok=True)
+        rev_path.parent.mkdir(parents=True, exist_ok=True)
+        rep_out = {k: v for k, v in clean_report.items() if k != "review"}
+        rep_path.write_text(json.dumps(rep_out, ensure_ascii=False, indent=2), encoding="utf-8")
+        rev_path.write_text(json.dumps(clean_report.get("review", []), ensure_ascii=False, indent=2), encoding="utf-8")
+        st = clean_report.get("stats") or {}
+        print("  --clean: mode=%s fixes=%s top_suspect_seconds=%s review_items=%s -> %s , %s" % (
+            "panel_v1" if st.get("hudTop_rows") is not None else "generic_text_only",
+            st.get("round_auto_fixes", st.get("text_typos_fixed", 0)),
+            st.get("top_suspect_seconds", 0),
+            st.get("review_items", 0), rep_path, rev_path))
+
+    if args.check:
+        from clean_dataset import check_dataset, check_html
+        issues = check_dataset(D) + check_html(html, D)
+        errs = [x for x in issues if x.get("level") == "error"]
+        for e in errs[:30]:
+            print("CHECK ERROR [%s] %s" % (e.get("code"), e.get("msg")), file=sys.stderr)
+        if errs:
+            print("ERROR: --check 未通过（%d 个 error）" % len(errs), file=sys.stderr)
+            return 1
+        print("  --check OK: 0 error（数据集一致性 + HTML 文案门禁通过）")
 
     if not args.skip_gis:
         import subprocess
@@ -315,7 +374,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         if not gis_script.exists():
             print("ERROR: 未找到 04_export_gis.py，无法同步导出 GPX/GeoJSON", file=sys.stderr)
             return 2
-        cmd = [sys.executable, str(gis_script), "--dataset", str(args.dataset), "--outdir", str(out.parent)]
+        cmd = [sys.executable, str(gis_script), "--dataset", str(gis_dataset), "--outdir", str(out.parent)]
         if args.zip_gis:
             cmd.append("--zip")
         rc = subprocess.call(cmd)

@@ -3,7 +3,7 @@
 """01_fetch_meta.py — 视频元数据、分 P 全局秒偏移与抽帧计划清单。
 
 输入：
-  --bvid BV1xxxxxxxxx          B 站 BV 号（在线时调用 yt-dlp 读取标题/分 P 时长）
+  --bvid BV1xxxxxxxxx          B 站 BV 号（在线默认调用 B 站 Web API 读取标题/分 P 时长/简介，失败再回退 yt-dlp；抗 412）
   --video p1.mp4 p2.mp4        本地视频（按分 P 顺序；用 ffprobe 读时长）
   --parts  "1:0-2326,2:2327-3387"  显式分 P 全局起止秒（离线/无 ffprobe 时最可靠）
   --durations "2326,1061"      各分 P 时长（秒），与 --video 对应
@@ -26,6 +26,7 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
@@ -86,6 +87,62 @@ def ytdlp_meta(bvid: str, ytdlp: str = "yt-dlp") -> Tuple[Optional[Dict[str, Any
         info["parts"].append({"p": 1, "title": data.get("title") or bvid,
                               "duration_s": float(dur) if dur else None})
     return info, ""
+
+
+_BILI_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+    "Referer": "https://www.bilibili.com/",
+    "Origin": "https://www.bilibili.com",
+}
+
+
+def _bili_get_json(url: str, cookie: str = "", timeout: int = 20) -> Tuple[Optional[Any], str]:
+    headers = dict(_BILI_HEADERS)
+    if cookie:
+        headers["Cookie"] = cookie
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8", "replace")), ""
+    except Exception as e:  # noqa: BLE001
+        return None, str(e)
+
+
+def bili_api_meta(bvid: str) -> Tuple[Optional[Dict[str, Any]], str]:
+    """B 站官方 Web API 读取元数据（仅标准库；B 站对无浏览器头/无 buvid3 的请求常回 412，故带完整请求头与 buvid3 cookie）。"""
+    cookie = ""
+    spi, _ = _bili_get_json("https://api.bilibili.com/x/frontend/finger/spi", timeout=15)
+    if isinstance(spi, dict) and isinstance(spi.get("data"), dict) and spi["data"].get("b_3"):
+        cookie = "buvid3=%s" % spi["data"]["b_3"]
+    data, err = _bili_get_json("https://api.bilibili.com/x/web-interface/view?bvid=%s" % bvid, cookie=cookie, timeout=20)
+    if not isinstance(data, dict) or data.get("code") != 0 or not data.get("data"):
+        return None, "bilibili API 失败：%s" % (err or (data or {}).get("message") or "unknown")
+    d = data["data"]
+    pages = d.get("pages") or []
+    parts: List[Dict[str, Any]] = []
+    if pages:
+        for i, pg in enumerate(pages, 1):
+            dur = pg.get("duration")
+            parts.append({"p": int(pg.get("page") or i), "title": pg.get("part") or ("P%d" % i),
+                          "duration_s": float(dur) if dur else None, "cid": pg.get("cid")})
+    else:
+        dur = d.get("duration")
+        parts.append({"p": 1, "title": d.get("title") or bvid, "duration_s": float(dur) if dur else None,
+                      "cid": d.get("cid")})
+    pub = d.get("pubdate")
+    upload_date = None
+    if pub:
+        import datetime
+        upload_date = datetime.datetime.fromtimestamp(int(pub), datetime.timezone.utc).strftime("%Y%m%d")
+    return {
+        "title": d.get("title") or bvid,
+        "upload_date": upload_date,
+        "desc": d.get("desc") or "",
+        "owner": (d.get("owner") or {}).get("name") or "",
+        "parts": parts,
+    }, ""
 
 
 def parse_parts_arg(spec: str) -> List[Dict[str, Any]]:
@@ -212,6 +269,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--record-date", default="", help="拍摄日期 YYYY-MM-DD（可选）")
     ap.add_argument("--outdir", type=Path, default=None, help="输出目录（默认 <bvid>_output/）")
     ap.add_argument("--offline-manifest", action="store_true", help="离线清单模式：不访问网络、不调用 yt-dlp/ffprobe")
+    ap.add_argument("--meta-source", choices=["auto", "api", "yt-dlp"], default="auto",
+                    help="在线元数据来源：auto=优先 B 站 Web API（仅标准库，抗 412）失败再试 yt-dlp；api=仅 API；yt-dlp=仅 yt-dlp")
     ap.add_argument("--yt-dlp", default="yt-dlp", help="yt-dlp 可执行文件（默认 yt-dlp）")
     ap.add_argument("--ffprobe", default="ffprobe", help="ffprobe 可执行文件（默认 ffprobe）")
     ap.add_argument("--frames-subdir", default="frames", help="抽帧输出子目录名（写入命令，不实际执行）")
@@ -252,20 +311,32 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         parts = build_parts_from_durations(parse_durations(args.durations), args.video)
         source = "offline-manifest"
     elif bvid and not args.offline_manifest:
-        info, err = ytdlp_meta(bvid, args.yt_dlp)
+        info: Optional[Dict[str, Any]] = None
+        errs: List[str] = []
+        order = ["api", "yt-dlp"] if args.meta_source == "auto" else [args.meta_source]
+        for src in order:
+            if src == "api":
+                info, err = bili_api_meta(bvid)
+            else:
+                info, err = ytdlp_meta(bvid, args.yt_dlp)
+            if info is not None:
+                source = "bili-api" if src == "api" else "yt-dlp"
+                break
+            errs.append("%s: %s" % (src, err))
         if info is None:
-            print("ERROR: %s" % err, file=sys.stderr)
-            print("提示：离线环境请加 --offline-manifest --durations <秒,...>（或 --parts 1:0-2326,2:2327-3387）", file=sys.stderr)
+            print("ERROR: 在线元数据获取失败：%s" % "；".join(errs), file=sys.stderr)
+            print("提示：离线环境请加 --offline-manifest --durations <秒,...>（或 --parts 1:0-2326,2:2327-3387）；"
+                  "下载视频流可用 scripts/bili_download.py", file=sys.stderr)
             return 2
         title = title or info["title"]
         record_date = record_date or (info.get("upload_date") and
                                       "%s-%s-%s" % (info["upload_date"][:4], info["upload_date"][4:6], info["upload_date"][6:8]) or "")
+        desc = info.get("desc") or ""
         durs = [p["duration_s"] for p in info["parts"]]
         if any(d is None for d in durs):
-            print("ERROR: yt-dlp 未返回分 P 时长，请改用 --parts 或 --durations", file=sys.stderr)
+            print("ERROR: 元数据未返回分 P 时长，请改用 --parts 或 --durations", file=sys.stderr)
             return 2
         parts = build_parts_from_durations(durs)
-        source = "yt-dlp"
     else:
         print("ERROR: 需要 --bvid / --video / --durations / --parts 之一；离线请加 --offline-manifest 并给 --durations 或 --parts", file=sys.stderr)
         return 2
@@ -290,6 +361,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         "bvid": bvid,
         "title": title or (bvid or "drive"),
         "record_date": record_date,
+        "desc": desc if "desc" in locals() else "",
         "parts": parts,
         "part_offsets": part_offsets,
         "dur": total_dur,

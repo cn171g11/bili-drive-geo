@@ -267,34 +267,15 @@ class RoadGraph:
                 bd, best = d, nid
         return best, bd
 
-    def snap_point(self, lat: float, lon: float, max_m: float = 250.0) -> Tuple[Optional[int], Optional[float]]:
-        """把点吸附到路网：优先投影到最近线段（必要时在线段内插点并劈开），否则用最近节点。"""
-        p = (lat, lon)
-        best_n, best_nd = self.nearest_node(p)
-        best_edge: Optional[Tuple[int, int, float, float]] = None  # a, b, dist, t
-        seen = set()
-        for a, lst in self.adj.items():
-            for b, L, wi in lst:
-                key = (a, b, wi)
-                if key in seen:
-                    continue
-                seen.add(key)
-                t, d = project_point_seg(p, self.coord[a], self.coord[b])
-                if d <= max_m and (best_edge is None or d < best_edge[2]):
-                    best_edge = (a, b, d, t)
-        if best_edge is None:
-            if best_n is not None and best_nd <= max_m:
-                return best_n, best_nd
-            return None, (best_nd if best_n is not None else None)
-        a, b, d, t = best_edge
+    def _split_candidate_edge(self, a: int, b: int, t: float) -> int:
+        """把投影点 (a→b 上参数 t) 落成图中节点：靠近端点直接复用，否则在线段内插点并劈开（保留单向性）。"""
         if t <= 0.02:
-            return a, d
+            return a
         if t >= 0.98:
-            return b, d
+            return b
         pa, pb = self.coord[a], self.coord[b]
         np_ = (pa[0] + t * (pb[0] - pa[0]), pa[1] + t * (pb[1] - pa[1]))
         nid = self.add_node(np_, force_new=True)
-        # 判断该边方向性
         has_ab = any(e[0] == b for e in self.adj.get(a, []))
         has_ba = any(e[0] == a for e in self.adj.get(b, []))
         wi = next(e[2] for e in self.adj[a] if e[0] == b)
@@ -303,7 +284,47 @@ class RoadGraph:
             self.adj[a].append([nid, La, wi]); self.adj[nid].append([b, Lb, wi])
         if has_ba:
             self.adj[b].append([nid, Lb, wi]); self.adj[nid].append([a, La, wi])
-        return nid, d
+        return nid
+
+    def snap_candidates(self, lat: float, lon: float, max_m: float = 250.0, k: int = 6) -> List[Dict[str, Any]]:
+        """返回距离 max_m 内的 k 个候选吸附点（最近线段优先，含最近节点兜底）。
+        用于分幅高速/单向匝道：最近线段可能在对向车道，由上层按『可达性 + 路径最短』选择正确车道。"""
+        p = (lat, lon)
+        k = max(1, int(k))
+        edges: List[Tuple[float, int, int, float]] = []  # (d, a, b, t)
+        seen = set()
+        for a, lst in self.adj.items():
+            for b, L, wi in lst:
+                key = (a, b, wi)
+                if key in seen:
+                    continue
+                seen.add(key)
+                t, d = project_point_seg(p, self.coord[a], self.coord[b])
+                if d <= max_m:
+                    edges.append((d, a, b, t))
+        edges.sort(key=lambda x: x[0])
+        out: List[Dict[str, Any]] = []
+        used_nodes = set()
+        for d, a, b, t in edges[:k]:
+            nid = self._split_candidate_edge(a, b, t)
+            if nid in used_nodes:
+                continue
+            used_nodes.add(nid)
+            out.append({"node": nid, "snap_m": round(d, 1), "how": "edge"})
+        best_n, best_nd = self.nearest_node(p)
+        if best_n is not None and best_nd <= max_m and best_n not in used_nodes:
+            out.append({"node": best_n, "snap_m": round(best_nd, 1), "how": "node"})
+        out.sort(key=lambda x: x["snap_m"])
+        return out
+
+    def snap_point(self, lat: float, lon: float, max_m: float = 250.0) -> Tuple[Optional[int], Optional[float]]:
+        """把点吸附到路网：优先投影到最近线段（必要时在线段内插点并劈开），否则用最近节点。"""
+        cands = self.snap_candidates(lat, lon, max_m, k=6)
+        if not cands:
+            _, best_nd = self.nearest_node((lat, lon))
+            return None, best_nd
+        c = cands[0]
+        return c["node"], c["snap_m"]
 
     def dijkstra(self, src: int, dst: int) -> Optional[Tuple[List[int], List[int]]]:
         if src == dst:
@@ -493,6 +514,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--segments", type=Path, help="分段定义 JSON")
     ap.add_argument("--outdir", type=Path, default=Path("route_build"), help="输出目录")
     ap.add_argument("--max-snap-m", type=float, default=250.0, help="节点吸附路网的最大距离（米，默认 250）")
+    ap.add_argument("--snap-candidates", type=int, default=6, help="每个途径点的候选吸附点数（默认 6；1=仅最近点，旧行为）。分幅高速/单向车道自动选可达且路径最短的车道")
+    ap.add_argument("--snap-penalty", type=float, default=0.02, help="候选吸附评分中每 km 吸附距离的惩罚系数（默认 0.02，仅用于打破平局/避免绕远）")
     ap.add_argument("--merge-m", type=float, default=15.0, help="路网端点合并容差（米，默认 15）")
     ap.add_argument("--seam-name", default="", help="分 P 接缝对应的 waypoint 名称（写入 route.j）")
     ap.add_argument("--j", type=float, default=None, help="直接指定 route.j（默认=总里程）")
@@ -534,12 +557,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         g.add_way(w)
     print("graph: %d nodes, %d edges" % (len(g.coord), sum(len(v) for v in g.adj.values())))
 
-    # 3) 吸附
+    # 3) 吸附（每个途径点取最多 K 个候选，分幅高速/单向车道由后续 DP 选可达且路径最短者）
     snapped: List[Dict[str, Any]] = []
     missing: List[Dict[str, Any]] = []
+    cand_lists: List[List[Dict[str, Any]]] = []
     for wp in wps:
-        nid, dist = g.snap_point(wp["lat"], wp["lon"], args.max_snap_m)
-        if nid is None:
+        cands = g.snap_candidates(wp["lat"], wp["lon"], args.max_snap_m, k=args.snap_candidates)
+        if not cands:
+            _, dist = g.nearest_node((wp["lat"], wp["lon"]))
             nm = wp["name"]
             missing.append({
                 "name": nm, "lat": wp["lat"], "lon": wp["lon"],
@@ -566,9 +591,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             })
             print("  MISS %-16s (%.5f, %.5f) nearest %.0f m" % (wp["name"], wp["lat"], wp["lon"], dist or -1))
         else:
-            c = g.coord[nid]
-            snapped.append(dict(wp, node=nid, snap_m=round(dist or 0.0, 1), lat=c[0], lon=c[1]))
-            print("  snap %-16s -> (%.5f, %.5f) %.0f m" % (wp["name"], c[0], c[1], dist or 0.0))
+            snapped.append(wp)
+            cand_lists.append(cands)
+            print("  cand %-16s %d 个候选，最近 %.0f m（%s）" % (
+                wp["name"], len(cands), cands[0]["snap_m"], cands[0]["how"]))
 
     if len(snapped) < 2:
         print("ERROR: 可吸附的途径点不足 2 个（缺失节点见 missing_osm_nodes.json）；"
@@ -577,17 +603,75 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             json.dumps(missing, ensure_ascii=False, indent=2), encoding="utf-8")
         return 3
 
-    # 4) 逐段 Dijkstra 拼接
+    # 4) 候选路径 DP（Viterbi）：在每点候选中选『相邻可达 + 总路径最短 + 吸附距离小』的组合
+    K = len(snapped)
+    INF = float("inf")
+    cache: Dict[Tuple[int, int], Optional[Tuple[float, List[int], List[int]]]] = {}
+
+    def leg_len(u: int, v: int) -> Optional[Tuple[float, List[int], List[int]]]:
+        key = (u, v)
+        if key in cache:
+            return cache[key]
+        res = g.dijkstra(u, v)
+        if res is None:
+            cache[key] = None
+            return None
+        path, wids = res
+        plen = 0.0
+        for k in range(1, len(path)):
+            plen += hav_m(g.coord[path[k - 1]], g.coord[path[k]]) / 1000.0
+        cache[key] = (plen, path, wids)
+        return cache[key]
+
+    dp_cost: List[List[float]] = []
+    dp_back: List[List[Optional[Dict[str, Any]]]] = []
+    pen = max(0.0, args.snap_penalty)
+    dp_cost.append([pen * c["snap_m"] / 1000.0 for c in cand_lists[0]])
+    dp_back.append([None for _ in cand_lists[0]])
+    for i in range(1, K):
+        cur_cost = [INF] * len(cand_lists[i])
+        cur_back: List[Optional[Dict[str, Any]]] = [None] * len(cand_lists[i])
+        for bi, cb in enumerate(cand_lists[i]):
+            for ai, ca in enumerate(cand_lists[i - 1]):
+                if dp_cost[i - 1][ai] >= INF:
+                    continue
+                leg = leg_len(ca["node"], cb["node"])
+                if leg is None:
+                    continue
+                plen, path, wids = leg
+                cand_cost = dp_cost[i - 1][ai] + plen + pen * cb["snap_m"] / 1000.0
+                if cand_cost < cur_cost[bi] - 1e-12:
+                    cur_cost[bi] = cand_cost
+                    cur_back[bi] = {"prev": ai, "leg": leg}
+        dp_cost.append(cur_cost)
+        dp_back.append(cur_back)
+    if min(dp_cost[-1]) >= INF:
+        failed = 0
+        for i in range(1, K):
+            ok = any(leg_len(ca["node"], cb["node"]) is not None
+                     for ca in cand_lists[i - 1] for cb in cand_lists[i])
+            if not ok:
+                failed = i
+                break
+        if failed == 0:
+            failed = K - 1
+        print("ERROR: 路网不连通：%s -> %s（已尝试每点 %d 个候选吸附点；请检查路网方向/单行道或补充中间途径点）" % (
+            snapped[failed - 1]["name"], snapped[failed]["name"], args.snap_candidates), file=sys.stderr)
+        return 4
+    best_b = min(range(len(dp_cost[-1])), key=lambda x: dp_cost[-1][x])
+    chosen: List[int] = [0] * K
+    legs: List[Optional[Dict[str, Any]]] = [None] * K
+    chosen[K - 1] = best_b
+    for i in range(K - 1, 0, -1):
+        bk = dp_back[i][chosen[i]]
+        legs[i] = bk["leg"]
+        chosen[i - 1] = bk["prev"]
+
     geom: List[Tuple[float, float]] = []
     edge_ways: List[int] = []
     wp_idx: List[int] = []
-    for i in range(len(snapped) - 1):
-        a, b = snapped[i]["node"], snapped[i + 1]["node"]
-        res = g.dijkstra(a, b)
-        if res is None:
-            print("ERROR: 路网不连通：%s -> %s" % (snapped[i]["name"], snapped[i + 1]["name"]), file=sys.stderr)
-            return 4
-        path, wids = res
+    for i in range(K - 1):
+        path, wids = legs[i + 1][1], legs[i + 1][2]
         if i == 0:
             geom.append(g.coord[path[0]])
             wp_idx.append(0)
@@ -595,6 +679,17 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             geom.append(g.coord[path[k]])
             edge_ways.append(wids[k - 1])
         wp_idx.append(len(geom) - 1)
+    for wi, wp in enumerate(snapped):
+        c = g.coord[cand_lists[wi][chosen[wi]]["node"]]
+        chosen_c = cand_lists[wi][chosen[wi]]
+        note = wp.get("note") or ""
+        if chosen[wi] != 0:
+            note = (note + " | " if note else "") + "自动选可达车道候选 #%d/%d（最近候选 %.0f m 不可达或绕行更远）" % (
+                chosen[wi] + 1, len(cand_lists[wi]), cand_lists[wi][0]["snap_m"])
+        wp.update(node=chosen_c["node"], snap_m=chosen_c["snap_m"], lat=c[0], lon=c[1],
+                  snap_how=chosen_c["how"], snap_candidates=len(cand_lists[wi]), note=note)
+        print("  snap %-16s -> (%.5f, %.5f) %.0f m（候选 #%d/%d）" % (
+            wp["name"], c[0], c[1], chosen_c["snap_m"], chosen[wi] + 1, len(cand_lists[wi])))
 
     # 5) 累计里程
     s_arr = [0.0]
@@ -649,7 +744,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         "j": round(j_val, 3),
         "length_km": length_km,
         "engine": args.engine,
-        "waypoints": [{k: w.get(k) for k in ("name", "lat", "lon", "s", "source", "raw_crs", "kind", "exit_ref", "pile_km", "verify_note", "snap_m", "note")} for w in snapped],
+        "waypoints": [{k: w.get(k) for k in ("name", "lat", "lon", "s", "source", "raw_crs", "kind", "exit_ref", "pile_km", "verify_note", "snap_m", "snap_how", "snap_candidates", "note")} for w in snapped],
         "crossings": crossings,
         "missing": missing,
         "vertex_count": len(geom),

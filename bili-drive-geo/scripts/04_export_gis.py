@@ -33,6 +33,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
+from dataset_compat import normalize_dataset
+
 
 def pos_at_s(route: Dict[str, Any], s_val: float) -> Tuple[float, float]:
     s = route["s"]
@@ -134,7 +136,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--zip", action="store_true", help="额外打包 <bvid|track>_geojson.zip（all.geojson + geojson/）")
     args = ap.parse_args(argv)
 
-    D = json.loads(args.dataset.read_text(encoding="utf-8"))
+    try:
+        D = normalize_dataset(json.loads(args.dataset.read_text(encoding="utf-8")))
+    except (ValueError, TypeError) as exc:
+        print("ERROR: dataset 无法归一化：%s" % exc, file=sys.stderr)
+        return 2
     for k in ("dur", "route", "sec", "segdefs"):
         if k not in D:
             print("ERROR: dataset 缺少必需键 %r" % k, file=sys.stderr)
@@ -184,9 +190,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         p, pt = part_of_t(meta, t)
         seg_i = sec["seg"][t]
         seg_name = segdefs[seg_i].get("short", "") if 0 <= seg_i < len(segdefs) else ""
+        v_val = sec["v"][t]
+        v_kmh = 0.0 if v_val is None else float(v_val)
         ps_feats.append(feat({"type": "Point", "coordinates": [round(sec["lon"][t], 6), round(sec["lat"][t], 6)]}, {
             "layer": "per_second", "t": t, "part": p, "part_t": pt, "s_km": round(float(sec["s"][t]), 3),
-            "v_kmh": round(float(sec["v"][t]), 1), "seg": seg_i, "seg_name": seg_name, "conf": sec["conf"][t],
+            "v_kmh": round(v_kmh, 1), "seg": seg_i, "seg_name": seg_name, "conf": sec["conf"][t],
             "bili_url": bili_url(meta, t), "source": "hud", "raw_crs": crs}))
     layers["per_second"] = ps_feats
 
@@ -349,8 +357,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             p, pt = part_of_t(meta, t)
             seg_i = sec["seg"][t]
             seg_name = segdefs[seg_i]["short"] if 0 <= seg_i < len(segdefs) else ""
+            v_val = sec["v"][t]
+            v_kmh = 0.0 if v_val is None else float(v_val)
             w.writerow([t, p, pt, "%.3f" % sec["s"][t], "%.6f" % sec["lat"][t], "%.6f" % sec["lon"][t],
-                        "%.1f" % sec["v"][t], seg_i, seg_name, sec["conf"][t], bili_url(meta, t)])
+                        "%.1f" % v_kmh, seg_i, seg_name, sec["conf"][t], bili_url(meta, t)])
 
     # ---------------- 可选 zip ----------------
     zip_path = None

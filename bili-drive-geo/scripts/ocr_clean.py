@@ -43,27 +43,156 @@ COMMON_TYPOS: List[Tuple[str, str]] = [
     ("招兴", "绍兴"),
     ("海监", "海盐"),
     ("慈奚", "慈溪"),
+    ("高進", "高速"),
+    ("高造", "高速"),
+    ("亢州", "杭州"),
+    ("弯环线", "湾环线"),
 ]
 
 # 结构化正则归一化
+# 注：不要按“G92 重复位”之类的假设处理 3 位 G 路号（如 G922] / G1522]）：
+# G922] 多为 G9221 截断，G1522] 是真实路号 G1522；盲目截断会把 G92 与 G9221、G1522 与 G1521 混为不同高速。
+# 因此仅剥除合法位数（G/S + 1~2 位、G + 4 位、S + 1~2 位）的尾部 ']'，3 位 G 编号交由下游结合上下文词典恢复并标待核。
 REGEX_RULES: List[Tuple[re.Pattern[str], str, str]] = [
     (re.compile(r"\s{2,}"), " ", "合并多余空格"),
-    # 路号字母/数字混淆与尾部括号噪声：GI5 / G9Z / G922] / S9]
+    # 路号字母/数字混淆与尾部括号噪声：GI5 / G9Z / S9]
     (re.compile(r"\b([GSXY])I(\d{1,3})\b"), r"\g<1>1\2", "路号 I→1"),
     (re.compile(r"\b([GSXY])O(\d{1,3})\b"), r"\g<1>0\2", "路号 O→0"),
     (re.compile(r"\b([GSXY])(\d)Z\b"), r"\g<1>\g<2>2", "路号 Z→2"),
-    # 先处理重复位 + 右括号，再处理通用尾部右括号
-    (re.compile(r"\b(G92)2\]"), r"\g<1>", "去除 G92 重复位与右括号"),
-    (re.compile(r"\b(G152)2\]"), r"\g<1>1", "G1522] 归一化"),
-    (re.compile(r"([GSXY]\d{1,4})\]"), r"\g<1>", "去除路号尾部右括号"),
+    (re.compile(r"\b(G\d{4})\]"), r"\g<1>", "去除 4 位国高尾部右括号"),
+    (re.compile(r"\b([GS]\d{1,2})\]"), r"\g<1>", "去除 1–2 位国/省高尾部右括号"),
     # 常见 OCR 乱码距离单位后缀
     (re.compile(r"\s*([TB]km)\b", re.I), "", "去除误读距离单位后缀"),
     # 统一桩号 K 12 + 300 -> K12+300
     (re.compile(r"\bK\s*(\d{1,4})\s*\+\s*(\d{1,3})\b", re.I), r"K\1+\2", "桩号格式归一化"),
 ]
 
+# 竖排/两行小字交错 OCR 可拆出的标准短语（仅当两列拆出后全部命中词典才自动拆解，避免误拆真实地点并列）
+VERTICAL_PHRASES = {
+    "团雾路段", "谨慎驾驶", "前方出口", "靠右行驶", "提前靠右", "临近出口", "各行其道",
+    "保持车距", "控制车速", "减速慢行", "注意安全", "严禁倒车", "严禁停车", "严禁变道",
+    "禁止超车", "停车", "倒车", "依次通行", "交替通行", "减速让行",
+}
+
+# 上下文 token 前缀补全：首字符缺失（如“州湾跨海大桥”“口车辆提前”），仅作用于独立 token 开头，避免句中误补
+TOKEN_PREFIX_RULES: List[Tuple[str, str]] = [
+    ("州湾跨海大桥", "杭州湾跨海大桥"),
+    ("州湾大桥南接线", "杭州湾大桥南接线"),
+    ("兴港区", "嘉兴港区"),
+    ("湾环线", "杭州湾环线"),
+    ("州绕城高速", "杭州绕城高速"),
+    ("口车辆提前", "出口车辆提前"),
+    ("方大型枢纽", "前方大型枢纽"),
+    ("波城区", "宁波城区"),
+]
+TOKEN_EXACT_RULES: Dict[str, str] = {
+    "姚西": "余姚西",
+}
+
+
+def _apply_context_rules(text: str) -> Tuple[str, List[str]]:
+    """按 ｜ 分隔的 token 做边界安全的前缀/整词补全。"""
+    if not text:
+        return text, []
+    changes: List[str] = []
+    parts = re.split(r"[｜|]", text)
+    out_parts: List[str] = []
+    for part in parts:
+        lead_len = len(part) - len(part.lstrip())
+        lead = part[:lead_len]
+        tok = part.strip()
+        nt = tok
+        for pre, full in TOKEN_PREFIX_RULES:
+            if nt.startswith(pre) and not nt.startswith(full):
+                nt = full + nt[len(pre):]
+                changes.append("补全缺失前缀:%s→%s" % (pre, full))
+                break
+        if nt in TOKEN_EXACT_RULES:
+            changes.append("纠正站名")
+            nt = TOKEN_EXACT_RULES[nt]
+        if nt.endswith("北线杭浦"):
+            nt = nt[:-2] + "（杭浦）"
+            changes.append("补全括号")
+        out_parts.append(lead + nt)
+    if not changes:
+        return text, []
+    return " ｜ ".join(x.strip() for x in out_parts), changes
+
+
+def _segment_phrases(s: str) -> Optional[List[str]]:
+    """用 VERTICAL_PHRASES 做完全覆盖的最长优先切分；不能全覆盖返回 None。"""
+    out: List[str] = []
+    i = 0
+    phrases = sorted(VERTICAL_PHRASES, key=len, reverse=True)
+    while i < len(s):
+        hit = None
+        for p in phrases:
+            if s.startswith(p, i):
+                hit = p
+                break
+        if hit is None:
+            return None
+        out.append(hit)
+        i += len(hit)
+    return out if len(out) >= 2 else None
+
+
+def deinterleave_vertical(text: str) -> Tuple[str, List[str]]:
+    """拆解两行汉字交错 OCR（每段 token 为两行各一字拼成的 2 字块，或两列整列粘连）。"""
+    if not text or "｜" not in text and "|" not in text:
+        # 两 token 整体粘连形式如“严倒停 ｜ 禁车车”仍含分隔符；纯无分隔串不盲拆
+        return text, []
+    parts = [p.strip() for p in re.split(r"[｜|]", text)]
+    changes: List[str] = []
+
+    # 情形 1：两个等长 token（如“严倒停 ｜ 禁车车”）为 2×N 矩阵按列读出
+    if len(parts) == 2 and parts[0] and len(parts[0]) == len(parts[1]) and len(parts[0]) >= 2:
+        a, b = parts
+        colmaj = "".join(a[i] + b[i] for i in range(len(a)))
+        seg = _segment_phrases(colmaj)
+        if seg:
+            return " ｜ ".join(seg), ["竖排两列转置拆解:%s" % "、".join(seg)]
+
+    # 情形 2：连续 >=3 个 2 字 token 子序列交错（允许前后混有正常 2 字地名，如“北岸 ｜ 前提…”）
+    n = len(parts)
+    used = [False] * n
+    repl: Dict[int, List[str]] = {}
+    # 找最长合法子区间
+    best: List[Tuple[int, int, List[str]]] = []
+    for i in range(n):
+        for j in range(i + 3, n + 1):
+            sub = parts[i:j]
+            if any(len(t) != 2 for t in sub):
+                continue
+            ca = "".join(t[0] for t in sub)
+            cb = "".join(t[1] for t in sub)
+            if ca in VERTICAL_PHRASES and cb in VERTICAL_PHRASES:
+                best.append((i, j, [ca, cb]))
+    best.sort(key=lambda x: -(x[1] - x[0]))
+    covered = [False] * n
+    for i, j, pair in best:
+        if any(covered[i:j]):
+            continue
+        for k in range(i, j):
+            covered[k] = True
+        repl[i] = pair
+        for k in range(i + 1, j):
+            repl[k] = []  # 占位，重组时跳过
+    if not repl:
+        return text, []
+    out_tokens: List[str] = []
+    for i in range(n):
+        if i in repl:
+            out_tokens.extend(repl[i])
+        else:
+            out_tokens.append(parts[i])
+    cleaned = " ｜ ".join(t for t in out_tokens if t)
+    changes.append("竖排双行交错拆解")
+    return cleaned, changes
+
+
 # 疑似乱码字符检测（用于触发 VLM 复读队列）
-GARBLED_CHAR_RE = re.compile(r"[#\[\]{}\\^*~`§@]|(?<![A-Za-z0-9])[a-z]{3,}(?![A-Za-z])")
+GARBLED_CHAR_RE = re.compile(r"[#\[\]{}\\^*~`§@]|\ufffd")
 ROAD_REF_RE = re.compile(r"\b([GSXY]\d{1,4})\b")
 DIST_TAIL_RE = re.compile(r"\s*(\d+(?:\.\d+)?(?:\s*[→\-]\s*\d+(?:\.\d+)?)?\s*km)\s*$", re.I)
 EXIT_NUM_IN_TEXT_RE = re.compile(r"出口\s*([A-Za-z]?\d{1,4}[A-Za-z]?)")
@@ -87,11 +216,23 @@ def clean_text(text: Any) -> Tuple[str, List[str]]:
             s = s.replace(bad, good)
             changes.append("%s→%s" % (bad, good))
 
+    # 先拆竖排交错字块，避免后续空格/分词规则掩盖交错结构
+    s, chg = deinterleave_vertical(s)
+    changes.extend(chg)
+
+    s, chg = _apply_context_rules(s)
+    changes.extend(chg)
+
     for pat, repl, desc in REGEX_RULES:
         ns = pat.sub(repl, s)
         if ns != s:
             s = ns
             changes.append(desc)
+
+    if "■" in s:
+        s = re.sub(r"\s*■+\s*", " ", s)
+        s = re.sub(r"\s{2,}", " ", s)
+        changes.append("去除 OCR 方块占位符")
 
     s = s.strip()
     if s == orig:
@@ -122,8 +263,15 @@ def clean_name(name: Any) -> Dict[str, Any]:
     }
 
 
+# 疑点检测补充正则
+INVALID_G3_RE = re.compile(r"(?<![A-Za-z0-9])G(?:0\d{2}|[6-9]\d{2})(?![0-9])")
+EXIT_NO_NUM_RE = re.compile(r"(?:^|[｜|\s])(?<!前方)(?<!临近)(?<!下一)出口\s+(?![0-9?])(?=\S)")
+EXIT_DIST_MISSING_RE = re.compile(r"出口[^｜|]{0,30}\s+km\b")
+EXIT_DUP_DIST_RE = re.compile(r"[一-鿿]\d+\s+\d+\s*km")
+
+
 def detect_ocr_suspects(text: str) -> List[str]:
-    """检测通用 OCR 乱码迹象，不依赖特定路名黑名单。"""
+    """检测通用 OCR 乱码迹象与结构性缺失（? 占位、出口号缺失、3 位国高漏位、距离数值缺失/重复）。"""
     if not text:
         return []
     issues: List[str] = []
@@ -131,8 +279,16 @@ def detect_ocr_suspects(text: str) -> List[str]:
         issues.append("含疑似乱码符号或异常小写英文串")
     if SUSPECT_EXIT_RE.search(text):
         issues.append("出口编号≥4位且紧跟高速编号，疑似粘连或误读")
-    if "??" in text or "\ufffd" in text:
-        issues.append("含不可识别字符")
+    if INVALID_G3_RE.search(text):
+        issues.append("国高编号为 3 位 G+数字，疑漏位或截断")
+    if "?" in text or "\ufffd" in text:
+        issues.append("含未识别字符占位（?/�）")
+    if EXIT_NO_NUM_RE.search(text):
+        issues.append("出口后缺少数字编号")
+    if EXIT_DIST_MISSING_RE.search(text):
+        issues.append("出口距离缺少数值仅有 km")
+    if EXIT_DUP_DIST_RE.search(text):
+        issues.append("出口名称后疑似重复距离数字")
     return issues
 
 
@@ -337,12 +493,26 @@ def selftest() -> int:
         ("慈城大桥 ｜ 乔长3201m", "慈城大桥 ｜ 桥长3201m"),
         ("GI5 K 1472 + 700", "G15 K1472+700"),
         ("S9]", "S9"),
-        ("G922]", "G92"),
+        ("G9221]", "G9221"),
+        ("G1522]", "G1522"),
+        ("G1521]", "G1521"),
+        ("国家高進", "国家高速"),
+        ("国家高造", "国家高速"),
+        ("州湾跨海大桥", "杭州湾跨海大桥"),
+        ("湾环线北线", "杭州湾环线北线"),
+        ("湾环线北线杭浦", "杭州湾环线北线（杭浦）"),
+        ("州绕城高速", "杭州绕城高速"),
+        ("团谨 ｜ 雾慎 ｜ 路驾 ｜ 段驶", "团雾路段 ｜ 谨慎驾驶"),
+        ("前靠 ｜ 方右 ｜ 出行 ｜ 口驶", "前方出口 ｜ 靠右行驶"),
+        ("北岸 ｜ 前提 ｜ 方前 ｜ 出靠 ｜ 口右", "北岸 ｜ 前方出口 ｜ 提前靠右"),
+        ("严倒停 ｜ 禁车车", "严禁倒车 ｜ 停车"),
+        ("嘉善 ｜ 嘉兴 ｜ 杭州", "嘉善 ｜ 嘉兴 ｜ 杭州"),
     ]
     for raw, exp in cases:
         got, chg = clean_text(raw)
         assert got == exp, "OCR 清洗失败: %r -> %r (期望 %r)" % (raw, got, exp)
-        assert chg, "应记录修改规则: %r" % raw
+        if raw != exp:
+            assert chg, "应记录修改规则: %r" % raw
     # 2. 路线先验模糊匹配
     vocab = build_route_vocab(
         segdefs=[{"name": "G1504 宁波绕城高速", "short": "宁波绕城"}],
@@ -361,6 +531,14 @@ def selftest() -> int:
     # 4. 乱码检测（通用规则，不依赖黑名单）
     assert detect_ocr_suspects("未知高速#123")
     assert detect_ocr_suspects("出口 3018 G1504 13km")
+    assert not detect_ocr_suspects("出口 189 S4 2km")
+    assert not detect_ocr_suspects("前方出口 ｜ 提前靠右")
+    assert not detect_ocr_suspects("临近出口 ｜ 提前靠右")
+    assert detect_ocr_suspects("G922]")
+    assert detect_ocr_suspects("出口 50 石湖荡 ｜ 出口 56 新浜 km")
+    assert detect_ocr_suspects("出口 ? 海天一洲 15km")
+    assert detect_ocr_suspects("出口 G1521 5km")
+
     print("ocr_clean selftest OK (regex=%d, fuzzy=OK, vote=OK, suspect=OK)" % len(cases))
     return 0
 

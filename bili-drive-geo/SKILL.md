@@ -31,13 +31,13 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 
 ## 标准 7 步 SOP
 
-1. **元数据与采集计划** — `python scripts/01_fetch_meta.py --bvid <BV> --parts "1:0-2326,2:2327-3387"`（离线加 `--offline-manifest --durations ...`），得到 `meta.json`（含 `part_offsets`）与 `frame_plan.json`（含 `part_t`/`global_t`/`bili_url`）。`01` 的 15 s / 4 s 是通用路线锚点计划，不是所有视频类型的 HUD 完整性保证；确认高速 POV HUD 类型后按 §“高速 POV HUD 采集配置”另做粗采样、区间二分和 HUD 变化捕捉。
+1. **元数据与采集计划** — `python scripts/01_fetch_meta.py --bvid <BV> --parts "1:0-2326,2:2327-3387"`（离线加 `--offline-manifest --durations ...`），得到 `meta.json`（含 `part_offsets`）与 `frame_plan.json`（含 `part_t`/`global_t`/`bili_url`）。在线元数据默认走 B 站 Web API（带浏览器头+buvid3，抗 412），失败再回退 yt-dlp（`--meta-source auto|api|yt-dlp`）；下载 1080p 视频流用 `scripts/bili_download.py --bvid <BV> --list` / `--qn 80 --codec avc`。`01` 的 15 s / 4 s 是通用路线锚点计划，不是所有视频类型的 HUD 完整性保证；确认高速 POV HUD 类型后按 §“高速 POV HUD 采集配置”另做粗采样、区间二分和 HUD 变化捕捉。
 2. **视觉地标 / HUD 识别** — 按视频类型执行对应采集 profile。一般路面重建可读实景路牌；作者已清晰标注高速 POV HUD 时，按 §“高速 POV HUD 采集配置”保存完整视频帧并对所选帧全画面 OCR，但只把作者 HUD 字段作为提取目标。产出 `anchors.json`、`events.json`、`nodes.json`（每条带 `source` / `raw_crs` / 可选 `exit_ref` / `pile_km` / `verify_note`）；运行 `scripts/ocr_clean.py` 清洗 OCR 错字并核查编号混用（规则见 landmark_rules.md §4）。
-3. **路线骨架与节点核验** — `python scripts/02_osm_snap_route.py --osm road.json --waypoints wp.json --extra-nodes extra.json --intersect rails.json --outdir <bvid>_output`：OSM 优先；`missing_osm_nodes.json` 中的节点按 **高德→百度→腾讯→官方资料** 回退查询，写入 `extra_nodes.json`（`raw_crs` 非 EPSG:4326 会自动经 `scripts/coord_transform.py` 转 WGS-84）后重跑，直到缺失清单清零或全部标 `needs_review`。
+3. **路线骨架与节点核验** — `python scripts/02_osm_snap_route.py --osm road.json --waypoints wp.json --extra-nodes extra.json --intersect rails.json --outdir <bvid>_output`：OSM 优先；分幅高速/单向匝道默认每点取最多 6 个候选吸附点并按『可达+路径最短』自动选车道（`--snap-candidates 6`，`1` 为旧最近点行为），解决邻点吸附到对向车道导致的绕圈/不连通；`missing_osm_nodes.json` 中的节点按 **高德→百度→腾讯→官方资料** 回退查询，写入 `extra_nodes.json`（`raw_crs` 非 EPSG:4326 会自动经 `scripts/coord_transform.py` 转 WGS-84）后重跑，直到缺失清单清零或全部标 `needs_review`。
 4. **强/弱锚点对齐与加密** — 强锚点=出口/互通/服务区/枢纽/桥隧/铁路交汇/大型路口/分 P 接缝/起终点（`strength:2`）；弱锚点=15 s 巡检（`strength:1` 或原始 `[t,s]`）；复杂路段 4 s 加密。
-5. **轨迹求解与质检** — `python scripts/03_solve_trajectory.py --route route.json --anchors anchors.json --events events.json --segdefs segdefs.json --meta meta.json --hud hud.json --max-speed 90 --clamp-mode warn --outdir <bvid>_output`：PCHIP 插值、HUD 跳变检测、速度尖峰、三维置信度、接缝误差，输出 `dataset.json` + `qc_report.md`。
+5. **轨迹求解与质检** — `python scripts/03_solve_trajectory.py --route route.json --anchors anchors.json --events events.json --segdefs segdefs.json --meta meta.json --hud hud.json --max-speed 90 --clamp-mode warn --outdir <bvid>_output`：PCHIP 插值、HUD 跳变检测、速度尖峰、三维置信度、接缝误差，输出 `dataset.json` + `qc_report.md`。加速视频用 `--playback-speed <倍速>`（缺省读取 `meta.playback_speed`）自动把 `sec.v` 折算为实际驾驶车速并保留 `sec.v_raw_video_kmh`，`--max-speed` 按实际车速口径判断尖峰；`--keep-video-speed` 可保留视频时间速度。锚点 `strength` 支持 ≥2 统一按强锚点(2)，`note/suspect` 原样透传到 `anchor_details`。
 6. **GIS 导出（含 GeoJSON 全量交付）** — `python scripts/04_export_gis.py --dataset <bvid>_output/dataset.json --outdir <bvid>_output --zip`：输出 `all.geojson`、`geojson/01_route_segments…07_part2.geojson`（分层）、`track.geojson`（兼容视图）、`track.gpx`、`per_second.csv`，`--zip` 另打包 `<bvid>_geojson.zip`。
-7. **输出 HTML（内置高德矢量/卫星瓦片 + 亮/暗模式）并同步导出 GPX 与 GeoJSON** — `python scripts/05_build_viewer.py --dataset <bvid>_output/dataset.json --out <bvid>_output/viewer.html`。模板内置高德矢量图（`webrd0x style=8`）与卫星图（`webst0x style=6` + 可选路网注记 `style=8`）切换，前端自动执行 `WGS-84 → GCJ-02` 对齐并支持亮色 / 暗色模式；联网环境可加 `--fetch-tiles amap_vec,amap_sat --tile-zooms 10,12,13` 直接把瓦片 base64 内嵌进单文件 HTML，或用 `--tiles-dir` / `--tiles-sat-dir` 注入本地瓦片。**默认自动联动 `04_export_gis.py`**，在 HTML 同目录同步写出 `track.gpx`、`track.geojson`、`all.geojson`、`geojson/01..07_*.geojson` 与 `per_second.csv`（加 `--zip-gis` 可一并打包 GeoJSON 压缩包，加 `--skip-gis` 才跳过）。
+7. **输出 HTML（内置高德矢量/卫星瓦片 + 亮/暗模式）并同步导出 GPX 与 GeoJSON** — `python scripts/05_build_viewer.py --dataset <bvid>_output/dataset.json --out <bvid>_output/viewer.html --check`（`--clean` 时会把清洗后的数据集写出为 `*_cleaned.json` 并被 GIS 导出使用，可用 `--cleaned-dataset-out` 指定）（携带 HUD 扩展目录 `marks100`/`exits`/`hudTop`/`objects` 等时务必先清洗并加 `--clean --check`，同时输出 `ocr_clean_report.json` 与 `ocr_review_queue.json`；清洗在 `dataset_compat.normalize_dataset` 之前执行，也可用 `scripts/clean_dataset.py --dataset ... --output ... --check` 单独执行）。模板内置高德矢量图（`webrd0x style=8`）与卫星图（`webst0x style=6` + 可选路网注记 `style=8`）切换，前端自动执行 `WGS-84 → GCJ-02` 对齐并支持亮色 / 暗色模式；联网环境可加 `--fetch-tiles amap_vec,amap_sat --tile-zooms 10,12,13` 直接把瓦片 base64 内嵌进单文件 HTML，或用 `--tiles-dir` / `--tiles-sat-dir` 注入本地瓦片。当 `dataset.json` 携带 HUD 扩展目录时，查看器自动追加“路线分段与关键节点 / 百米里程牌目录 / 里程预告·出口·服务区·枢纽 / 路牌标识与警告标识目录 / 画面 HUD 叠加信息总表”以及地图百米点/路牌叠加，字段缺省时对应区块隐藏；`scripts/dataset_compat.py` 自动归一化标准布局与 HUD 扩展布局（`meta.dur`、`sec.km`、`segdefs.km0/km1`、0..1 置信度等），可用 `--title` 覆盖页面标题。**默认自动联动 `04_export_gis.py`**，在 HTML 同目录同步写出 `track.gpx`、`track.geojson`、`all.geojson`、`geojson/01..07_*.geojson` 与 `per_second.csv`（加 `--zip-gis` 可一并打包 GeoJSON 压缩包，加 `--skip-gis` 才跳过）。
 
 ## 视频类型与高速 POV HUD 采集配置
 
@@ -60,6 +60,14 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 4. **百米标号没变但其他 HUD 内容变了也单独留帧**。对每次已观察到的面板/字段变化（出现、消失、文本/数字/道路编号改变）保留一帧完整画面及时间；短暂出现又消失的字段也要记录。不能仅凭区间两端 HUD 相同就断言中间从未变化；需在区间内增加中间探测/缩短探测间隔。若现有采样不足以排除短暂状态，标记“覆盖未证实”的时间区间，不得声称无遗漏。
 5. 所有取证图保存**含 HUD 的完整视频帧**，并对选中的完整帧运行全画面 OCR。OCR 结果用于候选识别，最终字段以原始画面核对；仅抽取作者 HUD，不扩展成道路实景识别。
 6. 每条 HUD 状态记录至少含 BV、P、原视频 `part_t`、全局 `global_t`（如已有偏移）、原图路径、HUD 区域/字段名、原始 OCR 文本、核对后值、状态变化类型、置信度/复核标记。每个里程值只保留能对应到原图的证据帧；同一个里程下多个 HUD 变化分别记录。
+
+### C2. 通用高速 HUD 工具链（无 0.1km 里程读数也可用）
+
+- 抽帧：`python scripts/hud_ocr.py extract --video <mp4> --outdir <dir> --fps 2`，约定 `f_0001.jpg → t=0`、`t=(i-1)/fps`。
+- 区域 OCR：`python scripts/hud_ocr.py ocr --frames <dir> --region bottom --step 6 --scale 0.85 --workers 2 --out ocr.jsonl`（输出整帧原始像素坐标；时间由帧序号反算）。对粗采样发现的切换时刻，用 `--windows windows.json` 做 0.5s 步长定向复采；全宽顶部横幅用 `--tile 4 --upscale 2`。
+- 卡片出现区间：`python scripts/hud_presence.py --frames <dir> --preset ru_green|rl_green|bgm_white|banner_white|tl_white --out runs.json`（0.5s 像素特征检测，再对区间中段 OCR 核对，避免逐帧 OCR 与漏掉短暂卡片）。
+- 左侧大数字需先判定语义：若标定为『剩余里程 km』且与轨迹里程强相关（r≈1），记录到 `sec.remain_km` 与 `qc.hud_remain_check`，禁止当车速；无 HUD 0.1km 读数则 `marks100=[]`。
+- 详细流程、难点与失败对照见 [references/hud_pipeline.md](references/hud_pipeline.md)。
 
 ### D. 弹幕时间线匹配与网络查证
 
@@ -89,7 +97,8 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 | HUD 切换跳变 | 切换窗口前后跳变点去抖/过滤，禁止把切换瞬间错值绑定到出口/服务区 | `qc.hud_outliers` / `hud_suspect_anchor_count` |
 | 速度峰值 | 超过道路等级限速阈值（默认 90 km/h）须预警或 `clip/smooth`，不得静默 | `qc.speed_spike_count` / `speed_adjustments` |
 | 置信度 | 三维打分：锚点间隔 + 锚点强度 + 局部速度异常 | `qc.conf_distribution` / `sec.conf` |
-| 页面文案 | 统计数字（锚点总数、时长、引擎名等）由 `dataset.json` 自动生成，禁止硬编码 | `viewer_template.html` 无数字常量 |
+| 页面文案 | 统计数字（锚点总数、时长、分段数、出口条目等）由 `dataset.json` 自动生成，禁止硬编码无数据支撑的帧数、分 P 数、OSM 节点数、锚点数 | `viewer_template.html` 无数字常量；`clean_dataset.py --check --html` |
+| OCR 与跨表一致性 | HUD 文本经清洗与多帧投票；无法确认编号的面板不加 `出口 ?` 也不编造号码，列入 `sec.top_suspect` 与复核队列；`hudTop/limits/regions/exits/segdefs` 与逐秒 `sec` 完全一致 | `scripts/clean_dataset.py --check` / `05_build_viewer.py --clean --check` |
 
 完整交付前检查见 [references/qa_checklist.md](references/qa_checklist.md)。
 
@@ -105,15 +114,21 @@ description: 把 B 站行车记录仪/实拍驾驶视频（支持多分 P 合并
 | `scripts/track_align.py` | 外部 GPX/GeoJSON 轨迹时间偏移自动对齐（支持倍速）与停留/断录区分（独立实现） |
 | `scripts/visual_anchor_match.py` | 跨视频两阶段视觉锚点复用（dHash+直方图全局检索 + OpenCV ORB/RANSAC 几何核验） |
 | `scripts/streetview_links.py` | 为待复核节点生成 OSM / Panoramax / Mapillary / 高德 / 百度五平台核验链接（自动偏转坐标系） |
-| `scripts/01_fetch_meta.py` | 元数据、分 P 偏移、抽帧计划（支持 `--offline-manifest`） |
+| `scripts/bili_download.py` | 下载 B 站视频流（DASH/MP4，仅标准库；浏览器头+buvid3 抗 412，`try_look=1&fourk=1&fnval=4048` 取 1080P，默认 AVC；支持 `--list/--qn/--codec/--audio/--selftest`） |
+| `scripts/hud_ocr.py` | 高速 POV HUD 抽帧 + 区域 OCR（预设区域、粗采样、`--windows` 0.5s 定向复采、`--tile/--upscale` 横幅分块、多进程；坐标统一为整帧原始像素、时间 `t=(i-1)/fps`；`--selftest`） |
+| `scripts/hud_presence.py` | 像素特征检测 HUD 卡片/横幅/BGM 胶囊出现区间（0.5s 粒度；预设 `ru_green/rl_green/bgm_white/banner_white/tl_white`；`--selftest`） |
+| `scripts/01_fetch_meta.py` | 元数据、分 P 偏移、抽帧计划（支持 `--offline-manifest`；在线默认 B 站 Web API 失败回退 yt-dlp，`--meta-source auto\|api\|yt-dlp`） |
 | `scripts/02_osm_snap_route.py` | 路网拼接、累计里程、折线交点求值、缺失节点清单 |
 | `scripts/03_solve_trajectory.py` | PCHIP 轨迹求解、HUD 跳变/速度尖峰、置信度、质检报告 |
 | `scripts/check_qc_report.py` | 速度尖峰统计、阈值、模式与报告/数据集警告一致性门禁（含 `--selftest`） |
-| `scripts/04_export_gis.py` | GeoJSON / GPX / CSV 导出 |
-| `scripts/05_build_viewer.py` | 生成内置高德矢量/卫星瓦片与亮暗主题的单文件 `viewer.html`（支持 `--fetch-tiles` 离线内嵌），并默认同步输出 `track.gpx` 与 GeoJSON |
+| `scripts/04_export_gis.py` | GeoJSON / GPX / CSV 导出（读取时自动归一化扩展布局） |
+| `scripts/clean_dataset.py` | 数据集级 OCR 清洗（HUD 尖峰剔除、预告面板错字/编号/距离清洗、拆出 `sec.bridge`、待核 `sec.top_suspect` 与复核队列）、`hudTop/limits/regions/exits/segdefs` 跨表一致重建、`--check`（dataset + HTML 硬编码文案门禁）及参考 HTML 修正版生成（仅标准库，幂等） |
+| `scripts/05_build_viewer.py` | 生成内置高德矢量/卫星瓦片、亮暗主题与 HUD 扩展目录区块的单文件 `viewer.html`（支持 `--fetch-tiles` 离线内嵌与 `--title`，`--clean` 生成前清洗、`--check` 交付门禁），并默认同步输出 `track.gpx` 与 GeoJSON（`--skip-gis` 可跳过） |
+| `scripts/dataset_compat.py` | `dataset.json` 兼容归一化：标准布局 ↔ HUD 扩展布局（`meta.dur`、`sec.km`、`segdefs.km0/km1`、浮点置信度、缺失坐标补齐） |
 
 ## 参考文档
 
 - [references/schema.md](references/schema.md) — `dataset.json` 完整 Schema、单位、坐标系、`source` 枚举、中间文件
 - [references/landmark_rules.md](references/landmark_rules.md) — 强/弱锚点判定、采样加密、OSM 缺失回退（高德→百度→腾讯→官方）、OCR 清洗
 - [references/qa_checklist.md](references/qa_checklist.md) — 交付前必查项
+- [references/hud_pipeline.md](references/hud_pipeline.md) — 高速 POV HUD 采集流水线（抽帧/OCR/窗口复采/像素区间/大数字语义核对/倍速/踩坑对照）
