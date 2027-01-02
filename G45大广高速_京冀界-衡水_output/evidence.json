@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 1.68,
+  "title": "片头卡片（非路线）",
+  "desc": "t=1.7s 片头标题/提示画面；片头段 0–4.8s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_start",
+  "t": 5.3,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=河北省廊坊市固安县；road=G45 大广高速（沧州/广州方向）；limit=120；起点锚点 s=0（高德路线短链解析坐标 39.496960,116.286968）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_road",
+  "t": 12.8,
+  "title": "路名牌：G45 大广高速（衡水/广州方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G45 / 道路 大广高速 / 方向 衡水/广州方向；区间 12.0–1346.0s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 43.0,
+  "title": "下一出口 359 固安站",
+  "desc": "HUD 下一出口卡：「下一出口：359 固安站 S371」；可见区间 [[6.0, 44.0]]；通过 t=44.0（±0.4s）；OSM node/2153659347 name=固安 ref=1359 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_exit",
+  "t": 265.0,
+  "title": "下一出口 392 霸州站",
+  "desc": "HUD 下一出口卡：「下一出口：392霸州站」；可见区间 [[240.8, 266.0]]；通过 t=266.0（±0.4s）；OSM node/1685203962 name=霸州 ref=1392 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_region",
+  "t": 365.0,
+  "title": "政区：河北省廊坊市固安县",
+  "desc": "HUD 顶部政区牌 OCR：河北省廊坊市固安县（簇 119 次读数；全帧复核「河北省雄安新区雄县」）；区间 364.0–466.8s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_exit",
+  "t": 416.2,
+  "title": "下一出口  大广富连自洋泾支线",
+  "desc": "HUD 下一出口卡：「下一出口: SXX 大广富连自洋泾支线」；可见区间 [[401.2, 417.2]]；通过 t=417.2（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_exit",
+  "t": 522.2,
+  "title": "下一出口 433 鄚州站",
+  "desc": "HUD 下一出口卡：「下一出口：433郭州站 G106」；可见区间 [[417.2, 523.2]]；通过 t=523.2（±0.4s）；OSM node/5080906009 name=鄚州 ref=1433 距路线 0.0m；匹配 number_km_sequence（出口编号433−里程桩号偏移 353.5km → 预测 s=79.54km，OSM ",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_exit",
+  "t": 645.4,
+  "title": "下一出口 452 任丘南站",
+  "desc": "HUD 下一出口卡：「下一出口:452 任丘南站 S381」；可见区间 [[601.6, 646.4]]；通过 t=646.4（±0.4s）；OSM node/3386243569 name=任丘南 ref=1452 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_region",
+  "t": 687.0,
+  "title": "政区：河北省保定市高阳县",
+  "desc": "HUD 顶部政区牌 OCR：河北省保定市高阳县（簇 50 次读数；全帧复核「河北省保定市高阳县」）；区间 686.0–805.2s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_exit",
+  "t": 703.0,
+  "title": "下一出口 461 高阳站",
+  "desc": "HUD 下一出口卡：「下一出口:461  高阳站」；可见区间 [[646.4, 704.0]]；通过 t=704.0（±0.4s）；OSM node/3386243460 name=高阳 ref=1461 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_exit",
+  "t": 836.2,
+  "title": "下一出口 481 尚村站",
+  "desc": "HUD 下一出口卡：「下一出口:481 尚村站」；可见区间 [[760.0, 837.2]]；通过 t=837.2（±0.4s）；OSM node/3219446317 name=尚村 ref=1481 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_region",
+  "t": 939.0,
+  "title": "政区：河北省衡水市饶阳县",
+  "desc": "HUD 顶部政区牌 OCR：河北省衡水市饶阳县（簇 82 次读数；全帧复核「河北省街水市饶阝 尧阳县」）；区间 938.0–1135.2s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_exit",
+  "t": 1042.2,
+  "title": "下一出口 513 饶阳站",
+  "desc": "HUD 下一出口卡：「下一出口：513 饶阳站 S302」；可见区间 [[921.2, 1043.2]]；通过 t=1043.2（±0.4s）；OSM node/3219446228 name=饶阳 ref=1513 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_region",
+  "t": 1327.8,
+  "title": "政区：河北省衡水市桃城区",
+  "desc": "HUD 顶部政区牌 OCR：河北省衡水市桃城区（簇 36 次读数；全帧复核「河北省衡水市桃城区」）；区间 1326.8–1413.2s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 1345.0,
+  "title": "下一出口 563 衡水站",
+  "desc": "HUD 下一出口卡：「下一出口：563 衡水站 邢衡高速」；可见区间 [[1216.4, 1346.0]]；通过 t=1346.0（±0.4s）；OSM node/1864745157 name= ref= 距路线 0.0m；匹配 number_km_sequence（出口编号563−里程桩号偏移 353.5km → 预测 s=209.54km，OSM 无名节点实",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_road",
+  "t": 1346.8,
+  "title": "路名牌：G45 大广高速（开封/广州方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G45 / 道路 大广高速 / 方向 开封/广州方向；区间 1346.0–1413.2s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_service",
+  "t": 1404.0,
+  "title": "服务区卡：衡水服务区",
+  "desc": "HUD 左下卡片显示「衡水服务区」(衡水服务区 Hengshui Service Area)，区间 1394.8–1413.2s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_end",
+  "t": 1412.8,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1412.8s 最后行车画面；终点锚点 t=1413.2s s=215.62 km（高德路线短链解析终点，37.762989,115.746501）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1420.4,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1420.4s 片尾卡片/黑场；片尾段 1413.2–1424s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

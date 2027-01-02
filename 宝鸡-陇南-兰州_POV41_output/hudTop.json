@@ -12,7 +12,9 @@
   "services": "",
   "bridge": "",
   "top": "G85银昆高速入口",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=53.5s：「陕西省宝鸡市渭滨区 G85银昆高速入口」/「」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 98,
@@ -27,7 +29,9 @@
   "services": "",
   "bridge": "",
   "top": "银昆高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=331.5s：「陕西省宝鸡市凤县 G85银昆高速」/「国家高连 G85 PD 天台 银昆高速 9.6 0无」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 566,
@@ -42,7 +46,9 @@
   "services": "",
   "bridge": "",
   "top": "陕高速S28眉凤高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=800.5s：「陕西省宝鸡市凤县 陕高速S28眉凤高速」/「S28 杨店 28. 眉凤高速 人流 0无」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 1036,
@@ -57,7 +63,9 @@
   "services": "",
   "bridge": "",
   "top": "甘高速S60凤同高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=1254.5s：「甘肃省陇南市徽县 甘高速S60凤同高速」/「甘高连 S60 徽县 凤同高速 31.3」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 1474,
@@ -72,7 +80,9 @@
   "services": "",
   "bridge": "",
   "top": "G7011十天高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=1574.0s：「甘肃省陇南市成县 G7011十天高速」/「家高速 G7011 十天高速 P成 6.3」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 1675,
@@ -87,7 +97,9 @@
   "services": "",
   "bridge": "",
   "top": "G7011十天高速出口",
-  "ocr_suspect": false
+  "ocr_suspect": true,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=1702.5s：「甘肃省陇南市成县 成州大道」/「」；⚠ 未确认（needs_review）；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": true
  },
  {
   "t0": 1731,
@@ -102,7 +114,9 @@
   "services": "",
   "bridge": "",
   "top": "567国道（礼县—康县）",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=1921.5s：「甘肃省陇南市成县 567国道 (礼县-康县)」/「567」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 2113,
@@ -117,7 +131,9 @@
   "services": "",
   "bridge": "",
   "top": "G8513平绵高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=2463.5s：「甘肃省陇南市武都区 G8513平绵高速」/「家高连 8513 P柏 平绵高速 26. 0无」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 2815,
@@ -132,7 +148,9 @@
   "services": "",
   "bridge": "",
   "top": "G75兰海高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=3956.0s：「甘肃省定西市岷县 G75兰海高速」/「国家高连 G75 兰海高速」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 5098,
@@ -147,7 +165,9 @@
   "services": "",
   "bridge": "",
   "top": "G75兰海高速/S01大兰州环线",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=5102.5s：「甘肃省定西市临洮县 75兰海高速/甘高速S01大兰州环线」/「国家高连 G75 P.t4 太石 兰海高速 38」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 5108,
@@ -162,7 +182,9 @@
   "services": "",
   "bridge": "",
   "top": "G75兰海高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=5202.5s：「甘肃省定西市临县 G75兰海高速」/「国家高速 G75 P.4 太石 兰海高速 22」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 5298,
@@ -177,7 +199,9 @@
   "services": "",
   "bridge": "",
   "top": "G75兰海高速/G1816乌玛高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=5508.0s：「甘肃省定西市临洮县 G75兰海高速/G1816乌玛高速」/「国家高连 G75 兰海高速 P停 2.6」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  },
  {
   "t0": 5719,
@@ -192,6 +216,8 @@
   "services": "",
   "bridge": "",
   "top": "G75兰海高速",
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "note": "1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=5725.0s：「甘肃省兰州市七里河区 G75兰海高速」/「国家高连 G75 晏南御 康地矿第 院曼家坪 兰海高速」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "needs_review": false
  }
 ]

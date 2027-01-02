@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","name":"part2","metadata":{"bvid":"BV19Zcze8EpL","crs":"EPSG:4326","route_engine":"osrm","layer":"part2","count":0},"features":[]}
+{"type":"FeatureCollection","name":"part2","metadata":{"bvid":"BV19Zcze8EpL","crs":"EPSG:4326","route_engine":"osrm (GCJ-02→WGS-84 后重算)","layer":"part2","count":0},"features":[]}

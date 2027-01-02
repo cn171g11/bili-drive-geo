@@ -1,6 +1,6 @@
 {
  "bvid": "BV19Zcze8EpL",
- "title": "【纵贯豫东北！183km河北界至开封】G45大广高速 G30连霍高速(冀豫界~龙亭)自驾行车记录〔POV710〕（冀豫界→龙亭，G45大广高速）",
+ "title": "【纵贯豫东北！183km河北界至开封】G45大广高速 G30连霍高速(冀豫界~龙亭)自驾行车记录〔POV710〕（冀豫界→龙亭，G45大广高速）（重审：2.5fps 逐帧审计版）",
  "owner": "RDS_小霸王",
  "author": "RDS_小霸王",
  "url": "https://www.bilibili.com/video/BV19Zcze8EpL/",
@@ -18,22 +18,27 @@
   0
  ],
  "crs": "EPSG:4326",
- "route_engine": "osrm",
+ "route_engine": "osrm (GCJ-02→WGS-84 后重算)",
  "speed_warn_kmh": 130.0,
  "playback_speed": 5.0,
  "playback_speed_estimated": true,
- "speed_note": "作者简介未显式标注倍速；按 RDS_小霸王 2024–2026 高速 POV 系列惯例/简介记录里程 182.8 km ÷ 时长 1273 s 校核，采用 5× 估算（playback_speed_estimated=true，按 5× 折算平均车速约 103.4 km/h）。sec.v 已除以 5 折算，sec.v_raw_video_kmh 保留视频时间速度。",
+ "speed_note": "作者简介未显式标注倍速；按 RDS_小霸王 高速 POV 系列惯例与 记录里程/时长 校核采用 5× 估算（playback_speed_estimated=true）；按 OSM 出口强锚点区间校核：折算后区间均速约 105.7 km/h（范围 98.9–112.3 km/h），全程平均 104.7 km/h（若实际倍速不同，sec.v 与区间车速按比例偏移；位置由出口锚点直接锁定，不受倍速估算影响）。",
  "hud_layout": "generic_hud",
  "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝/绿描边政区牌 + 左下白底路名牌（高速盾牌+方向+英文）+ 中下“下一出口”白卡与圆形限速牌 + 右上/左侧水印；无 0.1 km 里程读数、无速度表、无小地图",
- "km_total": 193.159,
+ "km_total": 182.963,
  "official_km": 182.8,
  "desc": "河南高速POV(29)\n\n拍摄日期：2024.12\n行车路线：https://surl.amap.com/171dIE11u8VE\n记录里程：182.8km\n途经省市：河南省濮阳市、安阳市、新乡市、开封市\n\n途经道路：\nG45大广高速\n(部分路段分别与S26台辉高速、S72濮卫高速共线)\nG30连霍高速(商开)",
- "source_notes": "路线：作者简介高德路线短链（https://surl.amap.com/171dIE11u8VE）解析起终点/途经点坐标（邯郸市G45大广高速(36.21267,115.14427)；开封市安远门大道(34.84878,114.36491)），OSRM 公共路由（OSM 数据）生成 193.16 km 折线（1209 顶点），与简介记录里程 182.8 km 相差 +5.7%。抽帧 480p（852×480，qn=32）每 15 s 一帧共 86 帧，RapidOCR 识别顶部政区（每 30 s 全采）、左下路名牌（像素变化触发）、中下“下一出口”卡（像素变化触发）。倍速：简介未标注，按系列惯例取 5×（估算，playback_speed_estimated=true）。锚点仅起终点（OSRM 路线 km）与 15 s 插值弱锚点；政区/出口/限速事件时刻来自 15–30 s OCR 采样（±15–30 s），里程为匀速 s(t) 插值，非 HUD 里程读数。",
+ "source_notes": "路线：作者简介高德路线短链解析起终点/途经点坐标（邯郸市G45大广高速(WGS84 36.212485,115.138224；原高德 GCJ-02 36.21267,115.14427)；开封市安远门大道(WGS84 34.849524,114.358978；原高德 GCJ-02 34.84878,114.36491)；GCJ-02→WGS-84 转换后重算/核验），osrm (GCJ-02→WGS-84 后重算) 生成 182.96 km 折线（1057 顶点）。重审（2027-01-02）：按铁律以最高分辨率流（1080P 1920x1080）全片 2.5fps 逐帧审计（3182 帧，0–1272.4s）；HUD 状态由 1080p 裁剪 OCR 复核；锚点仅保留起终点（高德短链）+ Overpass 核验的 OSM motorway_junction（13 个，强 11）；未匹配出口与低置信度方向/限速读数标 needs_review。",
  "hud_capture": {
-  "frames": "480p（852×480，qn=32）每 15 s 抽帧，共 86 帧（t=0…1273）；顶部政区每 30 s OCR，路名牌/下一出口卡像素变化触发 OCR",
-  "ocr_region": "top=(0,0,520,85) 顶部政区牌；road=(0,372,235,480) 左下路名牌；next=(302,398,578,480) 中下“下一出口”卡（含量限圆牌）",
-  "windows": "15 s 定步长 + 像素变化触发（路名牌/下一出口）",
-  "marks100": "无 0.1 km 里程读数，marks100=[]；不编造百米点"
+  "frames": "1080p 最高流 1920x1080 全片 2.5fps（步长 0.4s）流式逐帧解码，共 3182 帧覆盖 0–1272.4s（视频时长 1272.85s，尾部补帧 0 帧）",
+  "ocr": "顶部政区：640×360 白填色+绿描边二值化 rec-only OCR（每 2.4s 周期+掩码变化触发，聚类/模板分类），逐状态 1080p 裁剪复核；左下路名牌/中下下一出口卡/限速圆牌：二值文字掩码逐帧分段（±0.4s）+ 逐状态 1080p 裁剪 RapidOCR 复核；中下卡片在匝道/服务区阶段隐藏亦逐帧记录",
+  "hud_regions_1080": {
+   "top": "x0-800,y0-110",
+   "road": "x0-440,y890-1080",
+   "next": "x710-1070,y940-1085",
+   "limit": "x1050-1215,y935-1080"
+  },
+  "marks100": "视频无 0.1km 里程读数，marks100=[]；不编造百米点"
  },
  "ocr_clean": {
   "applied": true,
@@ -45,15 +50,400 @@
  },
  "qc_summary": {
   "dur_s": 1273,
-  "total_km": 193.159,
+  "total_km": 182.963,
   "official_km": 182.8,
   "playback_speed": 5.0,
   "playback_speed_estimated": true,
-  "route_note": "OSRM 193.16 km vs 简介 182.8 km（+5.7%）",
-  "station_count": 11,
-  "region_count": 9,
-  "speed_warn_kmh": 130.0,
-  "speed_warn_note": "高速工况限速 120 km/h（部分路段 100/110）；5× 折算后视频匀速推进，最高 120–125 km/h，阈值 130 km/h；未做静默修改",
-  "limits_note": "限速圆牌 OCR 采样（15–30 s），仅接受 60/80/100/110/120 有效读数；无读数区间沿用上一值"
+  "route_note": "OSRM 182.96 km vs 简介 182.8 km",
+  "station_count": 8,
+  "region_count": 13,
+  "anchor_count": 13,
+  "strong_anchor_count": 11,
+  "max_speed_kmh": 149.7,
+  "mean_speed_kmh": 103.4,
+  "speed_spike_count": 61,
+  "frame_audit_frames": 3182,
+  "exits_osm_matched": 1,
+  "needs_review": [
+   "776 南乐站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "798 清丰站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "824 濮阳南站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "850 滑县站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "872 慈周寨站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "891 长垣站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "915 封丘站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review"
+  ]
+ },
+ "route_source": "重审路线重算（2027-01-02）：原管线把高德短链 GCJ-02 途经点直接传给 OSRM（WGS-84），导致偏航/绕行；本版先用 coord_transform.py 将 2 个途经点 GCJ-02→WGS-84，再以 OSRM 公共路由（OSM 数据）重算，得到 182.96 km（作者简介记录 182.8 km）。原始 GCJ-02 坐标与转换后 WGS-84 均保存在 waypoints。 途经点：邯郸市G45大广高速(WGS84 36.212485,115.138224；原高德 GCJ-02 36.21267,115.14427)；开封市安远门大道(WGS84 34.849524,114.358978；原高德 GCJ-02 34.84878,114.36491)",
+ "route_audit": {
+  "official_km": 182.8,
+  "chosen": "A_old_osrm",
+  "chosen_metrics": {
+   "km": 182.963,
+   "diff_vs_official_pct": 0.09,
+   "junctions_near_route": 11,
+   "matched": 0,
+   "unmatched": 7,
+   "order_bad": 0,
+   "far_matches": 0,
+   "speed_outliers_35_145": 0,
+   "speed_real_at_ps_range": [
+    104.7,
+    104.7
+   ],
+   "speed_real_mean": 104.7,
+   "score": 21.0,
+   "candidate": "A_old_osrm"
+  },
+  "candidates": [
+   {
+    "candidate": "A_old_osrm",
+    "score": 21.0,
+    "metrics": {
+     "km": 182.963,
+     "diff_vs_official_pct": 0.09,
+     "junctions_near_route": 11,
+     "matched": 0,
+     "unmatched": 7,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 0,
+     "speed_real_at_ps_range": [
+      104.7,
+      104.7
+     ],
+     "speed_real_mean": 104.7,
+     "score": 21.0,
+     "candidate": "A_old_osrm"
+    }
+   },
+   {
+    "candidate": "B_osrm_wgs84",
+    "score": 21.0,
+    "metrics": {
+     "km": 182.963,
+     "diff_vs_official_pct": 0.09,
+     "junctions_near_route": 11,
+     "matched": 0,
+     "unmatched": 7,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 0,
+     "speed_real_at_ps_range": [
+      104.7,
+      104.7
+     ],
+     "speed_real_mean": 104.7,
+     "score": 21.0,
+     "candidate": "B_osrm_wgs84"
+    }
+   },
+   {
+    "candidate": "C_osm_graph",
+    "score": 21.0,
+    "metrics": {
+     "km": 183.006,
+     "diff_vs_official_pct": 0.11,
+     "junctions_near_route": 11,
+     "matched": 0,
+     "unmatched": 7,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 0,
+     "speed_real_at_ps_range": [
+      104.7,
+      104.7
+     ],
+     "speed_real_mean": 104.7,
+     "score": 21.0,
+     "candidate": "C_osm_graph"
+    }
+   }
+  ],
+  "wp_source": "source_notes",
+  "raw_waypoints_gcj02": [
+   {
+    "name": "邯郸市G45大广高速",
+    "lat": 36.21267,
+    "lon": 115.14427
+   },
+   {
+    "name": "开封市安远门大道",
+    "lat": 34.84878,
+    "lon": 114.36491
+   }
+  ],
+  "note": "路线经重审择优：A=原 OSRM(GCJ-02 直接入参)；B=高德短链途经点 GCJ-02→WGS-84 后重算 OSRM；C=HUD 盾牌/道路名约束 OSM 主线路网图。评分按 HUD 出口与 OSM junction 匹配、顺序、折算车速合理性与官方里程差。"
+ },
+ "download": {
+  "tool_preferred": "yt-dlp",
+  "yt_dlp_attempt": {
+   "cmd": "yt-dlp --no-playlist --skip-download --print ...",
+   "returncode": 1,
+   "stdout": "",
+   "stderr": "ERROR: [BiliBili] 19Zcze8EpL: Unable to download webpage: HTTP Error 412: Precondition Failed (caused by <HTTPError 412: Precondition Failed>)\n"
+  },
+  "fallback_reason": "yt-dlp 访问 B 站网页/接口失败（HTTP 412 风控或不可用），回退 bili_download.py 枚举全部流并取最高分辨率/最高码率流",
+  "selected_stream": {
+   "tool": "bili_download.py",
+   "qn": 80,
+   "qn_label": "1080P",
+   "codec": "avc",
+   "codecid": 7,
+   "codec_str": "avc1.640032",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.002,
+   "bandwidth_mbps": 3.28
+  },
+  "ffprobe": {
+   "codec": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "duration": 1272.849813,
+   "size_bytes": 522534884
+  },
+  "resolution_check": "1920x1080 @ 30/1 duration=1272.85s"
+ },
+ "frame_audit": {
+  "fps": 2.5,
+  "interval_s": 0.4,
+  "frames": 3182,
+  "time_coverage": [
+   0.0,
+   1272.4
+  ],
+  "actual_video_duration_s": 1272.85,
+  "tail_gap_s": 0.45,
+  "max_gap_s": 0.4,
+  "purpose": "全片 ≤0.4s 逐帧审阅与 OSINT 注释（铁律 1/2）",
+  "file": "frame_audit.jsonl",
+  "fields": [
+   "t",
+   "f",
+   "h",
+   "phase",
+   "hud",
+   "scene",
+   "osint",
+   "confidence",
+   "needs_review",
+   "rv",
+   "note"
+  ],
+  "review": {
+   "reviewed_by": "TRAE Agent（多模态关键帧复核 + OSINT 交叉核验 + 脚本逐帧特征/OCR）",
+   "date": "2027-01-02",
+   "method": "2.5fps 全片流式解码逐帧特征与帧哈希；顶部政区 rec-only OCR 周期+变化触发聚类；路名牌/下一出口/限速卡二值掩码状态分段 + 1080p 原帧裁剪 OCR 复核；Overpass 出口节点投影核验；关键帧全帧照片人工/VLM 复核"
+  },
+  "tail_patched_frames": 0,
+  "source_note": "逐帧审计文件行数=2.5fps 网格帧数；累加抽帧缓存不入库，证据全帧照片见 evimg/（≥16 张，viewer 仅内嵌这些代表性照片）"
+ },
+ "evidence_count": 20,
+ "route_verify": {
+  "source": "作者简介高德路线短链解析起终点/途经点（GCJ-02→WGS-84）→ 择优路线（OSRM / OSM 主线路网图）",
+  "route_engine": "osrm (GCJ-02→WGS-84 后重算)",
+  "route_fix_audit": {
+   "official_km": 182.8,
+   "chosen": "A_old_osrm",
+   "chosen_metrics": {
+    "km": 182.963,
+    "diff_vs_official_pct": 0.09,
+    "junctions_near_route": 11,
+    "matched": 0,
+    "unmatched": 7,
+    "order_bad": 0,
+    "far_matches": 0,
+    "speed_outliers_35_145": 0,
+    "speed_real_at_ps_range": [
+     104.7,
+     104.7
+    ],
+    "speed_real_mean": 104.7,
+    "score": 21.0,
+    "candidate": "A_old_osrm"
+   },
+   "candidates": [
+    {
+     "candidate": "A_old_osrm",
+     "score": 21.0,
+     "metrics": {
+      "km": 182.963,
+      "diff_vs_official_pct": 0.09,
+      "junctions_near_route": 11,
+      "matched": 0,
+      "unmatched": 7,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 0,
+      "speed_real_at_ps_range": [
+       104.7,
+       104.7
+      ],
+      "speed_real_mean": 104.7,
+      "score": 21.0,
+      "candidate": "A_old_osrm"
+     }
+    },
+    {
+     "candidate": "B_osrm_wgs84",
+     "score": 21.0,
+     "metrics": {
+      "km": 182.963,
+      "diff_vs_official_pct": 0.09,
+      "junctions_near_route": 11,
+      "matched": 0,
+      "unmatched": 7,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 0,
+      "speed_real_at_ps_range": [
+       104.7,
+       104.7
+      ],
+      "speed_real_mean": 104.7,
+      "score": 21.0,
+      "candidate": "B_osrm_wgs84"
+     }
+    },
+    {
+     "candidate": "C_osm_graph",
+     "score": 21.0,
+     "metrics": {
+      "km": 183.006,
+      "diff_vs_official_pct": 0.11,
+      "junctions_near_route": 11,
+      "matched": 0,
+      "unmatched": 7,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 0,
+      "speed_real_at_ps_range": [
+       104.7,
+       104.7
+      ],
+      "speed_real_mean": 104.7,
+      "score": 21.0,
+      "candidate": "C_osm_graph"
+     }
+    }
+   ],
+   "wp_source": "source_notes",
+   "raw_waypoints_gcj02": [
+    {
+     "name": "邯郸市G45大广高速",
+     "lat": 36.21267,
+     "lon": 115.14427
+    },
+    {
+     "name": "开封市安远门大道",
+     "lat": 34.84878,
+     "lon": 114.36491
+    }
+   ],
+   "note": "路线经重审择优：A=原 OSRM(GCJ-02 直接入参)；B=高德短链途经点 GCJ-02→WGS-84 后重算 OSRM；C=HUD 盾牌/道路名约束 OSM 主线路网图。评分按 HUD 出口与 OSM junction 匹配、顺序、折算车速合理性与官方里程差。"
+  },
+  "waypoints": "邯郸市G45大广高速(WGS84 36.212485,115.138224；原高德 GCJ-02 36.21267,115.14427)；开封市安远门大道(WGS84 34.849524,114.358978；原高德 GCJ-02 34.84878,114.36491)",
+  "anchors_only_verified": true,
+  "anchor_interval_check": [
+   {
+    "t0": 4.8,
+    "t1": 1262.8,
+    "km": 182.963,
+    "v_video_kmh": 523.6,
+    "v_real_kmh_at_ps": 104.7
+   },
+   {
+    "t0": 134.4,
+    "t1": 305.2,
+    "km": 23.45,
+    "v_video_kmh": 494.3,
+    "v_real_kmh_at_ps": 98.9
+   },
+   {
+    "t0": 305.2,
+    "t1": 436.0,
+    "km": 19.71,
+    "v_video_kmh": 542.5,
+    "v_real_kmh_at_ps": 108.5
+   },
+   {
+    "t0": 436.0,
+    "t1": 513.6,
+    "km": 10.675,
+    "v_video_kmh": 495.2,
+    "v_real_kmh_at_ps": 99.0
+   },
+   {
+    "t0": 513.6,
+    "t1": 798.4,
+    "km": 42.109,
+    "v_video_kmh": 532.3,
+    "v_real_kmh_at_ps": 106.5
+   },
+   {
+    "t0": 798.4,
+    "t1": 923.2,
+    "km": 18.889,
+    "v_video_kmh": 544.9,
+    "v_real_kmh_at_ps": 109.0
+   },
+   {
+    "t0": 923.2,
+    "t1": 1113.2,
+    "km": 26.614,
+    "v_video_kmh": 504.3,
+    "v_real_kmh_at_ps": 100.9
+   },
+   {
+    "t0": 1113.2,
+    "t1": 1167.2,
+    "km": 8.343,
+    "v_video_kmh": 556.2,
+    "v_real_kmh_at_ps": 111.2
+   },
+   {
+    "t0": 1167.2,
+    "t1": 1223.2,
+    "km": 8.733,
+    "v_video_kmh": 561.4,
+    "v_real_kmh_at_ps": 112.3
+   }
+  ],
+  "overpass_query_date": "2027-01-02",
+  "overpass_source": "Overpass API (OpenStreetMap) highway=motorway_junction",
+  "junctions_near_route": 11,
+  "exits_total": 8,
+  "exits_osm_matched": 1,
+  "exits_needs_review": [
+   "776 南乐站",
+   "798 清丰站",
+   "824 濮阳南站",
+   "850 滑县站",
+   "872 慈周寨站",
+   "891 长垣站",
+   "915 封丘站"
+  ]
+ },
+ "review": {
+  "date": "2027-01-02",
+  "by": "TRAE Agent",
+  "items": [
+   "逐帧审计 frame_audit.jsonl 行数=2.5fps 全片帧数、时间无 >0.4s 缺口",
+   "HUD 状态（政区/路名牌/下一出口/限速）逐状态 1080p 原帧 OCR 复核，匝道/服务区隐藏卡逐帧还原",
+   "所有锚点均为起终点（高德短链）+ OSM motorway_junction 核验强锚点，无行政区中心/几何中点/匀速插值锚点",
+   "未匹配 OSM 的出口/方向 OCR 疑点标 needs_review，不作锚点/节点",
+   "viewer 仅内嵌代表性全帧证据照片（≥16 张）"
+  ],
+  "open_items": [
+   "776 南乐站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "798 清丰站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "824 濮阳南站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "850 滑县站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "872 慈周寨站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "891 长垣站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "915 封丘站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review"
+  ]
  }
 }

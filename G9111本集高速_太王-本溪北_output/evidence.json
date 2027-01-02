@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 2.52,
+  "title": "片头卡片（非路线）",
+  "desc": "t=2.5s 片头标题/提示画面；片头段 0–7.2s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 5.4,
+  "title": "片头提示卡（非路线）",
+  "desc": "t=5.4s 片头转载提示/标题画面；非行车路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_start",
+  "t": 7.7,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=吉林省通化市集安市；road=匝道 Ramp；limit=隐藏；起点锚点 s=0（高德路线短链解析坐标 41.148427,126.226717）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 60.2,
+  "title": "下一出口 6 集安北互通",
+  "desc": "HUD 下一出口卡：「下一出口:6集安北互通 G9111 本集高速」；可见区间 [[51.6, 61.2]]；通过 t=61.2（±0.4s）；OSM node/11331710664 name=集安北互通 ref=6 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_exit",
+  "t": 349.0,
+  "title": "下一出口 230 榆林站",
+  "desc": "HUD 下一出口卡：「下一出口:230 榆林站 G331」；可见区间 [[234.8, 350.0]]；通过 t=350.0（±0.4s）；OSM node/11332058447 name=榆林 ref=230 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_exit",
+  "t": 477.0,
+  "title": "下一出口 214 大路站",
+  "desc": "HUD 下一出口卡：「下一出口:214大路站 G506」；可见区间 [[350.0, 478.0]]；通过 t=478.0（±0.4s）；OSM node/11332512393 name=大路 ref=214 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_service",
+  "t": 593.8,
+  "title": "服务区卡：五里甸子服务区",
+  "desc": "HUD 左下卡片显示「五里甸子服务区」(五里甸子服务区 Wulidianzi Service Area)，区间 586.4–601.2s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_exit",
+  "t": 738.2,
+  "title": "下一出口 181 二棚甸子站",
+  "desc": "HUD 下一出口卡：「下一出口：181 二棚甸子站 G506」；可见区间 [[546.0, 582.8], [607.6, 739.2]]；通过 t=739.2（±0.4s）；OSM node/12469083890 name=二棚甸子 ref=181 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_exit",
+  "t": 860.2,
+  "title": "下一出口 163 桓仁南立交",
+  "desc": "HUD 下一出口卡：「下一出口:163 桓仁南立交 G11 G9111 本集高速 鹤大高速」；可见区间 [[739.2, 861.2]]；通过 t=861.2（±0.4s）；OSM node/12469083821 name=桓仁南 ref=163 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_road",
+  "t": 872.4,
+  "title": "路名牌：G11/G9111 共线段：鹤大高速/本集高速（通化方向/本溪方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G11/G9111 / 道路 鹤大高速/本集高速 / 方向 通化方向/本溪方向；区间 871.6–957.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_road",
+  "t": 958.4,
+  "title": "路名牌：G9111 本集高速（本溪方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G9111 / 道路 本集高速 / 方向 本溪方向；区间 957.6–970.8s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_road",
+  "t": 971.6,
+  "title": "路名牌：G9111/S13 共线段：本集高速/永桓高速（本溪方向/永陵方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G9111/S13 / 道路 本集高速/永桓高速 / 方向 本溪方向/永陵方向；区间 970.8–1113.2s；⚠ 方向 OCR 待核",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_exit",
+  "t": 1112.2,
+  "title": "下一出口 131 华来立交",
+  "desc": "HUD 下一出口卡：「下一出口：131华来立交 G9111 本集高速」；可见区间 [[971.2, 1113.2]]；通过 t=1113.2（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_road",
+  "t": 1114.0,
+  "title": "路名牌：G9111 本集高速（本溪方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G9111 / 道路 本集高速 / 方向 本溪方向；区间 1113.2–2164.0s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_service",
+  "t": 1189.6,
+  "title": "服务区卡：冯家堡停车区",
+  "desc": "HUD 左下卡片显示「冯家堡停车区」(冯家堡停车区 Fengjiabao Rest Area)，区间 1184.4–1194.8s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 1347.4,
+  "title": "下一出口 103 八里甸子站",
+  "desc": "HUD 下一出口卡：「下一出口：103八里甸子站 G506」；可见区间 [[1128.8, 1181.2], [1201.2, 1348.4]]；通过 t=1348.4（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_exit",
+  "t": 1435.8,
+  "title": "下一出口 90 龙爪沟立交",
+  "desc": "HUD 下一出口卡：「下一出口：90龙爪沟立交 S27 本宽高速」；可见区间 [[1348.4, 1436.8]]；通过 t=1436.8（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_road",
+  "t": 2164.8,
+  "title": "路名牌：G9111 本集高速（沈阳方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G9111 / 道路 本集高速 / 方向 沈阳方向；区间 2164.0–2200.0s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_road",
+  "t": 2200.8,
+  "title": "路名牌：G111 丹阜高速（沈阳/阜新方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G111 / 道路 丹阜高速 / 方向 沈阳/阜新方向；区间 2200.0–2229.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_end",
+  "t": 2229.2,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=2229.2s 最后行车画面；终点锚点 t=2229.6s s=275.64 km（高德路线短链解析终点，41.367985,123.811095）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

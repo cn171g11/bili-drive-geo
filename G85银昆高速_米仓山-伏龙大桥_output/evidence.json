@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 2.1,
+  "title": "片头卡片（非路线）",
+  "desc": "t=2.1s 片头标题/提示画面；片头段 0–6.0s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 4.5,
+  "title": "片头提示卡（非路线）",
+  "desc": "t=4.5s 片头转载提示/标题画面；非行车路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_start",
+  "t": 6.5,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=陕西省汉中市南郑区；road=G85 银昆高速（巴中/品明方向）；limit=80；起点锚点 s=0（高德路线短链解析坐标 32.738467,106.925525）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_road",
+  "t": 136.0,
+  "title": "路名牌：G85 银昆高速（巴中/昆明方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G85 / 道路 银昆高速 / 方向 巴中/昆明方向；区间 135.2–783.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_exit",
+  "t": 189.0,
+  "title": "下一出口 816 关坝站",
+  "desc": "HUD 下一出口卡：「下一出口:816关坝站 G244」；可见区间 [[7.2, 190.0]]；通过 t=190.0（±0.4s）；OSM node/5621776781 name=关坝 ref=816 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_exit",
+  "t": 677.0,
+  "title": "下一出口 883 下两站",
+  "desc": "HUD 下一出口卡：「下一出口：883 下两站 G244」；可见区间 [[475.2, 678.0]]；通过 t=678.0（±0.4s）；OSM node/4357660014 name=下两 ref=883 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_region",
+  "t": 745.4,
+  "title": "政区：四川省巴中市巴州区",
+  "desc": "HUD 顶部政区牌 OCR：四川省巴中市巴州区（簇 144 次读数；全帧复核「四川省 中市巴州区」）；区间 744.4–1053.6s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_road",
+  "t": 784.4,
+  "title": "路名牌：G85 银昆高速（广安/昆明方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G85 / 道路 银昆高速 / 方向 广安/昆明方向；区间 783.6–2172.0s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_exit",
+  "t": 917.4,
+  "title": "下一出口 917 巴中兴文枢纽",
+  "desc": "HUD 下一出口卡：「下一出口：917巴中兴文枢纽 G5012 恩广高速」；可见区间 [[886.4, 918.4]]；通过 t=918.4（±0.4s）；OSM node/4899427496 name=巴中兴文枢纽 ref=917 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_region",
+  "t": 1122.2,
+  "title": "政区：四川省巴中市巴州区",
+  "desc": "HUD 顶部政区牌 OCR：四川省巴中市巴州区（簇 144 次读数；全帧复核「四川省巴 中市巴州区」）；区间 1121.2–1160.8s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_exit",
+  "t": 1232.2,
+  "title": "下一出口 967 仪陇马鞍站",
+  "desc": "HUD 下一出口卡：「下一出口：967仪陇马鞍站」；可见区间 [[1079.2, 1233.2]]；通过 t=1233.2（±0.4s）；OSM node/5166301885 name=仪陇马鞍 ref=967 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_service",
+  "t": 1273.2,
+  "title": "服务区卡：仪陇马鞍服务区",
+  "desc": "HUD 左下卡片显示「仪陇马鞍服务区」(仪陇马鞍服务区 Yilongma'an Service Area)，区间 1265.6–1280.8s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_region",
+  "t": 1400.6,
+  "title": "政区：四川省南充市营山县",
+  "desc": "HUD 顶部政区牌 OCR：四川省南充市营山县（簇 119 次读数；全帧复核「四川省南 南充市营 山县」）；区间 1399.6–1686.8s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_exit",
+  "t": 1561.8,
+  "title": "下一出口 1013 营山东升站",
+  "desc": "HUD 下一出口卡：「下一出口：1013 营山东升站 S204」；可见区间 [[1521.6, 1562.8]]；通过 t=1562.8（±0.4s）；OSM node/5166301544 name=营山东升 ref=1013 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_exit",
+  "t": 1772.2,
+  "title": "下一出口 1045 花桥站",
+  "desc": "HUD 下一出口卡：「下一出口：1045 广安花桥站 G318」；可见区间 [[1731.6, 1773.2]]；通过 t=1773.2（±0.4s）；OSM node/5166302093 name=花桥 ref=1045 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 1973.8,
+  "title": "下一出口 178 广安协兴站",
+  "desc": "HUD 下一出口卡：「下一出口：178广安协兴站」；可见区间 [[1898.8, 1974.8]]；通过 t=1974.8（±0.4s）；OSM node/10657944517 name=广安协兴收费站 ref= 距路线 551.1m；匹配 name_exact（OSM 命名节点，距主线 551.1m）；Overpass 2027-01-02 查询 hi；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_exit",
+  "t": 2033.0,
+  "title": "下一出口 1085 广门枢纽",
+  "desc": "HUD 下一出口卡：「下一出口：1085 广门枢纽 G42 沪蓉高速」；可见区间 [[1974.8, 2034.0]]；通过 t=2034.0（±0.4s）；OSM node/5151347578 name=广门枢纽 ref=1085A 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_exit",
+  "t": 2156.6,
+  "title": "下一出口 1106 伏龙站",
+  "desc": "HUD 下一出口卡：「下一出口：1106伏龙站 S203」；可见区间 [[2104.4, 2157.6]]；通过 t=2157.6（±0.4s）；OSM node/5151349465 name=伏龙 ref=1106 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_road",
+  "t": 2172.8,
+  "title": "路名牌：G85 银昆高速（重庆诚区/昆明方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G85 / 道路 银昆高速 / 方向 重庆诚区/昆明方向；区间 2172.0–2174.4s；⚠ 方向 OCR 待核",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 2174.7,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=2174.7s 片尾卡片/黑场；片尾段 2174.4–2185s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

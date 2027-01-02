@@ -1,0 +1,138 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 1.68,
+  "title": "片头卡片（非路线）",
+  "desc": "t=1.7s 片头标题/提示画面；片头段 0–4.8s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_start",
+  "t": 5.3,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=辽宁省葫芦岛市；road=G1 京哈高速（沈阳/哈尔滨方向）；limit=120；起点锚点 s=0（高德路线短链解析坐标 40.046726,119.810582）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_exit",
+  "t": 35.8,
+  "title": "下一出口 306 东戴河站",
+  "desc": "HUD 下一出口卡：「下一出口：306东戴河站」；可见区间 [[6.0, 36.8]]；通过 t=36.8（±0.4s）；OSM node/14412489830 name=东戴河 ref=306 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_region",
+  "t": 130.2,
+  "title": "政区：辽宁省葫芦岛市绥中县",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省葫芦岛市绥中县（簇 44 次读数；全帧复核「辽宁省葫芦岛 岛市绥中心」）；区间 129.2–398.8s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_exit",
+  "t": 379.0,
+  "title": "下一出口 355 绥中站",
+  "desc": "HUD 下一出口卡：「下一出口：355绥中站 G306」；可见区间 [[202.8, 380.0]]；通过 t=380.0（±0.4s）；OSM node/13909773905 name=绥中 ref=361 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_exit",
+  "t": 542.6,
+  "title": "下一出口 380 沙后所站",
+  "desc": "HUD 下一出口卡：「下一出口：380沙后所站 G102」；可见区间 [[380.0, 543.6]]；通过 t=543.6（±0.4s）；OSM node/3184423926 name=沙后所 ref=380 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_service",
+  "t": 676.0,
+  "title": "服务区卡：兴诚服务区",
+  "desc": "HUD 左下卡片显示「兴诚服务区」(兴诚服务区 Xingcheng Service Area)，区间 657.6–694.4s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_exit",
+  "t": 844.6,
+  "title": "下一出口 416 葫芦岛站",
+  "desc": "HUD 下一出口卡：「下一出口：416 葫芦岛站」；可见区间 [[769.2, 845.6]]；通过 t=845.6（±0.4s）；OSM node/1657247398 name=葫芦岛 ref=416 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_region",
+  "t": 1010.2,
+  "title": "政区：辽宁省葫芦岛市南票区",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省葫芦岛市南票区（簇 28 次读数；全帧复核「辽宁省葫厂 有芦岛 岛市南票区」）；区间 1009.2–1076.4s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 1040.6,
+  "title": "下一出口 442 南票站",
+  "desc": "HUD 下一出口卡：「下一出口：442 2南票站 G102」；可见区间 [[909.6, 1041.6]]；通过 t=1041.6（±0.4s）；OSM node/1657248801 name=南票 ref=442 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_exit",
+  "t": 1137.4,
+  "title": "下一出口 457 松山互通",
+  "desc": "HUD 下一出口卡：「下一出口：457松山互通 G16 丹锡高速」；可见区间 [[1116.8, 1138.4]]；通过 t=1138.4（±0.4s）；OSM node/1657248949 name=松山 ref=457 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_exit",
+  "t": 1201.4,
+  "title": "下一出口 466 锦州东站",
+  "desc": "HUD 下一出口卡：「下一出口：466锦州东站 S218」；可见区间 [[1138.4, 1202.4]]；通过 t=1202.4（±0.4s）；OSM node/2254345829 name=锦州东 ref=466 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_exit",
+  "t": 1313.8,
+  "title": "下一出口 481 凌海站",
+  "desc": "HUD 下一出口卡：「下一出口：481凌海站 S219」；可见区间 [[1271.6, 1314.8]]；通过 t=1314.8（±0.4s）；OSM node/2448320453 name=凌海 ref=481 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_region",
+  "t": 1479.0,
+  "title": "政区：辽宁省盘锦市兴隆台区",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省盘锦市兴隆台区（簇 9 次读数；全帧复核「辽宁省盘锦市兴隆台」）；区间 1478.0–1486.4s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_region",
+  "t": 1510.2,
+  "title": "政区：辽宁省盘锦市盘山县",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省盘锦市盘山县（簇 76 次读数；全帧复核「辽宁省盘锦市盘山县」）；区间 1509.2–1681.2s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_end",
+  "t": 1680.8,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1680.8s 最后行车画面；终点锚点 t=1681.2s s=231.00 km（高德路线短链解析终点，41.233541,121.929491）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_outro",
+  "t": 1688.0,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1688.0s 片尾卡片/黑场；片尾段 1681.2–1692s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

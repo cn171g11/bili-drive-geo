@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 1.68,
+  "title": "片头卡片（非路线）",
+  "desc": "t=1.7s 片头标题/提示画面；片头段 0–4.8s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_start",
+  "t": 5.3,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=内蒙古自治区；road=G6/G7 共线段：京藏高速/京新高速（呼市方向）；limit=隐藏；起点锚点 s=0（高德路线短链解析坐标 40.555452,110.248768）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_limit",
+  "t": 15.5,
+  "title": "限速牌：120 km/h",
+  "desc": "HUD 中下限速圆牌 OCR：120 km/h（t=15s 起，2.5fps 二值掩码状态分段）；区间内逐帧见 frame_audit。",
+  "tag": "limit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 152.6,
+  "title": "下一出口 49 达拉特站",
+  "desc": "HUD 下一出口卡：「下一出口：49树林召站 G512」；可见区间 [[14.8, 153.6]]；通过 t=153.6（±0.4s）；OSM node/1947826783 name=达拉特 ref=49 距路线 0.1m；匹配 ref（名称OCR不一致/缺失，按出口编号+顺序匹配）；Overpass 2027-01-02 查询 highway=mot",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_exit",
+  "t": 234.6,
+  "title": "下一出口 63 S41立交",
+  "desc": "HUD 下一出口卡：「下一出口：63关碾房立交 S41 包达高速」；可见区间 [[153.6, 235.6]]；通过 t=235.6（±0.4s）；OSM node/1495491567 name=S41 ref=63 距路线 0.0m；匹配 ref（名称OCR不一致/缺失，按出口编号+顺序匹配）；Overpass 2027-01-02 查询 highway=mot",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_limit",
+  "t": 249.5,
+  "title": "限速牌：120 km/h",
+  "desc": "HUD 中下限速圆牌 OCR：120 km/h（t=249s 起，2.5fps 二值掩码状态分段）；区间内逐帧见 frame_audit。",
+  "tag": "limit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_exit",
+  "t": 265.8,
+  "title": "下一出口 67 树林召南立交",
+  "desc": "HUD 下一出口卡：「下一出口：67树林召南立交 S24 兴巴高速」；可见区间 [[249.6, 266.8]]；通过 t=266.8（±0.4s）；OSM node/3632228500 name= ref= 距路线 392.6m；匹配 number_km_sequence（出口编号67−里程桩号偏移 25.8km → 预测 s=41.20km，OSM 无名节点实际",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_exit",
+  "t": 293.4,
+  "title": "下一出口 71 响沙湾站",
+  "desc": "HUD 下一出口卡：「下一出口:71响沙湾站」；可见区间 [[266.8, 294.4]]；通过 t=294.4（±0.4s）；OSM node/1495491096 name=响沙湾互通 ref= 距路线 0.0m；匹配 name_exact（OSM 命名节点，距主线 0.0m）；Overpass 2027-01-02 查询 highway=m",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_exit",
+  "t": 615.4,
+  "title": "下一出口 96 东胜西站",
+  "desc": "HUD 下一出口卡：「下一出口:96东胜西站 G109」；可见区间 [[516.0, 616.4]]；通过 t=616.4（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 720.2,
+  "title": "下一出口 112 格顶盖立交",
+  "desc": "HUD 下一出口卡：「下一出口：112格顶盖立交 G18 荣乌高速」；可见区间 [[616.4, 721.2]]；通过 t=721.2（±0.4s）；OSM node/9930267942 name=格顶盖枢纽 ref=112A 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_road",
+  "t": 730.8,
+  "title": "路名牌：G65 包茂高速（西安/茂名方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G65 / 道路 包茂高速 / 方向 西安/茂名方向；区间 730.0–1194.0s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_exit",
+  "t": 797.4,
+  "title": "下一出口 150 康巴什站",
+  "desc": "HUD 下一出口卡：「下一出口：150康巴什站」；可见区间 [[721.2, 798.4]]；通过 t=798.4（±0.4s）；OSM node/1330911779 name= ref= 距路线 0.0m；匹配 number_km_sequence（出口编号150−里程桩号偏移 25.8km → 预测 s=124.20km，OSM 无名节点实际",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_exit",
+  "t": 853.8,
+  "title": "下一出口 158 阿镇站",
+  "desc": "HUD 下一出口卡：「下一出口：158阿镇站 X634」；可见区间 [[798.4, 854.8]]；通过 t=854.8（±0.4s）；OSM node/1330912749 name= ref= 距路线 0.0m；匹配 number_km_sequence（出口编号158−里程桩号偏移 25.8km → 预测 s=132.20km，OSM 无名节点实际",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_service",
+  "t": 877.0,
+  "title": "服务区卡：成陵服务区",
+  "desc": "HUD 左下卡片显示「成陵服务区」(成陵服务区)，区间 868.0–886.0s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_limit",
+  "t": 889.5,
+  "title": "限速牌：120 km/h",
+  "desc": "HUD 中下限速圆牌 OCR：120 km/h（t=889s 起，2.5fps 二值掩码状态分段）；区间内逐帧见 frame_audit。",
+  "tag": "limit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 995.8,
+  "title": "下一出口 177 成陵站",
+  "desc": "HUD 下一出口卡：「下一出口：177成陵站 G210」；可见区间 [[854.8, 862.0], [889.2, 996.8]]；通过 t=996.8（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_exit",
+  "t": 1062.2,
+  "title": "下一出口 188 新街站",
+  "desc": "HUD 下一出口卡：「下一出口：188新街站 G338」；可见区间 [[996.8, 1063.2]]；通过 t=1063.2（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_exit",
+  "t": 1124.6,
+  "title": "下一出口 198 兰家梁站",
+  "desc": "HUD 下一出口卡：「下一出口：198兰家梁站 G338」；可见区间 [[1063.2, 1125.6]]；通过 t=1125.6（±0.4s）；OSM node/1331092820 name= ref= 距路线 0.0m；匹配 number_km_sequence（出口编号198−里程桩号偏移 25.8km → 预测 s=172.20km，OSM 无名节点实际",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_road",
+  "t": 1194.8,
+  "title": "路名牌：G65 包茂高速（榆林/茂名方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G65 / 道路 包茂高速 / 方向 榆林/茂名方向；区间 1194.0–1195.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1202.8,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1202.8s 片尾卡片/黑场；片尾段 1195.6–1206s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

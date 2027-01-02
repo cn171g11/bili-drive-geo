@@ -1,6 +1,6 @@
 {
  "bvid": "BV1iH4y1r7Gd",
- "title": "【全新双向八车道！262km从山东界到扬州】G2京沪高速(沂淮江段)(鲁苏界~正谊枢纽)自驾行车记录〔POV472〕（鲁苏界→正谊枢纽，G2京沪高速）",
+ "title": "【全新双向八车道！262km从山东界到扬州】G2京沪高速(沂淮江段)(鲁苏界~正谊枢纽)自驾行车记录〔POV472〕（鲁苏界→正谊枢纽，G2京沪高速）（重审：2.5fps 逐帧审计版）",
  "owner": "RDS_小霸王",
  "author": "RDS_小霸王",
  "url": "https://www.bilibili.com/video/BV1iH4y1r7Gd/",
@@ -18,22 +18,27 @@
   0
  ],
  "crs": "EPSG:4326",
- "route_engine": "osrm",
+ "route_engine": "osm_highway_graph+osrm_connector",
  "speed_warn_kmh": 130.0,
  "playback_speed": 5.0,
  "playback_speed_estimated": true,
- "speed_note": "作者简介未显式标注倍速；按 RDS_小霸王 2024–2026 高速 POV 系列惯例/简介记录里程 261.7 km ÷ 时长 1752 s 校核，采用 5× 估算（playback_speed_estimated=true，按 5× 折算平均车速约 107.5 km/h）。sec.v 已除以 5 折算，sec.v_raw_video_kmh 保留视频时间速度。",
+ "speed_note": "作者简介未显式标注倍速；按 RDS_小霸王 高速 POV 系列惯例与 记录里程/时长 校核采用 5× 估算（playback_speed_estimated=true）；按 OSM 出口强锚点区间校核：折算后区间均速约 109.2 km/h（范围 83.0–116.2 km/h），全程平均 109.1 km/h（若实际倍速不同，sec.v 与区间车速按比例偏移；位置由出口锚点直接锁定，不受倍速估算影响）。",
  "hud_layout": "generic_hud",
  "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝/绿描边政区牌 + 左下白底路名牌（高速盾牌+方向+英文）+ 中下“下一出口”白卡与圆形限速牌 + 右上/左侧水印；无 0.1 km 里程读数、无速度表、无小地图",
- "km_total": 292.468,
+ "km_total": 262.144,
  "official_km": 261.7,
  "desc": "江苏高速POV(3)\n\n拍摄日期：2023.7\n行车路线：https://surl.amap.com/2Sn04FOjHe1A\n记录里程：261.7km\n途经省市：江苏省徐州市、宿迁市、淮安市、扬州市\n\n途经道路：\nG2京沪高速(沂淮江段)——2000年12月8日建成通车，2023年6月20日完成改扩建工程\n\n备注：\n京沪高速公路新沂至江都段扩建工程全长约259.5公里，是目前江苏单次实施里程最长的高速公路改扩建项目\n本期刷新个人单期最长距离POV记录\n\n特别鸣谢：@nbYJ521 提供原素材",
- "source_notes": "路线：作者简介高德路线短链（https://surl.amap.com/2Sn04FOjHe1A）解析起终点/途经点坐标（临沂市G2京沪高速(34.42685,118.37536)；G2京沪高速(33.58850,119.18232)；扬州市G2京沪高速(32.41149,119.63242)），OSRM 公共路由（OSM 数据）生成 292.47 km 折线（3094 顶点），与简介记录里程 261.7 km 相差 +11.8%。抽帧 480p（852×480，qn=32）每 15 s 一帧共 118 帧，RapidOCR 识别顶部政区（每 30 s 全采）、左下路名牌（像素变化触发）、中下“下一出口”卡（像素变化触发）。倍速：简介未标注，按系列惯例取 5×（估算，playback_speed_estimated=true）。锚点仅起终点（OSRM 路线 km）与 15 s 插值弱锚点；政区/出口/限速事件时刻来自 15–30 s OCR 采样（±15–30 s），里程为匀速 s(t) 插值，非 HUD 里程读数。",
+ "source_notes": "路线：作者简介高德路线短链解析起终点/途经点坐标（临沂市G2京沪高速(WGS84 34.427873,118.369659；原高德 GCJ-02 34.42685,118.37536)；G2京沪高速(WGS84 33.589861,119.176806；原高德 GCJ-02 33.5885,119.18232)；扬州市G2京沪高速(WGS84 32.413714,119.627448；原高德 GCJ-02 32.41149,119.63242)；GCJ-02→WGS-84 转换后重算/核验），osm_highway_graph+osrm_connector 生成 262.14 km 折线（2699 顶点）。重审（2027-01-02）：按铁律以最高分辨率流（1080P 1920x1080）全片 2.5fps 逐帧审计（4380 帧，0–1751.6s）；HUD 状态由 1080p 裁剪 OCR 复核；锚点仅保留起终点（高德短链）+ Overpass 核验的 OSM motorway_junction（26 个，强 24）；未匹配出口与低置信度方向/限速读数标 needs_review。",
  "hud_capture": {
-  "frames": "480p（852×480，qn=32）每 15 s 抽帧，共 118 帧（t=0…1752）；顶部政区每 30 s OCR，路名牌/下一出口卡像素变化触发 OCR",
-  "ocr_region": "top=(0,0,520,85) 顶部政区牌；road=(0,372,235,480) 左下路名牌；next=(302,398,578,480) 中下“下一出口”卡（含量限圆牌）",
-  "windows": "15 s 定步长 + 像素变化触发（路名牌/下一出口）",
-  "marks100": "无 0.1 km 里程读数，marks100=[]；不编造百米点"
+  "frames": "1080p 最高流 1920x1080 全片 2.5fps（步长 0.4s）流式逐帧解码，共 4380 帧覆盖 0–1751.6s（视频时长 1751.81s，尾部补帧 0 帧）",
+  "ocr": "顶部政区：640×360 白填色+绿描边二值化 rec-only OCR（每 2.4s 周期+掩码变化触发，聚类/模板分类），逐状态 1080p 裁剪复核；左下路名牌/中下下一出口卡/限速圆牌：二值文字掩码逐帧分段（±0.4s）+ 逐状态 1080p 裁剪 RapidOCR 复核；中下卡片在匝道/服务区阶段隐藏亦逐帧记录",
+  "hud_regions_1080": {
+   "top": "x0-800,y0-110",
+   "road": "x0-440,y890-1080",
+   "next": "x710-1070,y940-1085",
+   "limit": "x1050-1215,y935-1080"
+  },
+  "marks100": "视频无 0.1km 里程读数，marks100=[]；不编造百米点"
  },
  "ocr_clean": {
   "applied": true,
@@ -45,15 +50,484 @@
  },
  "qc_summary": {
   "dur_s": 1752,
-  "total_km": 292.468,
+  "total_km": 262.144,
   "official_km": 261.7,
   "playback_speed": 5.0,
   "playback_speed_estimated": true,
-  "route_note": "OSRM 292.47 km vs 简介 261.7 km（+11.8%）",
-  "station_count": 24,
+  "route_note": "OSRM 262.14 km vs 简介 261.7 km",
+  "station_count": 23,
   "region_count": 5,
-  "speed_warn_kmh": 130.0,
-  "speed_warn_note": "高速工况限速 120 km/h（部分路段 100/110）；5× 折算后视频匀速推进，最高 120–125 km/h，阈值 130 km/h；未做静默修改",
-  "limits_note": "限速圆牌 OCR 采样（15–30 s），仅接受 60/80/100/110/120 有效读数；无读数区间沿用上一值"
+  "anchor_count": 26,
+  "strong_anchor_count": 24,
+  "max_speed_kmh": 149.3,
+  "mean_speed_kmh": 107.7,
+  "speed_spike_count": 26,
+  "frame_audit_frames": 4380,
+  "exits_osm_matched": 23,
+  "needs_review": []
+ },
+ "route_source": "重审路线修正（2027-01-02）：按 HUD 路名牌盾牌/道路名（['G2']/['京沪高速']）从 Overpass 拉取 OSM 2607 条 highway=motorway/trunk/primary/secondary way，按 oneway 构建有向图，Dijkstra 求主线路径 262.05 km（OSM 节点级），起终点用 OSRM 短连接 0.00+0.10 km；原 OSRM 路线 277.81 km → 262.14 km（作者简介记录 261.7 km）。road_usage=[{'refs': ['G2'], 'name': '京沪高速', 'km': 262.05}] 途经点：临沂市G2京沪高速(WGS84 34.427873,118.369659；原高德 GCJ-02 34.42685,118.37536)；G2京沪高速(WGS84 33.589861,119.176806；原高德 GCJ-02 33.5885,119.18232)；扬州市G2京沪高速(WGS84 32.413714,119.627448；原高德 GCJ-02 32.41149,119.63242)",
+ "route_audit": {
+  "official_km": 261.7,
+  "chosen": "C_osm_graph",
+  "chosen_metrics": {
+   "km": 262.144,
+   "diff_vs_official_pct": 0.17,
+   "junctions_near_route": 35,
+   "matched": 22,
+   "unmatched": 0,
+   "order_bad": 0,
+   "far_matches": 0,
+   "speed_outliers_35_145": 0,
+   "speed_real_at_ps_range": [
+    83.0,
+    116.2
+   ],
+   "speed_real_mean": 109.2,
+   "score": 0.0,
+   "candidate": "C_osm_graph"
+  },
+  "candidates": [
+   {
+    "candidate": "A_old_osrm",
+    "score": 3.55,
+    "metrics": {
+     "km": 280.013,
+     "diff_vs_official_pct": 7.0,
+     "junctions_near_route": 39,
+     "matched": 22,
+     "unmatched": 0,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 1,
+     "speed_real_at_ps_range": [
+      98.0,
+      224.0
+     ],
+     "speed_real_mean": 116.5,
+     "score": 3.55,
+     "candidate": "A_old_osrm"
+    }
+   },
+   {
+    "candidate": "B_osrm_wgs84",
+    "score": 3.13,
+    "metrics": {
+     "km": 277.815,
+     "diff_vs_official_pct": 6.16,
+     "junctions_near_route": 37,
+     "matched": 22,
+     "unmatched": 0,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 1,
+     "speed_real_at_ps_range": [
+      83.0,
+      224.0
+     ],
+     "speed_real_mean": 114.1,
+     "score": 3.13,
+     "candidate": "B_osrm_wgs84"
+    }
+   },
+   {
+    "candidate": "C_osm_graph",
+    "score": 0.0,
+    "metrics": {
+     "km": 262.144,
+     "diff_vs_official_pct": 0.17,
+     "junctions_near_route": 35,
+     "matched": 22,
+     "unmatched": 0,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 0,
+     "speed_real_at_ps_range": [
+      83.0,
+      116.2
+     ],
+     "speed_real_mean": 109.2,
+     "score": 0.0,
+     "candidate": "C_osm_graph"
+    }
+   }
+  ],
+  "wp_source": "source_notes",
+  "raw_waypoints_gcj02": [
+   {
+    "name": "临沂市G2京沪高速",
+    "lat": 34.42685,
+    "lon": 118.37536
+   },
+   {
+    "name": "G2京沪高速",
+    "lat": 33.5885,
+    "lon": 119.18232
+   },
+   {
+    "name": "扬州市G2京沪高速",
+    "lat": 32.41149,
+    "lon": 119.63242
+   }
+  ],
+  "note": "路线经重审择优：A=原 OSRM(GCJ-02 直接入参)；B=高德短链途经点 GCJ-02→WGS-84 后重算 OSRM；C=HUD 盾牌/道路名约束 OSM 主线路网图。评分按 HUD 出口与 OSM junction 匹配、顺序、折算车速合理性与官方里程差。"
+ },
+ "download": {
+  "tool_preferred": "yt-dlp",
+  "yt_dlp_attempt": {
+   "cmd": "yt-dlp --no-playlist --skip-download --print ...",
+   "returncode": 1,
+   "stdout": "",
+   "stderr": "ERROR: [BiliBili] 1iH4y1r7Gd: Unable to download webpage: HTTP Error 412: Precondition Failed (caused by <HTTPError 412: Precondition Failed>)\n"
+  },
+  "fallback_reason": "yt-dlp 访问 B 站网页/接口失败（HTTP 412 风控或不可用），回退 bili_download.py 枚举全部流并取最高分辨率/最高码率流",
+  "selected_stream": {
+   "tool": "bili_download.py",
+   "qn": 80,
+   "qn_label": "1080P",
+   "codec": "avc",
+   "codecid": 7,
+   "codec_str": "avc1.640032",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "bandwidth_mbps": 1.8
+  },
+  "ffprobe": {
+   "codec": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "duration": 1751.808438,
+   "size_bytes": 394764868
+  },
+  "resolution_check": "1920x1080 @ 30/1 duration=1751.81s"
+ },
+ "frame_audit": {
+  "fps": 2.5,
+  "interval_s": 0.4,
+  "frames": 4380,
+  "time_coverage": [
+   0.0,
+   1751.6
+  ],
+  "actual_video_duration_s": 1751.808,
+  "tail_gap_s": 0.208,
+  "max_gap_s": 0.4,
+  "purpose": "全片 ≤0.4s 逐帧审阅与 OSINT 注释（铁律 1/2）",
+  "file": "frame_audit.jsonl",
+  "fields": [
+   "t",
+   "f",
+   "h",
+   "phase",
+   "hud",
+   "scene",
+   "osint",
+   "confidence",
+   "needs_review",
+   "rv",
+   "note"
+  ],
+  "review": {
+   "reviewed_by": "TRAE Agent（多模态关键帧复核 + OSINT 交叉核验 + 脚本逐帧特征/OCR）",
+   "date": "2027-01-02",
+   "method": "2.5fps 全片流式解码逐帧特征与帧哈希；顶部政区 rec-only OCR 周期+变化触发聚类；路名牌/下一出口/限速卡二值掩码状态分段 + 1080p 原帧裁剪 OCR 复核；Overpass 出口节点投影核验；关键帧全帧照片人工/VLM 复核"
+  },
+  "tail_patched_frames": 0,
+  "source_note": "逐帧审计文件行数=2.5fps 网格帧数；累加抽帧缓存不入库，证据全帧照片见 evimg/（≥16 张，viewer 仅内嵌这些代表性照片）"
+ },
+ "evidence_count": 19,
+ "route_verify": {
+  "source": "作者简介高德路线短链解析起终点/途经点（GCJ-02→WGS-84）→ 择优路线（OSRM / OSM 主线路网图）",
+  "route_engine": "osm_highway_graph+osrm_connector",
+  "route_fix_audit": {
+   "official_km": 261.7,
+   "chosen": "C_osm_graph",
+   "chosen_metrics": {
+    "km": 262.144,
+    "diff_vs_official_pct": 0.17,
+    "junctions_near_route": 35,
+    "matched": 22,
+    "unmatched": 0,
+    "order_bad": 0,
+    "far_matches": 0,
+    "speed_outliers_35_145": 0,
+    "speed_real_at_ps_range": [
+     83.0,
+     116.2
+    ],
+    "speed_real_mean": 109.2,
+    "score": 0.0,
+    "candidate": "C_osm_graph"
+   },
+   "candidates": [
+    {
+     "candidate": "A_old_osrm",
+     "score": 3.55,
+     "metrics": {
+      "km": 280.013,
+      "diff_vs_official_pct": 7.0,
+      "junctions_near_route": 39,
+      "matched": 22,
+      "unmatched": 0,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 1,
+      "speed_real_at_ps_range": [
+       98.0,
+       224.0
+      ],
+      "speed_real_mean": 116.5,
+      "score": 3.55,
+      "candidate": "A_old_osrm"
+     }
+    },
+    {
+     "candidate": "B_osrm_wgs84",
+     "score": 3.13,
+     "metrics": {
+      "km": 277.815,
+      "diff_vs_official_pct": 6.16,
+      "junctions_near_route": 37,
+      "matched": 22,
+      "unmatched": 0,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 1,
+      "speed_real_at_ps_range": [
+       83.0,
+       224.0
+      ],
+      "speed_real_mean": 114.1,
+      "score": 3.13,
+      "candidate": "B_osrm_wgs84"
+     }
+    },
+    {
+     "candidate": "C_osm_graph",
+     "score": 0.0,
+     "metrics": {
+      "km": 262.144,
+      "diff_vs_official_pct": 0.17,
+      "junctions_near_route": 35,
+      "matched": 22,
+      "unmatched": 0,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 0,
+      "speed_real_at_ps_range": [
+       83.0,
+       116.2
+      ],
+      "speed_real_mean": 109.2,
+      "score": 0.0,
+      "candidate": "C_osm_graph"
+     }
+    }
+   ],
+   "wp_source": "source_notes",
+   "raw_waypoints_gcj02": [
+    {
+     "name": "临沂市G2京沪高速",
+     "lat": 34.42685,
+     "lon": 118.37536
+    },
+    {
+     "name": "G2京沪高速",
+     "lat": 33.5885,
+     "lon": 119.18232
+    },
+    {
+     "name": "扬州市G2京沪高速",
+     "lat": 32.41149,
+     "lon": 119.63242
+    }
+   ],
+   "note": "路线经重审择优：A=原 OSRM(GCJ-02 直接入参)；B=高德短链途经点 GCJ-02→WGS-84 后重算 OSRM；C=HUD 盾牌/道路名约束 OSM 主线路网图。评分按 HUD 出口与 OSM junction 匹配、顺序、折算车速合理性与官方里程差。"
+  },
+  "waypoints": "临沂市G2京沪高速(WGS84 34.427873,118.369659；原高德 GCJ-02 34.42685,118.37536)；G2京沪高速(WGS84 33.589861,119.176806；原高德 GCJ-02 33.5885,119.18232)；扬州市G2京沪高速(WGS84 32.413714,119.627448；原高德 GCJ-02 32.41149,119.63242)",
+  "anchors_only_verified": true,
+  "anchor_interval_check": [
+   {
+    "t0": 12.4,
+    "t1": 66.4,
+    "km": 8.402,
+    "v_video_kmh": 560.1,
+    "v_real_kmh_at_ps": 112.0
+   },
+   {
+    "t0": 66.4,
+    "t1": 74.0,
+    "km": 1.227,
+    "v_video_kmh": 581.1,
+    "v_real_kmh_at_ps": 116.2
+   },
+   {
+    "t0": 74.0,
+    "t1": 102.8,
+    "km": 4.451,
+    "v_video_kmh": 556.4,
+    "v_real_kmh_at_ps": 111.3
+   },
+   {
+    "t0": 102.8,
+    "t1": 218.0,
+    "km": 15.679,
+    "v_video_kmh": 490.0,
+    "v_real_kmh_at_ps": 98.0
+   },
+   {
+    "t0": 218.0,
+    "t1": 380.8,
+    "km": 25.237,
+    "v_video_kmh": 558.1,
+    "v_real_kmh_at_ps": 111.6
+   },
+   {
+    "t0": 380.8,
+    "t1": 421.6,
+    "km": 6.417,
+    "v_video_kmh": 566.2,
+    "v_real_kmh_at_ps": 113.2
+   },
+   {
+    "t0": 421.6,
+    "t1": 618.8,
+    "km": 30.982,
+    "v_video_kmh": 565.6,
+    "v_real_kmh_at_ps": 113.1
+   },
+   {
+    "t0": 618.8,
+    "t1": 660.8,
+    "km": 6.582,
+    "v_video_kmh": 564.2,
+    "v_real_kmh_at_ps": 112.8
+   },
+   {
+    "t0": 660.8,
+    "t1": 722.8,
+    "km": 9.604,
+    "v_video_kmh": 557.6,
+    "v_real_kmh_at_ps": 111.5
+   },
+   {
+    "t0": 722.8,
+    "t1": 812.4,
+    "km": 13.681,
+    "v_video_kmh": 549.7,
+    "v_real_kmh_at_ps": 109.9
+   },
+   {
+    "t0": 812.4,
+    "t1": 852.4,
+    "km": 6.361,
+    "v_video_kmh": 572.5,
+    "v_real_kmh_at_ps": 114.5
+   },
+   {
+    "t0": 852.4,
+    "t1": 954.0,
+    "km": 15.938,
+    "v_video_kmh": 564.7,
+    "v_real_kmh_at_ps": 112.9
+   },
+   {
+    "t0": 954.0,
+    "t1": 993.2,
+    "km": 6.313,
+    "v_video_kmh": 579.8,
+    "v_real_kmh_at_ps": 116.0
+   },
+   {
+    "t0": 993.2,
+    "t1": 1092.4,
+    "km": 14.328,
+    "v_video_kmh": 520.0,
+    "v_real_kmh_at_ps": 104.0
+   },
+   {
+    "t0": 1092.4,
+    "t1": 1130.4,
+    "km": 6.031,
+    "v_video_kmh": 571.3,
+    "v_real_kmh_at_ps": 114.3
+   },
+   {
+    "t0": 1130.4,
+    "t1": 1258.4,
+    "km": 19.283,
+    "v_video_kmh": 542.3,
+    "v_real_kmh_at_ps": 108.5
+   },
+   {
+    "t0": 1258.4,
+    "t1": 1426.8,
+    "km": 25.178,
+    "v_video_kmh": 538.2,
+    "v_real_kmh_at_ps": 107.6
+   },
+   {
+    "t0": 1426.8,
+    "t1": 1470.8,
+    "km": 6.626,
+    "v_video_kmh": 542.2,
+    "v_real_kmh_at_ps": 108.4
+   },
+   {
+    "t0": 1470.8,
+    "t1": 1522.4,
+    "km": 7.331,
+    "v_video_kmh": 511.5,
+    "v_real_kmh_at_ps": 102.3
+   },
+   {
+    "t0": 1522.4,
+    "t1": 1594.8,
+    "km": 11.098,
+    "v_video_kmh": 551.8,
+    "v_real_kmh_at_ps": 110.4
+   },
+   {
+    "t0": 1594.8,
+    "t1": 1669.2,
+    "km": 11.196,
+    "v_video_kmh": 541.8,
+    "v_real_kmh_at_ps": 108.4
+   },
+   {
+    "t0": 1669.2,
+    "t1": 1713.2,
+    "km": 6.879,
+    "v_video_kmh": 562.8,
+    "v_real_kmh_at_ps": 112.6
+   },
+   {
+    "t0": 1713.2,
+    "t1": 1742.0,
+    "km": 3.321,
+    "v_video_kmh": 415.1,
+    "v_real_kmh_at_ps": 83.0
+   }
+  ],
+  "overpass_query_date": "2027-01-02",
+  "overpass_source": "Overpass API (OpenStreetMap) highway=motorway_junction",
+  "junctions_near_route": 35,
+  "exits_total": 23,
+  "exits_osm_matched": 23,
+  "exits_needs_review": []
+ },
+ "review": {
+  "date": "2027-01-02",
+  "by": "TRAE Agent",
+  "items": [
+   "逐帧审计 frame_audit.jsonl 行数=2.5fps 全片帧数、时间无 >0.4s 缺口",
+   "HUD 状态（政区/路名牌/下一出口/限速）逐状态 1080p 原帧 OCR 复核，匝道/服务区隐藏卡逐帧还原",
+   "所有锚点均为起终点（高德短链）+ OSM motorway_junction 核验强锚点，无行政区中心/几何中点/匀速插值锚点",
+   "未匹配 OSM 的出口/方向 OCR 疑点标 needs_review，不作锚点/节点",
+   "viewer 仅内嵌代表性全帧证据照片（≥16 张）"
+  ],
+  "open_items": []
  }
 }

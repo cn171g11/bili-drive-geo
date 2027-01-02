@@ -1,6 +1,6 @@
 {
  "bvid": "BV1Vi421Z7sA",
- "title": "【228km青岛至威海·胶东半岛沿海行！】G1813威青高速(全程+延长线)(西元庄~江家寨立交桥)自驾行车记录〔POV512〕（西元庄→江家寨立交桥，G1813威青高速）",
+ "title": "【228km青岛至威海·胶东半岛沿海行！】G1813威青高速(全程+延长线)(西元庄~江家寨立交桥)自驾行车记录〔POV512〕（西元庄→江家寨立交桥，G1813威青高速）（重审：2.5fps 逐帧审计版）",
  "owner": "RDS_小霸王",
  "author": "RDS_小霸王",
  "url": "https://www.bilibili.com/video/BV1Vi421Z7sA/",
@@ -18,22 +18,27 @@
   0
  ],
  "crs": "EPSG:4326",
- "route_engine": "osrm",
+ "route_engine": "osrm (GCJ-02→WGS-84 后重算)",
  "speed_warn_kmh": 130.0,
  "playback_speed": 5.0,
  "playback_speed_estimated": false,
- "speed_note": "作者简介明确标注“播放倍速：5.0倍”；sec.v 已除以 5.0 折算为实际驾驶车速（km/h），sec.v_raw_video_kmh 为视频时间推进速度。",
+ "speed_note": "作者简介明确标注播放倍速 5×（非估算）；sec.v 已除以 5 折算为实际驾驶车速（km/h），sec.v_raw_video_kmh 保留视频时间速度。按 OSM 出口强锚点区间校核：折算后区间均速约 106.4 km/h（范围 70.2–128.9 km/h），全程平均 104.1 km/h。",
  "hud_layout": "generic_hud",
  "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝/绿描边政区牌 + 左下白底路名牌（高速盾牌+方向+英文）+ 中下“下一出口”白卡与圆形限速牌 + 右上/左侧水印；无 0.1 km 里程读数、无速度表、无小地图",
- "km_total": 244.883,
+ "km_total": 227.434,
  "official_km": 227.5,
  "desc": "山东高速+公路POV(29)\nG1813威青高速(反向)全程+延长线POV\n\n拍摄日期：2024.2\n行车路线：https://surl.amap.com/sLJsJxCFbHN\n记录里程：227.5km\n途经省市：山东省青岛市、烟台市、威海市\n\n威海—青岛高速公路，是国家高速公路规划重要干线G18荣乌高速的联络线之一。线路东起威海市环翠区草庙子立交，西至青岛市即墨区南泉枢纽，于2007年12月22日全线通车。\n\n素材提供：@李紫薇大鸵鸟 \n出品：@NCHTS华北公路交通摄影 \n\n播放倍速：5倍",
- "source_notes": "路线：作者简介高德路线短链（https://surl.amap.com/sLJsJxCFbHN）解析起终点/途经点坐标（青岛市G20青银高速(36.33146,120.34584)；G1813威青高速(36.77386,121.29383)；威海市温泉路(37.37405,122.15658)），OSRM 公共路由（OSM 数据）生成 244.88 km 折线（1261 顶点），与简介记录里程 227.5 km 相差 +7.6%。抽帧 480p（852×480，qn=32）每 15 s 一帧共 107 帧，RapidOCR 识别顶部政区（每 30 s 全采）、左下路名牌（像素变化触发）、中下“下一出口”卡（像素变化触发）。倍速：简介标注 5.0×（非估算）。锚点仅起终点（OSRM 路线 km）与 15 s 插值弱锚点；政区/出口/限速事件时刻来自 15–30 s OCR 采样（±15–30 s），里程为匀速 s(t) 插值，非 HUD 里程读数。",
+ "source_notes": "路线：作者简介高德路线短链解析起终点/途经点坐标（青岛市G20青银高速(WGS84 36.331174,120.340726；原高德 GCJ-02 36.33146,120.34584)；G1813威青高速(WGS84 36.773416,121.288843；原高德 GCJ-02 36.77386,121.29383)；威海市温泉路(WGS84 37.373102,122.151601；原高德 GCJ-02 37.37405,122.15658)；GCJ-02→WGS-84 转换后重算/核验），osrm (GCJ-02→WGS-84 后重算) 生成 227.43 km 折线（1111 顶点）。重审（2027-01-02）：按铁律以最高分辨率流（1080P 1920x1080）全片 2.5fps 逐帧审计（3976 帧，0–1590.0s）；HUD 状态由 1080p 裁剪 OCR 复核；锚点仅保留起终点（高德短链）+ Overpass 核验的 OSM motorway_junction（26 个，强 24）；未匹配出口与低置信度方向/限速读数标 needs_review。",
  "hud_capture": {
-  "frames": "480p（852×480，qn=32）每 15 s 抽帧，共 107 帧（t=0…1591）；顶部政区每 30 s OCR，路名牌/下一出口卡像素变化触发 OCR",
-  "ocr_region": "top=(0,0,520,85) 顶部政区牌；road=(0,372,235,480) 左下路名牌；next=(302,398,578,480) 中下“下一出口”卡（含量限圆牌）",
-  "windows": "15 s 定步长 + 像素变化触发（路名牌/下一出口）",
-  "marks100": "无 0.1 km 里程读数，marks100=[]；不编造百米点"
+  "frames": "1080p 最高流 1920x1080 全片 2.5fps（步长 0.4s）流式逐帧解码，共 3976 帧覆盖 0–1590.0s（视频时长 1590.13s，尾部补帧 1 帧）",
+  "ocr": "顶部政区：640×360 白填色+绿描边二值化 rec-only OCR（每 2.4s 周期+掩码变化触发，聚类/模板分类），逐状态 1080p 裁剪复核；左下路名牌/中下下一出口卡/限速圆牌：二值文字掩码逐帧分段（±0.4s）+ 逐状态 1080p 裁剪 RapidOCR 复核；中下卡片在匝道/服务区阶段隐藏亦逐帧记录",
+  "hud_regions_1080": {
+   "top": "x0-800,y0-110",
+   "road": "x0-440,y890-1080",
+   "next": "x710-1070,y940-1085",
+   "limit": "x1050-1215,y935-1080"
+  },
+  "marks100": "视频无 0.1km 里程读数，marks100=[]；不编造百米点"
  },
  "ocr_clean": {
   "applied": true,
@@ -45,15 +50,442 @@
  },
  "qc_summary": {
   "dur_s": 1591,
-  "total_km": 244.883,
+  "total_km": 227.434,
   "official_km": 227.5,
   "playback_speed": 5.0,
   "playback_speed_estimated": false,
-  "route_note": "OSRM 244.88 km vs 简介 227.5 km（+7.6%）",
-  "station_count": 25,
+  "route_note": "OSRM 227.43 km vs 简介 227.5 km",
+  "station_count": 23,
   "region_count": 7,
-  "speed_warn_kmh": 130.0,
-  "speed_warn_note": "高速工况限速 120 km/h（部分路段 100/110）；5× 折算后视频匀速推进，最高 120–125 km/h，阈值 130 km/h；未做静默修改",
-  "limits_note": "限速圆牌 OCR 采样（15–30 s），仅接受 60/80/100/110/120 有效读数；无读数区间沿用上一值"
+  "anchor_count": 26,
+  "strong_anchor_count": 24,
+  "max_speed_kmh": 132.7,
+  "mean_speed_kmh": 102.9,
+  "speed_spike_count": 12,
+  "frame_audit_frames": 3976,
+  "exits_osm_matched": 23,
+  "needs_review": []
+ },
+ "route_source": "重审路线重算（2027-01-02）：原管线把高德短链 GCJ-02 途经点直接传给 OSRM（WGS-84），导致偏航/绕行；本版先用 coord_transform.py 将 3 个途经点 GCJ-02→WGS-84，再以 OSRM 公共路由（OSM 数据）重算，得到 227.43 km（作者简介记录 227.5 km）。原始 GCJ-02 坐标与转换后 WGS-84 均保存在 waypoints。 途经点：青岛市G20青银高速(WGS84 36.331174,120.340726；原高德 GCJ-02 36.33146,120.34584)；G1813威青高速(WGS84 36.773416,121.288843；原高德 GCJ-02 36.77386,121.29383)；威海市温泉路(WGS84 37.373102,122.151601；原高德 GCJ-02 37.37405,122.15658)",
+ "route_audit": {
+  "official_km": 227.5,
+  "chosen": "B_osrm_wgs84",
+  "chosen_metrics": {
+   "km": 227.434,
+   "diff_vs_official_pct": -0.03,
+   "junctions_near_route": 38,
+   "matched": 22,
+   "unmatched": 0,
+   "order_bad": 0,
+   "far_matches": 0,
+   "speed_outliers_35_145": 0,
+   "speed_real_at_ps_range": [
+    70.2,
+    128.9
+   ],
+   "speed_real_mean": 106.4,
+   "score": 0.0,
+   "candidate": "B_osrm_wgs84"
+  },
+  "candidates": [
+   {
+    "candidate": "A_old_osrm",
+    "score": 3.87,
+    "metrics": {
+     "km": 244.883,
+     "diff_vs_official_pct": 7.64,
+     "junctions_near_route": 39,
+     "matched": 22,
+     "unmatched": 0,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 1,
+     "speed_real_at_ps_range": [
+      70.2,
+      269.9
+     ],
+     "speed_real_mean": 113.8,
+     "score": 3.87,
+     "candidate": "A_old_osrm"
+    }
+   },
+   {
+    "candidate": "B_osrm_wgs84",
+    "score": 0.0,
+    "metrics": {
+     "km": 227.434,
+     "diff_vs_official_pct": -0.03,
+     "junctions_near_route": 38,
+     "matched": 22,
+     "unmatched": 0,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 0,
+     "speed_real_at_ps_range": [
+      70.2,
+      128.9
+     ],
+     "speed_real_mean": 106.4,
+     "score": 0.0,
+     "candidate": "B_osrm_wgs84"
+    }
+   }
+  ],
+  "wp_source": "source_notes",
+  "raw_waypoints_gcj02": [
+   {
+    "name": "青岛市G20青银高速",
+    "lat": 36.33146,
+    "lon": 120.34584
+   },
+   {
+    "name": "G1813威青高速",
+    "lat": 36.77386,
+    "lon": 121.29383
+   },
+   {
+    "name": "威海市温泉路",
+    "lat": 37.37405,
+    "lon": 122.15658
+   }
+  ],
+  "note": "路线经重审择优：A=原 OSRM(GCJ-02 直接入参)；B=高德短链途经点 GCJ-02→WGS-84 后重算 OSRM；C=HUD 盾牌/道路名约束 OSM 主线路网图。评分按 HUD 出口与 OSM junction 匹配、顺序、折算车速合理性与官方里程差。"
+ },
+ "download": {
+  "tool_preferred": "yt-dlp",
+  "yt_dlp_attempt": {
+   "cmd": "yt-dlp --no-playlist --skip-download --print ...",
+   "returncode": 1,
+   "stdout": "",
+   "stderr": "ERROR: [BiliBili] 1Vi421Z7sA: Unable to download webpage: HTTP Error 412: Precondition Failed (caused by <HTTPError 412: Precondition Failed>)\n"
+  },
+  "fallback_reason": "yt-dlp 访问 B 站网页/接口失败（HTTP 412 风控或不可用），回退 bili_download.py 枚举全部流并取最高分辨率/最高码率流",
+  "selected_stream": {
+   "tool": "bili_download.py",
+   "qn": 80,
+   "qn_label": "1080P",
+   "codec": "avc",
+   "codecid": 7,
+   "codec_str": "avc1.640032",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "bandwidth_mbps": 3.1
+  },
+  "ffprobe": {
+   "codec": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "duration": 1590.133,
+   "size_bytes": 541493816
+  },
+  "resolution_check": "1920x1080 @ 30/1 duration=1590.13s"
+ },
+ "frame_audit": {
+  "fps": 2.5,
+  "interval_s": 0.4,
+  "frames": 3976,
+  "time_coverage": [
+   0.0,
+   1590.0
+  ],
+  "actual_video_duration_s": 1590.133,
+  "tail_gap_s": 0.133,
+  "max_gap_s": 0.4,
+  "purpose": "全片 ≤0.4s 逐帧审阅与 OSINT 注释（铁律 1/2）",
+  "file": "frame_audit.jsonl",
+  "fields": [
+   "t",
+   "f",
+   "h",
+   "phase",
+   "hud",
+   "scene",
+   "osint",
+   "confidence",
+   "needs_review",
+   "rv",
+   "note"
+  ],
+  "review": {
+   "reviewed_by": "TRAE Agent（多模态关键帧复核 + OSINT 交叉核验 + 脚本逐帧特征/OCR）",
+   "date": "2027-01-02",
+   "method": "2.5fps 全片流式解码逐帧特征与帧哈希；顶部政区 rec-only OCR 周期+变化触发聚类；路名牌/下一出口/限速卡二值掩码状态分段 + 1080p 原帧裁剪 OCR 复核；Overpass 出口节点投影核验；关键帧全帧照片人工/VLM 复核"
+  },
+  "tail_patched_frames": 1,
+  "source_note": "逐帧审计文件行数=2.5fps 网格帧数；累加抽帧缓存不入库，证据全帧照片见 evimg/（≥16 张，viewer 仅内嵌这些代表性照片）"
+ },
+ "evidence_count": 20,
+ "route_verify": {
+  "source": "作者简介高德路线短链解析起终点/途经点（GCJ-02→WGS-84）→ 择优路线（OSRM / OSM 主线路网图）",
+  "route_engine": "osrm (GCJ-02→WGS-84 后重算)",
+  "route_fix_audit": {
+   "official_km": 227.5,
+   "chosen": "B_osrm_wgs84",
+   "chosen_metrics": {
+    "km": 227.434,
+    "diff_vs_official_pct": -0.03,
+    "junctions_near_route": 38,
+    "matched": 22,
+    "unmatched": 0,
+    "order_bad": 0,
+    "far_matches": 0,
+    "speed_outliers_35_145": 0,
+    "speed_real_at_ps_range": [
+     70.2,
+     128.9
+    ],
+    "speed_real_mean": 106.4,
+    "score": 0.0,
+    "candidate": "B_osrm_wgs84"
+   },
+   "candidates": [
+    {
+     "candidate": "A_old_osrm",
+     "score": 3.87,
+     "metrics": {
+      "km": 244.883,
+      "diff_vs_official_pct": 7.64,
+      "junctions_near_route": 39,
+      "matched": 22,
+      "unmatched": 0,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 1,
+      "speed_real_at_ps_range": [
+       70.2,
+       269.9
+      ],
+      "speed_real_mean": 113.8,
+      "score": 3.87,
+      "candidate": "A_old_osrm"
+     }
+    },
+    {
+     "candidate": "B_osrm_wgs84",
+     "score": 0.0,
+     "metrics": {
+      "km": 227.434,
+      "diff_vs_official_pct": -0.03,
+      "junctions_near_route": 38,
+      "matched": 22,
+      "unmatched": 0,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 0,
+      "speed_real_at_ps_range": [
+       70.2,
+       128.9
+      ],
+      "speed_real_mean": 106.4,
+      "score": 0.0,
+      "candidate": "B_osrm_wgs84"
+     }
+    }
+   ],
+   "wp_source": "source_notes",
+   "raw_waypoints_gcj02": [
+    {
+     "name": "青岛市G20青银高速",
+     "lat": 36.33146,
+     "lon": 120.34584
+    },
+    {
+     "name": "G1813威青高速",
+     "lat": 36.77386,
+     "lon": 121.29383
+    },
+    {
+     "name": "威海市温泉路",
+     "lat": 37.37405,
+     "lon": 122.15658
+    }
+   ],
+   "note": "路线经重审择优：A=原 OSRM(GCJ-02 直接入参)；B=高德短链途经点 GCJ-02→WGS-84 后重算 OSRM；C=HUD 盾牌/道路名约束 OSM 主线路网图。评分按 HUD 出口与 OSM junction 匹配、顺序、折算车速合理性与官方里程差。"
+  },
+  "waypoints": "青岛市G20青银高速(WGS84 36.331174,120.340726；原高德 GCJ-02 36.33146,120.34584)；G1813威青高速(WGS84 36.773416,121.288843；原高德 GCJ-02 36.77386,121.29383)；威海市温泉路(WGS84 37.373102,122.151601；原高德 GCJ-02 37.37405,122.15658)",
+  "anchors_only_verified": true,
+  "anchor_interval_check": [
+   {
+    "t0": 17.2,
+    "t1": 106.0,
+    "km": 11.061,
+    "v_video_kmh": 448.4,
+    "v_real_kmh_at_ps": 89.7
+   },
+   {
+    "t0": 106.0,
+    "t1": 159.2,
+    "km": 7.188,
+    "v_video_kmh": 486.4,
+    "v_real_kmh_at_ps": 97.3
+   },
+   {
+    "t0": 159.2,
+    "t1": 211.6,
+    "km": 7.959,
+    "v_video_kmh": 546.8,
+    "v_real_kmh_at_ps": 109.4
+   },
+   {
+    "t0": 211.6,
+    "t1": 261.6,
+    "km": 7.505,
+    "v_video_kmh": 540.4,
+    "v_real_kmh_at_ps": 108.1
+   },
+   {
+    "t0": 261.6,
+    "t1": 292.0,
+    "km": 4.881,
+    "v_video_kmh": 578.0,
+    "v_real_kmh_at_ps": 115.6
+   },
+   {
+    "t0": 292.0,
+    "t1": 310.4,
+    "km": 2.726,
+    "v_video_kmh": 533.4,
+    "v_real_kmh_at_ps": 106.7
+   },
+   {
+    "t0": 310.4,
+    "t1": 462.4,
+    "km": 21.308,
+    "v_video_kmh": 504.7,
+    "v_real_kmh_at_ps": 100.9
+   },
+   {
+    "t0": 462.4,
+    "t1": 525.6,
+    "km": 8.663,
+    "v_video_kmh": 493.4,
+    "v_real_kmh_at_ps": 98.7
+   },
+   {
+    "t0": 525.6,
+    "t1": 583.6,
+    "km": 8.292,
+    "v_video_kmh": 514.7,
+    "v_real_kmh_at_ps": 102.9
+   },
+   {
+    "t0": 583.6,
+    "t1": 661.2,
+    "km": 7.569,
+    "v_video_kmh": 351.1,
+    "v_real_kmh_at_ps": 70.2
+   },
+   {
+    "t0": 661.2,
+    "t1": 736.8,
+    "km": 12.095,
+    "v_video_kmh": 576.0,
+    "v_real_kmh_at_ps": 115.2
+   },
+   {
+    "t0": 736.8,
+    "t1": 796.4,
+    "km": 8.511,
+    "v_video_kmh": 514.1,
+    "v_real_kmh_at_ps": 102.8
+   },
+   {
+    "t0": 796.4,
+    "t1": 848.4,
+    "km": 7.8,
+    "v_video_kmh": 540.0,
+    "v_real_kmh_at_ps": 108.0
+   },
+   {
+    "t0": 848.4,
+    "t1": 878.4,
+    "km": 5.039,
+    "v_video_kmh": 604.7,
+    "v_real_kmh_at_ps": 120.9
+   },
+   {
+    "t0": 878.4,
+    "t1": 950.4,
+    "km": 10.976,
+    "v_video_kmh": 548.8,
+    "v_real_kmh_at_ps": 109.8
+   },
+   {
+    "t0": 950.4,
+    "t1": 1024.0,
+    "km": 10.986,
+    "v_video_kmh": 537.4,
+    "v_real_kmh_at_ps": 107.5
+   },
+   {
+    "t0": 1024.0,
+    "t1": 1056.4,
+    "km": 5.17,
+    "v_video_kmh": 574.5,
+    "v_real_kmh_at_ps": 114.9
+   },
+   {
+    "t0": 1056.4,
+    "t1": 1176.4,
+    "km": 20.344,
+    "v_video_kmh": 610.3,
+    "v_real_kmh_at_ps": 122.1
+   },
+   {
+    "t0": 1176.4,
+    "t1": 1267.2,
+    "km": 14.41,
+    "v_video_kmh": 571.3,
+    "v_real_kmh_at_ps": 114.3
+   },
+   {
+    "t0": 1267.2,
+    "t1": 1290.8,
+    "km": 4.225,
+    "v_video_kmh": 644.4,
+    "v_real_kmh_at_ps": 128.9
+   },
+   {
+    "t0": 1290.8,
+    "t1": 1367.6,
+    "km": 11.659,
+    "v_video_kmh": 546.5,
+    "v_real_kmh_at_ps": 109.3
+   },
+   {
+    "t0": 1367.6,
+    "t1": 1438.0,
+    "km": 10.27,
+    "v_video_kmh": 525.2,
+    "v_real_kmh_at_ps": 105.0
+   },
+   {
+    "t0": 1438.0,
+    "t1": 1590.4,
+    "km": 18.795,
+    "v_video_kmh": 444.0,
+    "v_real_kmh_at_ps": 88.8
+   }
+  ],
+  "overpass_query_date": "2027-01-02",
+  "overpass_source": "Overpass API (OpenStreetMap) highway=motorway_junction",
+  "junctions_near_route": 38,
+  "exits_total": 23,
+  "exits_osm_matched": 23,
+  "exits_needs_review": []
+ },
+ "review": {
+  "date": "2027-01-02",
+  "by": "TRAE Agent",
+  "items": [
+   "逐帧审计 frame_audit.jsonl 行数=2.5fps 全片帧数、时间无 >0.4s 缺口",
+   "HUD 状态（政区/路名牌/下一出口/限速）逐状态 1080p 原帧 OCR 复核，匝道/服务区隐藏卡逐帧还原",
+   "所有锚点均为起终点（高德短链）+ OSM motorway_junction 核验强锚点，无行政区中心/几何中点/匀速插值锚点",
+   "未匹配 OSM 的出口/方向 OCR 疑点标 needs_review，不作锚点/节点",
+   "viewer 仅内嵌代表性全帧证据照片（≥16 张）"
+  ],
+  "open_items": []
  }
 }

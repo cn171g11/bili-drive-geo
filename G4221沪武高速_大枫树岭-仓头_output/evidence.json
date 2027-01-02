@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 2.52,
+  "title": "片头卡片（非路线）",
+  "desc": "t=2.5s 片头标题/提示画面；片头段 0–7.2s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 5.4,
+  "title": "片头提示卡（非路线）",
+  "desc": "t=5.4s 片头转载提示/标题画面；非行车路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_road",
+  "t": 9.6,
+  "title": "路名牌：G42 沪武高速（上海方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G42 / 道路 沪武高速 / 方向 上海方向；区间 8.8–871.2s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 60.6,
+  "title": "下一出口 598 大别山南站",
+  "desc": "HUD 下一出口卡：「下一出口：598大别山南站」；可见区间 [[7.6, 61.6]]；通过 t=61.6（±0.4s）；OSM node/5252712998 name=大别山南 ref=598 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_exit",
+  "t": 377.0,
+  "title": "下一出口 560 岳西北枢纽",
+  "desc": "HUD 下一出口卡：「下一出口：560岳西枢纽 G35 济广高速」；可见区间 [[125.6, 378.0]]；通过 t=378.0（±0.4s）；OSM node/7246407969 name=岳西北 ref=560 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_exit",
+  "t": 671.8,
+  "title": "下一出口 519 青草枢纽",
+  "desc": "HUD 下一出口卡：「下一出口:519青草枢纽 S21 安庆支线」；可见区间 [[584.4, 672.8]]；通过 t=672.8（±0.4s）；OSM node/11229814165 name=青草 ref=519 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_service",
+  "t": 751.2,
+  "title": "服务区卡：音草服务区",
+  "desc": "HUD 左下卡片显示「音草服务区」(音草服务区 Qingcao Service Area)，区间 745.6–756.8s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_service",
+  "t": 763.2,
+  "title": "服务区卡：青单服务区",
+  "desc": "HUD 左下卡片显示「青单服务区」(青单服务区 Qingcao Service Area)，区间 756.8–769.6s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_exit",
+  "t": 822.2,
+  "title": "下一出口 500 范岗站",
+  "desc": "HUD 下一出口卡：「下一出口：500范岗站 G206」；可见区间 [[704.8, 743.2], [776.0, 823.2]]；通过 t=823.2（±0.4s）；OSM node/11229814222 name=范岗 ref=500 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 856.6,
+  "title": "下一出口 494 桐城南枢纽",
+  "desc": "HUD 下一出口卡：「下一出口：494 桐城南枢纽 G42 S27 12 合安高速 安东高速」；可见区间 [[823.2, 857.6]]；通过 t=857.6（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_road",
+  "t": 872.0,
+  "title": "路名牌：G42 共线段：合安高速/沪武高速（合肥方向/上海方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G42 / 道路 合安高速/沪武高速 / 方向 合肥方向/上海方向；区间 871.2–1118.0s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_exit",
+  "t": 966.2,
+  "title": "下一出口 96 吕亭南枢纽",
+  "desc": "HUD 下一出口卡：「下一出口:96吕亭枢纽 GO321 德上高速」；可见区间 [[919.6, 967.2]]；通过 t=967.2（±0.4s）；OSM node/2250998639 name=吕亭南 ref=96 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_exit",
+  "t": 1117.0,
+  "title": "下一出口 62 马堰枢纽",
+  "desc": "HUD 下一出口卡：「下一出口:62 马堰枢纽 G4221 沪武高速 京台高速」；可见区间 [[1094.8, 1118.0]]；通过 t=1118.0（±0.4s）；OSM node/3032181267 name=马堰 ref=62 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_road",
+  "t": 1118.8,
+  "title": "路名牌：G42 沪武高速（上海方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G42 / 道路 沪武高速 / 方向 上海方向；区间 1118.0–1569.2s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_exit",
+  "t": 1370.6,
+  "title": "下一出口 411 槐林站",
+  "desc": "HUD 下一出口卡：「下一出口：411槐林站 S450」；可见区间 [[1264.8, 1371.6]]；通过 t=1371.6（±0.4s）；OSM node/12136004600 name=槐林 ref=411 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 1559.0,
+  "title": "下一出口 380 石涧枢纽",
+  "desc": "HUD 下一出口卡：「下一出口：380石涧枢纽 G4221 S22 S30 沪武高速 天天高速 铜商高速」；可见区间 [[1459.2, 1549.2], [1556.4, 1560.0]]；通过 t=1560.0（±0.4s）；OSM node/8696546655 name=石涧 ref=380 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_road",
+  "t": 1570.0,
+  "title": "路名牌：S11 巢黄高速（黄山方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 S11 / 道路 巢黄高速 / 方向 黄山方向；区间 1569.2–1629.2s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_service",
+  "t": 1622.8,
+  "title": "服务区卡：仓头服务区",
+  "desc": "HUD 左下卡片显示「仓头服务区」(仓头服务区 Cangtou Service Area)，区间 1616.4–1629.2s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_end",
+  "t": 1628.8,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1628.8s 最后行车画面；终点锚点 t=1629.2s s=234.29 km（高德路线短链解析终点，31.376329,117.951483）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1631.6,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1631.6s 片尾卡片/黑场；片尾段 1629.2–1640s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

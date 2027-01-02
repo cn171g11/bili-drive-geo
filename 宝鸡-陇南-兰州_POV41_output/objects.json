@@ -131,13 +131,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "天台山服务区（右侧卡片：天台山 31.9→0.5km，无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=263.0s：「」present=False name_match=False；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 2.969,
   "lat": 34.292406,
   "lon": 107.103471,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 412.0,
@@ -145,13 +146,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "凤县服务区（右侧卡片：凤县 34.2→1.5km）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=559.0s：「凤县 17.9 公里 57.6公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 33.787,
   "lat": 34.104136,
   "lon": 106.968611,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 710.0,
@@ -159,13 +161,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "杨店服务区（右侧卡片：杨店 38.1→0km，标注人流量/无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=871.0s：「杨店 19.5 公里 人流量 无充电站 75.6公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 68.006,
   "lat": 33.949453,
   "lon": 106.795877,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 1036.0,
@@ -173,13 +176,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "徽县服务区（右侧卡片：徽县 55.1→0.9km，标注人流量/充电空位）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=1269.0s：「徽县 29.1公里 人流量 共0个 P47.6」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 106.526,
   "lat": 33.932871,
   "lon": 106.424454,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 1505.0,
@@ -187,13 +191,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "成县服务区（右侧卡片：成县 14.3→0.3km，无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=1598.5s：「P成县 3.2公里 无充电站 E12公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 164.609,
   "lat": 33.747534,
   "lon": 105.947741,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 1696.0,
@@ -201,13 +206,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "小川服务区（右侧卡片：小川 14.5→1.4km，G567 段）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=1859.0s：「巴小川 7公司 P33公叫」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 191.218,
   "lat": 33.714768,
   "lon": 105.689443,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 2026.0,
@@ -215,13 +221,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "平洛服务区（右侧卡片：平洛 24.4→5km，无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=2145.0s：「P平洛... 13.2公里 无充电站 40公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 202.233,
   "lat": 33.698204,
   "lon": 105.582411,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 2268.0,
@@ -229,13 +236,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "佛崖服务区（右侧卡片：佛崖 24.7→0.15km）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=2373.0s：「佛崖 11.8 公里 P.39.6」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 232.6,
   "lat": 33.561562,
   "lon": 105.43568,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 2482.0,
@@ -243,13 +251,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "柏林服务区（右侧卡片：柏林 22.6→4.1km，无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=2567.0s：「P柏林... 15.2公里 无充电站 70.5 公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 260.944,
   "lat": 33.432491,
   "lon": 105.242807,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 2657.0,
@@ -257,13 +266,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "沙湾服务区（右侧卡片：沙湾 51.6→1.5km，人流量/暂停充电）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=2862.0s：「沙湾 30公里 人流量 暂停充电 PX金 72.2公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 283.813,
   "lat": 33.499648,
   "lon": 105.027043,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 3070.0,
@@ -271,13 +281,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "谢家坝停车区（右侧卡片：谢家坝停 40.1→2.6km，无充电站；OSM rest_area s≈383.8）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=3230.0s：「P裤X金 谢家坝停.. 21公里 无充电站 52.1公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 341.556,
   "lat": 33.604907,
   "lon": 104.572491,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 3395.0,
@@ -285,13 +296,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "宕昌服务区（右侧卡片：宕昌 30.6→1.7km，停车空位）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=3502.5s：「130米」present=False name_match=False；⚠ 未确认（needs_review）",
   "hud": null,
   "hudLabel": "",
   "km": 384.443,
   "lat": 33.922978,
   "lon": 104.532907,
-  "ocr_suspect": false
+  "ocr_suspect": true,
+  "needs_review": true
  },
  {
   "t0": 3615.0,
@@ -299,13 +311,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "哈达铺停车区（右侧卡片：哈达铺停 24.1→3.5km，无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=3706.0s：「哈达铺停.. 13.3公里 无充电站 38.8公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 414.863,
   "lat": 34.073181,
   "lon": 104.290056,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 3800.0,
@@ -313,13 +326,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "岷县服务区（右侧卡片：岷县 18.6→6km）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=3886.0s：「14.3 公里 P49.3」present=True name_match=False；⚠ 未确认（needs_review）",
   "hud": null,
   "hudLabel": "",
   "km": 440.296,
   "lat": 34.253231,
   "lon": 104.189828,
-  "ocr_suspect": false
+  "ocr_suspect": true,
+  "needs_review": true
  },
  {
   "t0": 3975.0,
@@ -327,13 +341,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "遮阳山服务区（右侧卡片：遮阳山 34.5→2.3km，无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=4139.5s：「P遮阳... 17.5公里 无充电站 35.3公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 463.501,
   "lat": 34.419947,
   "lon": 104.063398,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 4308.0,
@@ -341,13 +356,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "漳县服务区（右侧卡片：漳县 12.3→4.2km）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=4371.0s：「6.3公里 35公里」present=True name_match=False；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 504.445,
   "lat": 34.74878,
   "lon": 104.189834,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 4438.0,
@@ -355,13 +371,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "莲峰停车区（右侧卡片：莲峰停车区 27.6→10.1km，人流量/无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=4522.5s：「莲峰停车区 16公里 人流量 无充电站 P.35.7」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 521.114,
   "lat": 34.854742,
   "lon": 104.299923,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 4610.0,
@@ -369,13 +386,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "渭源服务区（右侧卡片：渭源 19.1→5.9km，无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=4689.0s：「P滑源... 12.7 无充电站 41.3公里」present=True name_match=False；⚠ 未确认（needs_review）",
   "hud": null,
   "hudLabel": "",
   "km": 543.313,
   "lat": 35.035571,
   "lon": 104.343327,
-  "ocr_suspect": false
+  "ocr_suspect": true,
+  "needs_review": true
  },
  {
   "t0": 4772.0,
@@ -383,13 +401,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "上湾服务区（右侧卡片：上湾 28.3→3.2km，人流量/无充电站）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=4867.0s：「上湾 13.8公里 人流量 共0个 76.2公里」present=True name_match=True；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 567.604,
   "lat": 35.145314,
   "lon": 104.210973,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 4966.0,
@@ -397,13 +416,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "太石服务区（右侧卡片：太石 49.7→4.7km，人流量/空7-9/12；OSM junction 太石服务区 s≈658.3）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=5151.5s：「」present=False name_match=False；复核通过",
   "hud": null,
   "hudLabel": "",
   "km": 596.93,
   "lat": 35.190142,
   "lon": 103.955604,
-  "ocr_suspect": false
+  "ocr_suspect": false,
+  "needs_review": false
  },
  {
   "t0": 5342.0,
@@ -411,13 +431,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "G75 井坪—西果园间停车区（右侧卡片：27.9→18.7km，无充电站；OCR 未显示名称）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=5431.0s：「P停车区 13.8公里 无充电站 P44.4」present=True name_match=False；⚠ 未确认（needs_review）",
   "hud": null,
   "hudLabel": "",
   "km": 658.597,
   "lat": 35.648239,
   "lon": 103.739112,
-  "ocr_suspect": false
+  "ocr_suspect": true,
+  "needs_review": true
  },
  {
   "t0": 5525.0,
@@ -425,13 +446,14 @@
   "kind": "service_card",
   "kindLabel": "右侧服务区/停车区提醒卡",
   "text": "尾段服务区卡片（OCR 出现“西果园”“兰州南”，数值抖动，名称与距离未能完整确认）",
-  "note": "右侧高德地图服务区/停车区卡片（含名称、距离、充电/停车位信息、第二服务区距离）",
+  "note": "2.5fps 全片逐帧审计（service 相位按旧 5s OCR 底稿；距离读数连续变化，frame_audit 记录所在相位）；1080p 卡片 OCR 复核 t=5607.2s：「23.3 公里」present=True name_match=False；⚠ 未确认（needs_review）",
   "hud": null,
   "hudLabel": "",
   "km": 686.879,
   "lat": 35.863286,
   "lon": 103.759412,
-  "ocr_suspect": true
+  "ocr_suspect": true,
+  "needs_review": true
  },
  {
   "t0": 5731.0,

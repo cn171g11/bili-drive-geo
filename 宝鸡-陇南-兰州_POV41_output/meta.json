@@ -1,14 +1,14 @@
 {
  "bvid": "BV1oe2vzfEMJ",
- "title": "跨区自驾POV No.41：宝鸡→陇南→兰州（陕西省宝鸡市渭滨区→甘肃省兰州市七里河区）",
+ "title": "跨区自驾POV No.41：宝鸡→陇南→兰州（陕西省宝鸡市渭滨区→甘肃省兰州市七里河区）（重审：2.5fps 逐帧审计版）",
  "record_date": "2026-04-05",
  "desc": "2026年4月5日陕西省、甘肃省境内自驾：宝鸡→陇南→兰州（陕西省宝鸡市渭滨区→甘肃省兰州市七里河区）。\n\n途径：陕西省宝鸡市（渭滨区、凤县）；甘肃省陇南市（两当县、徽县、成县、康县、武都区、宕昌县），定西市（岷县、漳县、陇西县、渭源县、临洮县），兰州市（七里河区）。\n\n行径：G85银昆高速、陕高速S28眉凤高速、甘高速S60凤同高速、G7011十天高速、567国道、G8513平绵高速、G75兰海高速。\n\n并线：甘高速S01大兰州环线、G1816乌玛高速。\n\n注：本视频中，甘高速S60凤同高速，由凤县（陕西）至同仁（青海），目前，先期建设凤县至合作段，部分路段已通车。视频中编号为甘高速S10，名称为凤合高速。现甘高速S10为正在规划建设中的张掖至马鬃山高速公路，简称张马高速。",
  "parts": [
   {
    "p": 1,
-   "start_s": 0.0,
-   "end_s": 5746.0,
-   "duration_s": 5747.0
+   "start_s": 0,
+   "end_s": 5746,
+   "duration_s": 5747
   }
  ],
  "part_offsets": [
@@ -36,7 +36,7 @@
   "windows": "站点红标切换时刻 0.5s 复采；片头/片尾 4fps；玉井—高家堡段逐秒 OCR 复核",
   "marks100": "无 0.1km 里程读数，marks100=[]（底部进度条为 48 站示意，非等距公里尺）；不编造百米点"
  },
- "source_notes": "路线：Overpass OSM 高速/国道有向图（G85/S28/S10/S60/G7011/G567/G8513/G75 + links）Dijkstra 寻路 703.58km（宝鸡南主线→西果园）+ 宝鸡南入口匝道 OSM motorway_link 2.80km + 西果园→兰州南 G75 主线/匝道 3.82km + 兰州南→晏家坪 OSRM 6.48km = 716.67km（作者标注 约717km，差 -0.05%）。站点/互通：OSM motorway_junction（ref/name）+ 服务区卡片距离校准（太石服务区、谢家坝停车区等）；OSM 缺失/无名的站点（宝鸡南入口、李家河、栗川、纸坊、武都、路园、玉井、高家堡、辛店、安家嘴、兰州南等）按 OSM 无名互通节点 ref、镇/村节点投影与服务区距离曲线定位并在 exits/nodes 中逐条注明。高德/百度/腾讯 MCP 地理编码接口本次不可用（超时），未用于节点落点；OSM 无名节点以 OSM 坐标 + 备注来源为 osm。",
+ "source_notes": "路线：Overpass OSM 高速/国道有向图（G85/S28/S10/S60/G7011/G567/G8513/G75 + 400m link）Dijkstra + 宝鸡南入口/兰州南 link + OSRM 城市段 = 716.67 km（片头约717km，差 -0.05%）；无行政区中心/几何中点 waypoint。重审（2027-01-02）：1080p 最高流全片 2.5fps 逐帧审计 14367 帧；底部进度条红标 0.4s 过站时刻；48 站经 Overpass 逐一核验 42 个 OSM 节点、34 个直接 name/ref 通过（其余标 needs_review 不作锚点）；旧 10s 均匀插值弱锚点已删除；未核实站点与片尾终点标 needs_review。",
  "hud_layout_choice": "非 G92 面板版式：sec.hud 为文本摘要（无 0.1km 数值读数）；clean_dataset 走通用分支（generic_text_only）",
  "ocr_clean": {
   "applied": true,
@@ -48,18 +48,189 @@
  },
  "qc_summary": {
   "dur_s": 5746,
-  "video_seconds": 5746.46,
   "total_km": 716.671,
-  "official_km": 717.0,
+  "official_km": 717,
   "playback_speed": 5.0,
   "playback_speed_estimated": false,
-  "route_note": "OSM 有向图 + OSRM 路线 716.67km，与片头“约717km”一致（-0.05%）；主线 703.58km（成县→小川段 G567 货车缓行、玉井—临洮段经服务区距离校准）",
-  "frame_plan": "01 通用抽帧计划（15s/4s 规划）；实际 HUD 采集采用 5s 全片 1150 帧 + 红标 0.5s 复采 + 片头/片尾 4fps + 逐秒复查片段",
-  "km_total": 716.671,
   "station_count": 48,
-  "service_area_count": 22,
   "region_count": 14,
-  "speed_warn_kmh": 130.0,
-  "speed_warn_note": "路段限速 120 km/h（G75 兰海高速临洮—兰州段）；考虑片头标注 5.0X 为标称值及红标 0.5s 采样/服务区距离 ±0.1km 分辨率误差，速度尖峰预警阈值取 130 km/h，超过者均保留预警（clamp-mode=warn，不做静默修改）"
+  "anchor_count": 38,
+  "strong_anchor_count": 35,
+  "max_speed_kmh": 128.6,
+  "mean_speed_kmh": 89.8,
+  "speed_spike_count": 0,
+  "frame_audit_frames": 14367,
+  "stations_verified_direct": 34,
+  "stations_needs_review": 14,
+  "needs_review": [
+   "#10 李家河",
+   "#11 栗川",
+   "#15 纸坊",
+   "#18 望子关",
+   "#22 武都",
+   "#26 宕昌东",
+   "#35 路园",
+   "#38 玉井",
+   "#39 玉井",
+   "#40 高家堡",
+   "#43 辛店",
+   "#44 安家嘴",
+   "#47 兰州南",
+   "#48 晏家坪",
+   "站点终点：晏家坪未显示驶过（片尾淡出）"
+  ]
+ },
+ "download": {
+  "tool_preferred": "yt-dlp",
+  "yt_dlp_attempt": {
+   "cmd": "yt-dlp --no-playlist --skip-download --print ...",
+   "returncode": 1,
+   "stdout": "",
+   "stderr": "ERROR: [BiliBili] 1oe2vzfEMJ: Unable to download webpage: HTTP Error 412: Precondition Failed (caused by <HTTPError 412: Precondition Failed>)\n"
+  },
+  "fallback_reason": "yt-dlp 访问 B 站网页/接口失败（HTTP 412 风控或不可用），回退 bili_download.py 枚举全部流并取最高分辨率/最高码率流",
+  "selected_stream": {
+   "tool": "bili_download.py",
+   "qn": 80,
+   "qn_label": "1080P",
+   "codec": "avc",
+   "codecid": 7,
+   "codec_str": "avc1.640032",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "bandwidth_mbps": 3.45
+  },
+  "ffprobe": {
+   "codec": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "avg_frame_rate": "30/1",
+   "bit_rate": "822",
+   "stream_duration": "5746.457438",
+   "nb_frames": null,
+   "duration": 5746.457438,
+   "size_bytes": 2478797454,
+   "format_bit_rate": "3450887"
+  },
+  "resolution_check": "1920x1080 duration=5746.457438s"
+ },
+ "frame_audit": {
+  "fps": 2.5,
+  "interval_s": 0.4,
+  "frames": 14367,
+  "time_coverage": [
+   0.0,
+   5746.4
+  ],
+  "actual_video_duration_s": 5746.457,
+  "tail_gap_s": 0.057,
+  "max_gap_s": 0.4,
+  "file": "frame_audit.jsonl",
+  "purpose": "全片 ≤0.4s 逐帧审阅与 OSINT 注释（铁律 1/2）",
+  "fields": [
+   "t",
+   "f",
+   "h",
+   "phase",
+   "hud",
+   "scene",
+   "osint",
+   "confidence",
+   "needs_review",
+   "rv",
+   "note"
+  ],
+  "review": {
+   "reviewed_by": "TRAE Agent（多模态关键帧复核 + OSINT + 脚本逐帧特征/红标检测）",
+   "date": "2027-01-02",
+   "method": "2.5fps 全片流式解码逐帧画面特征与帧哈希；底部进度条红标逐帧 x 坐标检测→槽位跳变过站时刻（±0.4s）；旧逐秒 HUD 底稿经 1080p 裁剪 OCR 逐状态抽核（政区/盾牌/限速/服务区卡）；Overpass 48 站节点逐一核验；全帧证据照片人工/VLM 复核"
+  },
+  "hud_timing_note": "政区/盾牌/限速/服务区卡相位边界沿用原逐秒底稿（原 5s OCR，±5s；已逐状态 1080p OCR 复核标签，不准确/未确认项标 needs_review）；底部进度条站点过站时刻由本次 2.5fps 红标检测重新给出（±0.4s）"
+ },
+ "evidence_count": 24,
+ "route_verify": {
+  "source": "路线保持原 Overpass OSM 高速/国道有向图 Dijkstra（G85/S28/S10/S60/G7011/G567/G8513/G75 + links）+ OSM link + OSRM 城市段；起终点/途经点不含行政区中心或城市中心 POI",
+  "route_engine": "osm+osrm",
+  "km_total": 716.671,
+  "official_km": 717,
+  "official_diff_pct": -0.05,
+  "stations_total": 48,
+  "stations_osm_node_found": 42,
+  "stations_verified_direct": 34,
+  "stations_needs_review": [
+   "#10 李家河（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#11 栗川（OSM 节点名称“”与站名“栗川”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#15 纸坊（OSM 节点名称“”与站名“纸坊”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#18 望子关（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#22 武都（OSM 节点名称“”与站名“武都”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#26 宕昌东（OSM 节点名称“临江铺”与站名“宕昌东”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#35 路园（OSM 节点名称“”与站名“路园”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#38 玉井（OSM 节点名称“临洮南”与站名“玉井”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#39 玉井（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#40 高家堡（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#43 辛店（OSM 节点名称“”与站名“辛店”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#44 安家嘴（OSM 节点名称“”与站名“安家嘴”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#47 兰州南（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#48 晏家坪（未找到 OSM motorway_junction 节点）"
+  ],
+  "anchor_strong_verified": 34,
+  "note": "重审删除旧 10s 均匀线性插值弱锚点，仅保留起终点/视频边界 + Overpass OSM name/ref 直接核验通过的站点强锚点；未核实站点保留在 exits/nodes 并标 needs_review，不作锚点"
+ },
+ "hud_verify": {
+  "regions": {
+   "total": 14,
+   "ok": 14
+  },
+  "shield_hudTop": {
+   "total": 13,
+   "ok": 12
+  },
+  "limits": {
+   "total": 70,
+   "ok": 66,
+   "corrected_segments": 4
+  },
+  "services": {
+   "total": 22,
+   "ok": 17
+  },
+  "nodes": {
+   "total": 48,
+   "osm_found": 42,
+   "verified": 34
+  }
+ },
+ "review": {
+  "date": "2027-01-02",
+  "by": "TRAE Agent",
+  "items": [
+   "全片 2.5fps 逐帧审计 frame_audit.jsonl 行数=网格帧数（14367），尾部间隔 0.06s≤0.4s",
+   "底部进度条红标逐帧检测 → 47 次槽位跳变=47 站过站时刻（±0.4s），与旧 0.5s 值差 ≤0.4s",
+   "旧逐秒 HUD 底稿逐状态 1080p 裁剪 OCR 复核（政区/盾牌/限速/服务区卡），未确认项标 needs_review",
+   "48 站逐一 Overpass 节点核验；未直接 name/ref 匹配者标 needs_review 且不作锚点",
+   "删除旧 10s 均匀线性插值弱锚点 646 个；锚点仅起终点/视频边界+已核验站点强锚点",
+   "viewer 仅内嵌代表性全帧证据照片（24 张 ≥16）"
+  ],
+  "open_items": [
+   "#10 李家河（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#11 栗川（OSM 节点名称“”与站名“栗川”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#15 纸坊（OSM 节点名称“”与站名“纸坊”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#18 望子关（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#22 武都（OSM 节点名称“”与站名“武都”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#26 宕昌东（OSM 节点名称“临江铺”与站名“宕昌东”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#35 路园（OSM 节点名称“”与站名“路园”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#38 玉井（OSM 节点名称“临洮南”与站名“玉井”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#39 玉井（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#40 高家堡（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#43 辛店（OSM 节点名称“”与站名“辛店”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#44 安家嘴（OSM 节点名称“”与站名“安家嘴”不一致；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#47 兰州南（未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项）",
+   "#48 晏家坪（未找到 OSM motorway_junction 节点）",
+   "终点站晏家坪未显示驶过（片尾淡出，位置取路线终点 needs_review）",
+   "旧限速底稿与 1080p OCR 抽核不一致 4 段，已按多帧抽样修正/标 needs_review（见 limits.json）",
+   "服务区卡相位 OCR 复核未确认 5 段（见 objects.json note）"
+  ]
  }
 }

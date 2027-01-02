@@ -1,0 +1,154 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 4.34,
+  "title": "片头卡片（非路线）",
+  "desc": "t=4.3s 片头标题/提示画面；片头段 0–12.4s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 9.3,
+  "title": "片头提示卡（非路线）",
+  "desc": "t=9.3s 片头转载提示/标题画面；非行车路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_limit",
+  "t": 12.5,
+  "title": "限速牌：120 km/h",
+  "desc": "HUD 中下限速圆牌 OCR：120 km/h（t=12s 起，2.5fps 二值掩码状态分段）；区间内逐帧见 frame_audit。",
+  "tag": "limit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 65.4,
+  "title": "下一出口 718 段宅枢纽",
+  "desc": "HUD 下一出口卡：「下—出口:718 段宅枢纽 S49 新扬高速」；可见区间 [[12.4, 66.4]]；通过 t=66.4（±0.4s）；OSM node/3016500812 name=段宅枢纽 ref=718 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_service",
+  "t": 144.6,
+  "title": "服务区卡：新沂服务区",
+  "desc": "HUD 左下卡片显示「新沂服务区」(新沂服务区 Xinyi Service Area)，区间 138.4–150.8s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_limit",
+  "t": 154.5,
+  "title": "限速牌：120 km/h",
+  "desc": "HUD 中下限速圆牌 OCR：120 km/h（t=154s 起，2.5fps 二值掩码状态分段）；区间内逐帧见 frame_audit。",
+  "tag": "limit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_region",
+  "t": 183.8,
+  "title": "政区：江苏省宿迁市沭阳县",
+  "desc": "HUD 顶部政区牌 OCR：江苏省宿迁市沭阳县（簇 154 次读数；全帧复核「江苏省宿迁市沭阳县」）；区间 182.8–543.2s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_exit",
+  "t": 217.0,
+  "title": "下一出口 739 潼阳站",
+  "desc": "HUD 下一出口卡：「下一出口:739 潼阳站」；可见区间 [[102.8, 134.0], [154.8, 218.0]]；通过 t=218.0（±0.4s）；OSM node/1217375991 name=潼阳 ref=739 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_region",
+  "t": 544.2,
+  "title": "政区：江苏省淮安市",
+  "desc": "HUD 顶部政区牌 OCR：江苏省淮安市（簇 184 次读数；全帧复核「江苏省淮安市」）；区间 543.2–989.6s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 617.8,
+  "title": "下一出口 802 刘老庄站",
+  "desc": "HUD 下一出口卡：「下一出口:802 刘老庄站」；可见区间 [[421.6, 618.8]]；通过 t=618.8（±0.4s）；OSM node/10598478096 name=刘老庄 ref=802 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_exit",
+  "t": 811.4,
+  "title": "下一出口 832 淮安站",
+  "desc": "HUD 下一出口卡：「下一出口:832 淮安站 G233」；可见区间 [[722.8, 812.4]]；通过 t=812.4（±0.4s）；OSM node/2018833113 name=淮安 ref=832 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_region",
+  "t": 990.6,
+  "title": "政区：江苏省扬州市",
+  "desc": "HUD 顶部政区牌 OCR：江苏省扬州市（簇 296 次读数；全帧复核「江苏省扬州市」）；区间 989.6–1731.6s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_exit",
+  "t": 992.2,
+  "title": "下一出口 860 宝应北站",
+  "desc": "HUD 下一出口卡：「下一出口：860宝应泾河站 S414」；可见区间 [[954.0, 993.2]]；通过 t=993.2（±0.4s）；OSM node/2020500085 name=宝应北 ref=860 距路线 0.0m；匹配 ref（名称OCR不一致/缺失，按出口编号+顺序匹配）；Overpass 2027-01-02 查询 highway=mo",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_exit",
+  "t": 1257.4,
+  "title": "下一出口 899 高邮界首站",
+  "desc": "HUD 下一出口卡：「下一出口：899高邮界首站 S332」；可见区间 [[1130.4, 1258.4]]；通过 t=1258.4（±0.4s）；OSM node/12362042664 name=高邮界首 ref=899 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_exit",
+  "t": 1521.4,
+  "title": "下一出口 939 高邮八桥站",
+  "desc": "HUD 下一出口卡：「下一出口：939高邮八桥站 S352」；可见区间 [[1470.8, 1522.4]]；通过 t=1522.4（±0.4s）；OSM node/2536510497 name=高邮八桥 ref=939 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 1712.2,
+  "title": "下一出口 968 江都东站",
+  "desc": "HUD 下一出口卡：「下一出口：968 3江都东站 G328」；可见区间 [[1669.2, 1713.2]]；通过 t=1713.2（±0.4s）；OSM node/1094938945 name=江都东 ref=968 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_region",
+  "t": 1732.6,
+  "title": "政区：江苏省徐州市新沂市",
+  "desc": "HUD 顶部政区牌 OCR：江苏省徐州市新沂市（簇 79 次读数；全帧复核「江苏省扬州市」）；区间 1731.6–1742.0s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_end",
+  "t": 1741.6,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1741.6s 最后行车画面；终点锚点 t=1742.0s s=262.14 km（高德路线短链解析终点，32.413723,119.627451）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_outro",
+  "t": 1750.0,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1750.0s 片尾卡片/黑场；片尾段 1742.0–1752s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

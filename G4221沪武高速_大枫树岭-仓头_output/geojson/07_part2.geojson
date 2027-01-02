@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","name":"part2","metadata":{"bvid":"BV1aNB9BAEgS","crs":"EPSG:4326","route_engine":"osrm","layer":"part2","count":0},"features":[]}
+{"type":"FeatureCollection","name":"part2","metadata":{"bvid":"BV1aNB9BAEgS","crs":"EPSG:4326","route_engine":"osrm（OSRM 公共路由 / OSM 数据；起终点/途经点来自作者简介高德路线短链解析）","layer":"part2","count":0},"features":[]}

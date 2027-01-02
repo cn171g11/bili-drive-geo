@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 2.52,
+  "title": "片头卡片（非路线）",
+  "desc": "t=2.5s 片头标题/提示画面；片头段 0–7.2s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 5.4,
+  "title": "片头提示卡（非路线）",
+  "desc": "t=5.4s 片头转载提示/标题画面；非行车路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_start",
+  "t": 7.7,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=辽宁省盘锦市盘山县；road=G16/G45 共线段：丹锡高速/奈营高速（锦州方向）；limit=隐藏；起点锚点 s=0（高德路线短链解析坐标 41.219013,121.942756）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 11.4,
+  "title": "下一出口  营高连",
+  "desc": "HUD 下一出口卡：「下一出口：223 G1 G45 513 营高连 京哈高速」；可见区间 [[7.6, 12.4]]；通过 t=12.4（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_road",
+  "t": 13.2,
+  "title": "路名牌：G16 丹锡高速（锦州/锡林浩特方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G16 / 道路 丹锡高速 / 方向 锦州/锡林浩特方向；区间 12.4–31.2s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_road",
+  "t": 32.0,
+  "title": "路名牌：G1/G16 共线段：京哈高速/丹锡高速（北京方向/赤峰方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G1/G16 / 道路 京哈高速/丹锡高速 / 方向 北京方向/赤峰方向；区间 31.2–513.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_exit",
+  "t": 210.6,
+  "title": "下一出口 503 光辉站",
+  "desc": "HUD 下一出口卡：「下一出口：503光辉站 S320」；可见区间 [[32.0, 211.6]]；通过 t=211.6（±0.4s）；OSM node/2968210374 name=光辉 ref=503 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_exit",
+  "t": 389.4,
+  "title": "下一出口 476 明字屯互通",
+  "desc": "HUD 下一出口卡：「下一出口:476 明字屯互通 G25 12 锦高速」；可见区间 [[357.6, 390.4]]；通过 t=390.4（±0.4s）；OSM node/941219182 name=明字屯 ref=476 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_region",
+  "t": 440.6,
+  "title": "政区：辽宁省锦州市太和区",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省锦州市太和区（簇 57 次读数；全帧复核「辽宁省锦州市太和区」）；区间 439.6–584.0s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 456.6,
+  "title": "下一出口 466 锦州东站",
+  "desc": "HUD 下一出口卡：「下一出口：466 锦州东站 S218」；可见区间 [[390.4, 457.6]]；通过 t=457.6（±0.4s）；OSM node/2254345812 name=锦州东 ref=466 距路线 0.1m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_road",
+  "t": 514.4,
+  "title": "路名牌：G1 京哈高速（北京方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G1 / 道路 京哈高速 / 方向 北京方向；区间 513.6–1581.2s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_exit",
+  "t": 615.0,
+  "title": "下一出口 442 南票站",
+  "desc": "HUD 下一出口卡：「下一出口：442南票站 S220」；可见区间 [[514.0, 616.0]]；通过 t=616.0（±0.4s）；OSM node/3420854949 name=南票 ref=442 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_exit",
+  "t": 833.0,
+  "title": "下一出口 416 葫芦岛站",
+  "desc": "HUD 下一出口卡：「下一出口:416 葫芦岛站」；可见区间 [[778.0, 834.0]]；通过 t=834.0（±0.4s）；OSM node/1657247717 name=葫芦岛 ref=416 距路线 0.1m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_region",
+  "t": 878.8,
+  "title": "政区：辽宁省葫芦岛市兴城市",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省葫芦岛市兴城市（簇 47 次读数；全帧复核「辽宁省葫芦点 岛市兴城市」）；区间 877.8–971.4s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_exit",
+  "t": 1061.0,
+  "title": "下一出口 380 沙后所站",
+  "desc": "HUD 下一出口卡：「下一出口：380沙后所站」；可见区间 [[938.0, 1062.0]]；通过 t=1062.0（±0.4s）；OSM node/3184431876 name=沙后所 ref=380 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 1175.8,
+  "title": "下一出口 361 绥中站",
+  "desc": "HUD 下一出口卡：「下一出口:361绥中站 G102」；可见区间 [[1062.0, 1176.8]]；通过 t=1176.8（±0.4s）；OSM node/13909773910 name=绥中 ref=361 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_region",
+  "t": 1391.8,
+  "title": "政区：辽宁省葫芦岛市",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省葫芦岛市（簇 17 次读数；全帧复核「辽宁省黄 岛市绥中心」）；区间 1390.8–1426.0s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_exit",
+  "t": 1523.8,
+  "title": "下一出口 306 东戴河站",
+  "desc": "HUD 下一出口卡：「下一出口：306东戴河站 G102」；可见区间 [[1366.4, 1524.8]]；通过 t=1524.8（±0.4s）；OSM node/14412489831 name=东戴河 ref=306 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_end",
+  "t": 1580.8,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1580.8s 最后行车画面；终点锚点 t=1581.2s s=232.93 km（高德路线短链解析终点，40.047260,119.811254）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1583.6,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1583.6s 片尾卡片/黑场；片尾段 1581.2–1592s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

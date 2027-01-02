@@ -1,0 +1,194 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 0.5,
+  "title": "片头标题卡（非路线）",
+  "desc": "0–5s 标题卡（宝鸡凤县·凤凰湖夜景+片名盾牌 G85/S28/S60/G7011/G567/G8513/G75/S01/G1816）；逐帧审计 phase=intro。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 6.0,
+  "title": "片头路线信息卡（非路线）",
+  "desc": "5.5–10s 信息卡：收录时间 2026-04-05 / 行驶里程约 717km / 驾驶时长约 8时57分 / 后期 5.0X 加速；逐帧审计 phase=intro。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_start",
+  "t": 10.5,
+  "title": "行程起点：宝鸡南收费站（G85银昆高速入口）",
+  "desc": "HUD：('渭滨区', 'G85', 'G85银昆高速入口', '80', '')；底部进度条红标位于起站；起点锚点 s=0（OSM 宝鸡南入口匝道）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_station",
+  "t": 96.8,
+  "title": "进度条站点 1/48：宝鸡南",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=97.6（±0.4s）；Overpass 2027-01-02 node/6586970905 name=宝鸡南 ref=601 距旧坐标 17.7m",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_region",
+  "t": 282.0,
+  "title": "政区：凤县",
+  "desc": "HUD 顶部黄框政区 OCR 复核：2.5fps 全片逐帧审计 + 1080p 裁剪 OCR 复核：t=295.0s 读「陕西省宝鸡市凤县 G85银昆高速」→ 陕西省宝鸡市凤县（score 0.847）；与旧政区一致；边界时刻沿用逐秒底稿（原 5s OCR ±5s，逐帧审计按逐秒状态标注）；t=280s 起（旧 5s OCR ±5s）。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_road",
+  "t": 331.5,
+  "title": "HUD 道路/盾牌：G85 银昆高速",
+  "desc": "HUD 顶部白框/右上盾牌 OCR 复核（1080p）：1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=331.5s：「陕西省宝鸡市凤县 G85银昆高速」/「国家高连 G85 PD 天台 银昆高速 9.6 0无」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_station",
+  "t": 549.2,
+  "title": "进度条站点 3/48：田坝",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=550.0（±0.4s）；Overpass 2027-01-02 node/6586898310 name=田坝枢纽 ref= 距旧坐标 43.8m",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_road",
+  "t": 800.5,
+  "title": "HUD 道路/盾牌：S28 陕高速S28眉凤高速",
+  "desc": "HUD 顶部白框/右上盾牌 OCR 复核（1080p）：1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=800.5s：「陕西省宝鸡市凤县 陕高速S28眉凤高速」/「S28 杨店 28. 眉凤高速 人流 0无」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_region",
+  "t": 1037.0,
+  "title": "政区：两当县",
+  "desc": "HUD 顶部黄框政区 OCR 复核：2.5fps 全片逐帧审计 + 1080p 裁剪 OCR 复核：t=1050.0s 读「甘肃省陇南市两当县 甘高速S60凤同高速」→ 甘肃省陇南市两当县（score 0.882）；与旧政区一致；边界时刻沿用逐秒底稿（原 5s OCR ±5s，逐帧审计按逐秒状态标注）；t=1035s 起（旧 5s OCR ±5s）。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_region",
+  "t": 1202.0,
+  "title": "政区：徽县",
+  "desc": "HUD 顶部黄框政区 OCR 复核：2.5fps 全片逐帧审计 + 1080p 裁剪 OCR 复核：t=1215.0s 读「甘肃省陇南市徽县 甘高速S60凤同高速」→ 甘肃省陇南市徽县（score 0.844）；与旧政区一致；边界时刻沿用逐秒底稿（原 5s OCR ±5s，逐帧审计按逐秒状态标注）；t=1200s 起（旧 5s OCR ±5s）。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_road",
+  "t": 1254.5,
+  "title": "HUD 道路/盾牌：S60 甘高速S60凤同高速",
+  "desc": "HUD 顶部白框/右上盾牌 OCR 复核（1080p）：1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=1254.5s：「甘肃省陇南市徽县 甘高速S60凤同高速」/「甘高连 S60 徽县 凤同高速 31.3」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_station",
+  "t": 1471.2,
+  "title": "进度条站点 10/48：李家河",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=1472.0（±0.4s）；Overpass 2027-01-02 90m 内未找到 motorway_junction 节点；needs_review：未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项；⚠ needs_review",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_station",
+  "t": 1492.4,
+  "title": "进度条站点 11/48：栗川",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=1493.2（±0.4s）；Overpass 2027-01-02 node/8857500680 name= ref= 距旧坐标 7.2m；needs_review：OSM 节点名称“”与站名“栗川”不一致；旧核验备注含投影/校准/插值/未显示等不确定项；⚠ needs_review",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_road",
+  "t": 1574.0,
+  "title": "HUD 道路/盾牌：G7011 G7011十天高速",
+  "desc": "HUD 顶部白框/右上盾牌 OCR 复核（1080p）：1080p 顶部黄框/白框/右上盾牌 OCR 复核 t=1574.0s：「甘肃省陇南市成县 G7011十天高速」/「家高速 G7011 十天高速 P成 6.3」；盾牌/道路与旧值一致；逐帧审计按逐秒底稿标注，边界 ±±5s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_station",
+  "t": 2111.2,
+  "title": "进度条站点 15/48：纸坊",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=2112.0（±0.4s）；Overpass 2027-01-02 node/4749626179 name= ref=613 距旧坐标 23.6m；needs_review：OSM 节点名称“”与站名“纸坊”不一致；旧核验备注含投影/校准/插值/未显示等不确定项；⚠ needs_review",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_station",
+  "t": 2384.4,
+  "title": "进度条站点 18/48：望子关",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=2385.2（±0.4s）；Overpass 2027-01-02 90m 内未找到 motorway_junction 节点；needs_review：未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项；⚠ needs_review",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_station",
+  "t": 2706.4,
+  "title": "进度条站点 21/48：马街",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=2707.2（±0.4s）；Overpass 2027-01-02 node/3664109425 name=马街 ref=401 距旧坐标 8.4m",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_station",
+  "t": 4665.2,
+  "title": "进度条站点 35/48：路园",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=4666.0（±0.4s）；Overpass 2027-01-02 node/5132821083 name= ref=157 距旧坐标 34.5m；needs_review：OSM 节点名称“”与站名“路园”不一致；旧核验备注含投影/校准/插值/未显示等不确定项；⚠ needs_review",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_sign",
+  "t": 5151.0,
+  "title": "实景：出口 80 临洮（康乐/临洮/冶力关）",
+  "desc": "旧版人工核对实景路牌（1080p 原帧逐帧审计覆盖）；出口80 对应 OSM 临洮 node/679101327 ref=80。",
+  "tag": "sign",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_station",
+  "t": 5154.8,
+  "title": "进度条站点 41/48：临洮",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=5155.6（±0.4s）；Overpass 2027-01-02 node/3203624684 name=临洮 ref=80 距旧坐标 1.1m",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_20_station",
+  "t": 5688.4,
+  "title": "进度条站点 47/48：兰州南",
+  "desc": "HUD 底部进度条红标槽位区间/过站 t=5689.2（±0.4s）；Overpass 2027-01-02 90m 内未找到 motorway_junction 节点；needs_review：未找到 OSM motorway_junction 节点；旧核验备注含投影/校准/插值/未显示等不确定项；⚠ needs_review",
+  "tag": "station",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_21_end",
+  "t": 5730.0,
+  "title": "行车末帧（兰州南→市区方向，片尾淡出前）",
+  "desc": "HUD：('七里河区', 'G75', 'G75兰海高速', '100', '')；t=5731s 淡出；晏家坪站未在片中显示驶过（needs_review）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_22_outro",
+  "t": 5733.0,
+  "title": "片尾：BGM 鸣谢卡（非路线）",
+  "desc": "5732.5–5736.25s BGM 鸣谢卡（City Pop Tokyo. 80's JAPANESE & Japanese City Pop）；逐帧审计 phase=outro。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_23_outro",
+  "t": 5738.0,
+  "title": "片尾：End 卡（非路线）",
+  "desc": "5736.5–5746s End 卡；逐帧审计 phase=outro。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

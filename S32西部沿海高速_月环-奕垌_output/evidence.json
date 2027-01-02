@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 1.82,
+  "title": "片头卡片（非路线）",
+  "desc": "t=1.8s 片头标题/提示画面；片头段 0–5.2s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 3.9,
+  "title": "片头提示卡（非路线）",
+  "desc": "t=3.9s 片头转载提示/标题画面；非行车路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_start",
+  "t": 5.7,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=广东省中山市；road=广澳高速（江门方向）；limit=隐藏；起点锚点 s=0（高德路线短链解析坐标 22.303124,113.421272）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 8.6,
+  "title": "下一出口 114 月环立交",
+  "desc": "HUD 下一出口卡：「下一出口：114月环立交 G94 G0425 广澳高速 珠三角环绒高选」；可见区间 [[7.6, 9.6]]；通过 t=9.6（±0.4s）；OSM node/915256154 name=月环立交 ref=114 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_road",
+  "t": 18.4,
+  "title": "路名牌：S32 西部沿海高速（阳江方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 S32 / 道路 西部沿海高速 / 方向 阳江方向；区间 17.6–1375.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_region",
+  "t": 84.6,
+  "title": "政区：广东省珠海市斗门区",
+  "desc": "HUD 顶部政区牌 OCR：广东省珠海市斗门区（簇 83 次读数；全帧复核「广东省珠海市斗门区」）；区间 83.6–280.0s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_exit",
+  "t": 111.0,
+  "title": "下一出口 14 斗门立交",
+  "desc": "HUD 下一出口卡：「下一出口：14斗门立交 S47 广佛江珠高速」；可见区间 [[58.8, 112.0]]；通过 t=112.0（±0.4s）；OSM node/915256117 name=斗门立交 ref=14 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_service",
+  "t": 213.4,
+  "title": "服务区卡：斗门服务区",
+  "desc": "HUD 左下卡片显示「斗门服务区」(斗门服务区 Doumen Service Area)，区间 205.2–221.6s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_region",
+  "t": 281.0,
+  "title": "政区：广东省江门市新会区",
+  "desc": "HUD 顶部政区牌 OCR：广东省江门市新会区（簇 58 次读数；全帧复核「广东省江门市新会区」）；区间 280.0–405.2s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 290.6,
+  "title": "下一出口 35 金门站",
+  "desc": "HUD 下一出口卡：「下一出口：35金门站 S270」；可见区间 [[256.0, 291.6]]；通过 t=291.6（±0.4s）；OSM node/2013006949 name=金门 ref=35 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_region",
+  "t": 406.2,
+  "title": "政区：广东省江门市台山市",
+  "desc": "HUD 顶部政区牌 OCR：广东省江门市台山市（簇 287 次读数；全帧复核「广东省江门市台 山市」）；区间 405.2–1064.8s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_exit",
+  "t": 474.2,
+  "title": "下一出口 60 都斛站",
+  "desc": "HUD 下一出口卡：「下一出口:60 都斛站 G228」；可见区间 [[335.2, 475.2]]；通过 t=475.2（±0.4s）；OSM node/8020674555 name=都斛 ref=60 距路线 10.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_exit",
+  "t": 667.8,
+  "title": "下一出口 82 广海站",
+  "desc": "HUD 下一出口卡：「下一出口:82广海站 G240」；可见区间 [[603.2, 668.8]]；通过 t=668.8（±0.4s）；OSM node/8020821937 name=广海 ref=82 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_service",
+  "t": 767.8,
+  "title": "服务区卡：上川服务区",
+  "desc": "HUD 左下卡片显示「上川服务区」(上川服务区 Shangchuan Service Area)，区间 763.6–772.0s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_exit",
+  "t": 889.8,
+  "title": "下一出口 112 海宴站",
+  "desc": "HUD 下一出口卡：「下一出口:112 海宴站 G228」；可见区间 [[754.8, 761.2], [774.8, 890.8]]；通过 t=890.8（±0.4s）；OSM node/1871301168 name=海宴 ref=112 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_region",
+  "t": 1065.8,
+  "title": "政区：广东省湛江市",
+  "desc": "HUD 顶部政区牌 OCR：广东省湛江市（簇 138 次读数；全帧复核「东省 省阳江市阳东」）；区间 1064.8–1375.6s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_exit",
+  "t": 1169.8,
+  "title": "下一出口 151 三山站",
+  "desc": "HUD 下一出口卡：「下一出口：151 三山站 G228」；可见区间 [[1031.6, 1170.8]]；通过 t=1170.8（±0.4s）；OSM node/3130862503 name=三山 ref=151 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_exit",
+  "t": 1339.8,
+  "title": "下一出口 176 东城站",
+  "desc": "HUD 下一出口卡：「下一出口：176东城站 G325」；可见区间 [[1280.8, 1340.8]]；通过 t=1340.8（±0.4s）；OSM node/1883385104 name=东城 ref=176 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_end",
+  "t": 1375.2,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1375.2s 最后行车画面；终点锚点 t=1375.6s s=181.07 km（高德路线短链解析终点，21.929995,112.020663）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1382.8,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1382.8s 片尾卡片/黑场；片尾段 1375.6–1386s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

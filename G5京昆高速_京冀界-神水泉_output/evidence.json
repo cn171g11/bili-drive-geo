@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 1.68,
+  "title": "片头卡片（非路线）",
+  "desc": "t=1.7s 片头标题/提示画面；片头段 0–4.8s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_start",
+  "t": 5.3,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=河北省保定市涞水县；road=G5 京昆高速（石家庄/昆明方向）；limit=120；起点锚点 s=0（高德路线短链解析坐标 39.523904,115.741728）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_exit",
+  "t": 23.0,
+  "title": "下一出口 68 涞水新城站",
+  "desc": "HUD 下一出口卡：「下一出口：68涞水新城站」；可见区间 [[6.0, 24.0]]；通过 t=24.0（±0.4s）；OSM node/3621012417 name=涞水新城 ref=68 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 48.2,
+  "title": "下一出口  首都环线高",
+  "desc": "HUD 下一出口卡：「下一出口:72 G95 首都环线高」；可见区间 [[24.0, 49.2]]；通过 t=49.2（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_service",
+  "t": 105.6,
+  "title": "服务区卡：涞水西服务区",
+  "desc": "HUD 左下卡片显示「涞水西服务区」(涞水西服务区 West Laishui Service Area)，区间 100.8–110.4s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_exit",
+  "t": 189.8,
+  "title": "下一出口 94 大北城站",
+  "desc": "HUD 下一出口卡：「下一出口:94大北城站」；可见区间 [[164.8, 190.8]]；通过 t=190.8（±0.4s）；OSM node/3420139561 name=大北城 ref=94 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_service",
+  "t": 288.4,
+  "title": "服务区卡：定兴服务区",
+  "desc": "HUD 左下卡片显示「定兴服务区」(定兴服务区 Dingxing Service Area)，区间 283.2–293.6s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_service",
+  "t": 453.0,
+  "title": "服务区卡：满诚服务区",
+  "desc": "HUD 左下卡片显示「满诚服务区」(满诚服务区 Mancheng Service Area)，区间 439.6–466.4s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_exit",
+  "t": 562.2,
+  "title": "下一出口 149 满城站",
+  "desc": "HUD 下一出口卡：「下一出口：149满城站 S332」；可见区间 [[415.6, 438.0], [470.4, 563.2]]；通过 t=563.2（±0.4s）；OSM node/4887583862 name=满城 ref=149 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 909.8,
+  "title": "下一出口 207 曲阳东站",
+  "desc": "HUD 下一出口卡：「下一出口:207 曲阳东站 S382」；可见区间 [[894.4, 910.8]]；通过 t=910.8（±0.4s）；OSM node/7521177135 name=曲阳东 ref=207 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_road",
+  "t": 1022.4,
+  "title": "路名牌：G5 京昆高速（太原/昆明方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G5 / 道路 京昆高速 / 方向 太原/昆明方向；区间 1021.6–1400.4s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_exit",
+  "t": 1155.8,
+  "title": "下一出口 247 行唐南站",
+  "desc": "HUD 下一出口卡：「下一出口:247 行唐南站 G234」；可见区间 [[1093.2, 1156.8]]；通过 t=1156.8（±0.4s）；OSM node/2184400221 name=行唐南 ref=247 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_service",
+  "t": 1207.4,
+  "title": "服务区卡：灵寿停车区",
+  "desc": "HUD 左下卡片显示「灵寿停车区」(灵寿停车区 Lingshou Parking Area)，区间 1200.4–1214.4s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_exit",
+  "t": 1368.6,
+  "title": "下一出口 279 李村站",
+  "desc": "HUD 下一出口卡：「下一出口:279 李村站 G234」；可见区间 [[1300.0, 1369.6]]；通过 t=1369.6（±0.4s）；OSM node/5158294053 name=李村 ref=279 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_road",
+  "t": 1401.2,
+  "title": "路名牌：G5/S71 共线段：国家高速/京昆高速/西柏坡高速（太原方向/西柏坡方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G5/S71 / 道路 国家高速/京昆高速/西柏坡高速 / 方向 太原方向/西柏坡方向；区间 1400.4–1468.8s；⚠ 方向 OCR 待核",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_road",
+  "t": 1469.6,
+  "title": "路名牌：G5 京昆高速（太原/昆明方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G5 / 道路 京昆高速 / 方向 太原/昆明方向；区间 1468.8–1770.8s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_exit",
+  "t": 1505.4,
+  "title": "下一出口 299 南防口站",
+  "desc": "HUD 下一出口卡：「下一出口:299 南防口站」；可见区间 [[1469.2, 1506.4]]；通过 t=1506.4（±0.4s）；OSM node/5157559318 name=南防口 ref=299 距路线 0.1m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_exit",
+  "t": 1677.0,
+  "title": "下一出口 3211 大里岩站",
+  "desc": "HUD 下一出口卡：「下—出口：3211 大里岩站 X053」；可见区间 [[1663.2, 1678.0]]；通过 t=1678.0（±0.4s）；OSM node/5157559071 name=大里岩 ref=321 距路线 14.5m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_end",
+  "t": 1770.4,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1770.4s 最后行车画面；终点锚点 t=1770.8s s=267.72 km（高德路线短链解析终点，38.068596,113.846576）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1777.6,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1777.6s 片尾卡片/黑场；片尾段 1770.8–1781s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

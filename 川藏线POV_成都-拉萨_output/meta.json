@@ -1,22 +1,22 @@
 {
  "bvid": "BV1nhcazLEYX",
- "title": "此生必驾！川藏线全程POV（成都天府广场→拉萨布达拉宫，G318 川藏南线 + G4218 林拉高速）",
+ "title": "此生必驾！川藏线全程POV（成都天府广场→拉萨布达拉宫，G318 川藏南线 + G4218 林拉高速）（重审：2.5fps 逐帧审计/OSM道路版）",
  "record_date": "",
  "desc": "2000km，将近30小时素材，纯开车得三天半\n天府广场-布达拉宫，中间走318和拉林高等级公路\n\n*海拔是大致数据，没有专业仪器，仅供参考*",
  "parts": [
   {
    "p": 1,
    "start_s": 0.0,
-   "end_s": 13526.0,
-   "duration_s": 13527.0
+   "end_s": 13527.0,
+   "duration_s": 13528.0
   }
  ],
  "part_offsets": [
   0
  ],
- "dur": 13526,
+ "dur": 13527,
  "crs": "EPSG:4326",
- "route_engine": "osrm",
+ "route_engine": "osrm_via_osm_road_vertices",
  "frame_interval_s": 15.0,
  "dense_interval_s": 4.0,
  "dense_range": [],
@@ -26,17 +26,16 @@
  "speed_warn_kmh": 1400.0,
  "playback_speed": 1.0,
  "playback_speed_estimated": true,
- "speed_note": "作者片头警告卡声明“至少需要8倍速，本视频动态变速，倍速根据路况变化”（8–12×不等），无法逐秒折算；本数据集以 --keep-video-speed 保留视频时间推进速度 sec.v（最高 1395 km/h、平均 547 km/h，视频时间 km/h），未做倍速折算（playback_speed=1.0 / speed_scale_applied=1.0）。实际驾驶速度 ≈ sec.v ÷ 当地倍速（成都市区约 6–8×、G318 山区约 7–9×、拉林高速约 10–12×）。playback_speed_declared_min=8.0 仅记录作者声明下限。",
+ "speed_note": "作者片头警告卡声明“至少需要8倍速，本视频动态变速，倍速根据路况变化”（8–12×不等），无法逐秒折算；本数据集以 --keep-video-speed 保留视频时间推进速度 sec.v（视频时间 km/h），未做倍速折算（playback_speed=1.0 / speed_scale_applied=1.0）。实际驾驶速度 ≈ sec.v ÷ 当地倍速。playback_speed_declared_min=8.0 仅记录作者声明下限；不猜测逐秒实际倍速。",
  "hud_layout": "generic_hud",
- "km_total": 2056.721,
+ "km_total": 2082.867,
  "hud_type": "狼少菌 川藏线 POV 叠加 HUD：左下道路盾牌/蓝色路名牌 + 青色政区卡（中文+藏文+英文，部分小地名藏文缺字）+ 海拔框（海拔 altitude XXXX m，谷歌地球数据）+ 吉祥物；右下蓝色目的地卡（↑ + 下两个主要途经点：中文+藏文+英文）；粉色“下一出口 Next”卡（成温邛快速路、G4218 拉林高速、拉萨段）；右上水印 狼少菌 bilibili；片头 3 段（标题动画 0–4 s、警告卡 5–9 s、路线说明卡 10–14.5 s）；无片尾卡；无里程/速度/时间数字读数，无小地图",
  "hud_capture": {
-  "frames": "全片 1080P AVC 30fps 1920x1012（6317 MB, 13526.73 s）；30 s 均匀抽帧 451 帧（/tmp/bv1nh_30）；60 s 网格 OCR（226 帧）left 政区/路名 + dest 目的地 + alt 海拔 + exit 出口；30 s 网格补采海拔（225 帧）；粉色出口卡像素检测（50 帧）并 30 s OCR；片头 1fps 联系表 + 4 帧全分辨率人工逐字核对",
-  "ocr_region": "左下道路+政区 (0,868,700,1012)、右下目的地 (1250,895,1700,1012)、海拔 (1630,835,1875,900)、下一出口 (660,868,1260,1012)，粉色检测阈值 R>150&B>120&G<110 占比>3%",
-  "windows": "60 s 均匀采样 + 粉色出口卡 30 s 采样 + 30 s 海拔；片头 1 fps",
-  "marks100": "无 0.1km 里程读数，marks100=[]；不编造百米点"
+  "frames": "1080p 最高流全片 2.5fps（步长 0.4s）流式解码 33817 帧覆盖 0–13526.4s（源时长 13526.73s，尾部补帧 0，尾间隔 0.333s）",
+  "ocr": "左下路牌/青色政区卡/粉色下一出口卡/右下目的地卡：逐帧缩略签名/掩码分段（±0.4s）+逐状态 1080p 裁剪 OCR 复核；海拔框：白字掩码变化触发+每 4s 周期 rec-only OCR（0.02s/次）重建 0.4s 海拔时间线",
+  "altitude_note": "海拔为视频 HUD 显示的约值（作者说明非专业仪器）；0.4s 变化触发 OCR，个别跳变已剔除离群/线性插值；峰值时刻约 ±5–15s"
  },
- "source_notes": "路线：OSRM 公共路由（OSM 数据）天府广场→成温邛快速路→G318 本线（雅安/天全/泸定/康定/新都桥/雅江/理塘/巴塘/芒康/左贡/八宿/波密/林芝）→G4218 拉林高等级公路→墨竹工卡/达孜→拉萨布达拉宫，27 个途径点，2056.4 km（作者简介“2000km”为约数，+2.8%；OSRM 在邛崃—名山等地选路与作者实际 318 本线/老路切换可能有数公里差异，见 SOURCE_NOTES 局限）。锚点：35 个强锚点 = 起点/终点 + 12 个目的地卡途经点（60 s OCR 切换时刻 ±30 s）+ 13 个海拔峰值匹配的 OSM 垭口/隧道（OSM 节点投影到路线 s，时刻 ±15–30 s）+ 成温邛快速路 2 个 + 拉林高速出口 5 个；另每 15 s 插值弱锚点。动态倍速：片头注明至少 8 倍速且随路况变化，sec.v 为视频时间速度（未折算）。政区/出口卡等全部为 HUD 叠加 OCR；未使用国内地图 MCP（本次超时不可用）。",
+ "source_notes": "重审路线重建（2027-01-02）：原路线用 27 个行政区/乡镇中心点作 OSRM waypoint（违反铁律4/5）。现改为用 OSM 道路几何顶点作 shaping waypoint：成新蒲快速路(OSM way/357955145)、成温邛快速路(G318;S401 4 个顶点)、G318(蒲江/名山/雅安/天全/泸定/康定/新都桥/雅江/理塘/巴塘/芒康/左贡/八宿/波密/林芝 各取 G318 way 顶点)、G4218(工布江达/墨竹工卡/达孜 各取 G4218 way 顶点)，起终点为作者声明的天府广场/布达拉宫；共 39 个 OSM 道路/端点途经点，OSRM 沿实际道路生成 2082.87 km 折线（31402 顶点）；不再经过行政区中心，城区连接段为 OSRM 道路几何（HUD 城市路名牌逐帧审计见 frame_audit）。 重审：2.5fps 全片逐帧审计；锚点=起点/终点+目的地卡切换(OSM路点)+海拔峰值(OSM垭口投影)+核验出口+盾牌切换；旧15s插值弱锚点/城镇中心waypoint已清除；未核验出口标 needs_review。",
  "hud_layout_choice": "generic_hud（无 0.1km 面板）；sec.hud 为道路名文本摘要；clean_dataset 走通用分支（generic_text_only）",
  "ocr_clean": {
   "applied": true,
@@ -47,20 +46,427 @@
   }
  },
  "qc_summary": {
-  "dur_s": 13526,
-  "video_seconds": 13526.73,
-  "total_km": 2056.721,
-  "official_km": 2000.0,
-  "playback_speed": 8.0,
+  "dur_s": 13527,
+  "total_km": 2082.867,
+  "description_approx_km": 2000,
+  "old_route_km": 2056.721,
+  "route_fix_note": "旧27个行政区/乡镇中心waypoint→新OSM道路顶点(2056.7→2082.87km)",
+  "playback_speed": 1.0,
   "playback_speed_estimated": true,
-  "speed_scale_applied": 1.0,
-  "route_note": "OSRM 2056.4 km vs 作者简介“2000km”（约数，+2.8%）；路线按要求走 成温邛快速路 + G318 本线 + 拉林高等级公路（G4218）",
+  "playback_speed_declared_min": 8.0,
   "station_count": 29,
-  "region_count": 24,
-  "strong_anchor_count": 35,
-  "weak_anchor_count": 935,
-  "speed_warn_kmh": 1400.0,
-  "speed_warn_note": "sec.v 为视频时间推进速度（km/h 视频时间，未折算动态倍速）；--keep-video-speed 保留原值，--max-speed 1400 仅作轨迹合理性的 sanity 门限（≈ 8×120 km/h 上限 + 余量），当前 0 尖峰、v_max=1395 km/h（约 10–12× 高速公路段）"
+  "region_count": 26,
+  "anchor_count": 35,
+  "strong_anchor_count": 33,
+  "max_speed_kmh": 1343.6,
+  "mean_speed_kmh": 554.3,
+  "speed_spike_count": 0,
+  "frame_audit_frames": 33817,
+  "exits_osm_matched": 9,
+  "needs_review": [
+   "出口：双九路（未匹配 OSM 节点）",
+   "出口：凤溪大道（未匹配 OSM 节点）",
+   "出口：温黄路（未匹配 OSM 节点）",
+   "出口：海旺路（未匹配 OSM 节点）",
+   "出口：金红路（未匹配 OSM 节点）",
+   "出口：河西路（未匹配 OSM 节点）",
+   "出口：羊马（未匹配 OSM 节点）",
+   "出口：SA2 成都第二绕城高速（未匹配 OSM 节点）",
+   "出口：集龙路（未匹配 OSM 节点）",
+   "出口：安仁（未匹配 OSM 节点）",
+   "出口：大安路（未匹配 OSM 节点）",
+   "出口：大新快速路（未匹配 OSM 节点）",
+   "出口：上高路（未匹配 OSM 节点）",
+   "出口：新邛路（未匹配 OSM 节点）",
+   "出口：巴松措（未匹配 OSM 节点）",
+   "出口：太昭（未匹配 OSM 节点）",
+   "出口：松多（未匹配 OSM 节点）",
+   "出口：墨竹工卡（未匹配 OSM 节点）",
+   "出口：达孜（未匹配 OSM 节点）",
+   "出口：G318（未匹配 OSM 节点）"
+  ]
  },
- "playback_speed_declared_min": 8.0
+ "playback_speed_declared_min": 8.0,
+ "route_source": "重审路线重建（2027-01-02）：原路线用 27 个行政区/乡镇中心点作 OSRM waypoint（违反铁律4/5）。现改为用 OSM 道路几何顶点作 shaping waypoint：成新蒲快速路(OSM way/357955145)、成温邛快速路(G318;S401 4 个顶点)、G318(蒲江/名山/雅安/天全/泸定/康定/新都桥/雅江/理塘/巴塘/芒康/左贡/八宿/波密/林芝 各取 G318 way 顶点)、G4218(工布江达/墨竹工卡/达孜 各取 G4218 way 顶点)，起终点为作者声明的天府广场/布达拉宫；共 39 个 OSM 道路/端点途经点，OSRM 沿实际道路生成 2082.87 km 折线（31402 顶点）；不再经过行政区中心，城区连接段为 OSRM 道路几何（HUD 城市路名牌逐帧审计见 frame_audit）。",
+ "route_verify": {
+  "source": "作者简介/片头路线说明卡 天府广场→布达拉宫；经成新蒲快速路/成温邛快速路/G318/G4218（OSM way 几何顶点作 shaping waypoint，无行政区中心 waypoint）→ OSRM 2074.75 km",
+  "route_engine": "osrm_via_osm_road_vertices",
+  "km_total": 2082.867,
+  "description_approx_km": 2000,
+  "old_route_km": 2056.721,
+  "old_route_violation_fixed": "原 27 个行政区/乡镇中心 waypoint 已全部替换为 OSM 道路几何顶点/作者端点；路线不再穿过行政区中心",
+  "waypoints": [
+   {
+    "name": "天府广场",
+    "lat": 30.657406,
+    "lon": 104.065534,
+    "src": "author_start"
+   },
+   {
+    "name": "人民南路",
+    "lat": 30.657112,
+    "lon": 104.063603,
+    "src": "OSM way/135982973 人民南路一段"
+   },
+   {
+    "name": "红照壁街",
+    "lat": 30.655123,
+    "lon": 104.063418,
+    "src": "OSM way/135982974 红照壁街"
+   },
+   {
+    "name": "金盾路",
+    "lat": 30.65521,
+    "lon": 104.061441,
+    "src": "OSM way/459085970 金盾路"
+   },
+   {
+    "name": "文庙前街",
+    "lat": 30.652037,
+    "lon": 104.059414,
+    "src": "OSM way/100287376 文庙前街"
+   },
+   {
+    "name": "南城塘坎街",
+    "lat": 30.65485,
+    "lon": 104.054116,
+    "src": "OSM way/225677233 南城塘坎街"
+   },
+   {
+    "name": "锦里中路",
+    "lat": 30.653826,
+    "lon": 104.052507,
+    "src": "OSM way/834261714 锦里中路"
+   },
+   {
+    "name": "大石西路",
+    "lat": 30.654092,
+    "lon": 104.038656,
+    "src": "OSM way/458896699 大石西路"
+   },
+   {
+    "name": "龙腾中路",
+    "lat": 30.654378,
+    "lon": 104.01578,
+    "src": "OSM way/365091716 龙腾中路"
+   },
+   {
+    "name": "晋阳路",
+    "lat": 30.654781,
+    "lon": 104.008839,
+    "src": "OSM way/653496182 晋阳路"
+   },
+   {
+    "name": "永康路",
+    "lat": 30.648975,
+    "lon": 103.981832,
+    "src": "OSM way/459082475 永康路"
+   },
+   {
+    "name": "成新蒲快速路·双流段",
+    "lat": 30.58776,
+    "lon": 103.85701,
+    "src": "OSM way/357955145 name=成新蒲快速路"
+   },
+   {
+    "name": "成温邛快速路·温江段",
+    "lat": 30.63291,
+    "lon": 103.86449,
+    "src": "OSM way/536622880 name=成温邛快速路 ref=G318;S401"
+   },
+   {
+    "name": "成温邛快速路·崇州段",
+    "lat": 30.58896,
+    "lon": 103.71355,
+    "src": "OSM way/536584401 name=成温邛快速路 ref=G318;S401"
+   },
+   {
+    "name": "成温邛快速路·大邑段",
+    "lat": 30.52696,
+    "lon": 103.59358,
+    "src": "OSM way/535771639 name=成温邛快速路 ref=G318;S401"
+   },
+   {
+    "name": "成温邛快速路·邛崃段",
+    "lat": 30.4307,
+    "lon": 103.55664,
+    "src": "OSM way/536476897 name=成温邛快速路 ref=G318;S401"
+   },
+   {
+    "name": "蒲江",
+    "lat": 30.263323,
+    "lon": 103.355247,
+    "src": "OSM way/157818662 G318"
+   },
+   {
+    "name": "名山",
+    "lat": 30.078313,
+    "lon": 103.102933,
+    "src": "OSM way/788049842 G318"
+   },
+   {
+    "name": "雅安",
+    "lat": 29.996817,
+    "lon": 103.014156,
+    "src": "OSM way/501778520 G318"
+   },
+   {
+    "name": "天全",
+    "lat": 30.053695,
+    "lon": 102.755608,
+    "src": "OSM way/70527304 G318"
+   },
+   {
+    "name": "泸定",
+    "lat": 29.916272,
+    "lon": 102.228973,
+    "src": "OSM way/1359103323 G318"
+   },
+   {
+    "name": "康定",
+    "lat": 30.00386,
+    "lon": 101.948881,
+    "src": "OSM way/326195142 G318"
+   },
+   {
+    "name": "新都桥",
+    "lat": 30.045609,
+    "lon": 101.488041,
+    "src": "OSM way/904546887 G318"
+   },
+   {
+    "name": "雅江",
+    "lat": 30.036861,
+    "lon": 101.015733,
+    "src": "OSM way/487744975 G318"
+   },
+   {
+    "name": "理塘",
+    "lat": 29.995149,
+    "lon": 100.289059,
+    "src": "OSM way/217167088 G318"
+   },
+   {
+    "name": "巴塘",
+    "lat": 30.012318,
+    "lon": 99.112054,
+    "src": "OSM way/1430004894 G318"
+   },
+   {
+    "name": "芒康",
+    "lat": 29.69595,
+    "lon": 98.594713,
+    "src": "OSM way/1070510864 G318"
+   },
+   {
+    "name": "左贡",
+    "lat": 29.678187,
+    "lon": 97.841711,
+    "src": "OSM way/713977008 G318"
+   },
+   {
+    "name": "八宿",
+    "lat": 30.057413,
+    "lon": 96.921068,
+    "src": "OSM way/255755855 G318"
+   },
+   {
+    "name": "波密",
+    "lat": 29.852248,
+    "lon": 95.759384,
+    "src": "OSM way/1428302405 G318"
+   },
+   {
+    "name": "林芝",
+    "lat": 29.649567,
+    "lon": 94.366532,
+    "src": "OSM way/49202146 G318"
+   },
+   {
+    "name": "工布江达",
+    "lat": 29.880974,
+    "lon": 93.243834,
+    "src": "OSM way/1117411216 G4218"
+   },
+   {
+    "name": "墨竹工卡",
+    "lat": 29.843063,
+    "lon": 91.734049,
+    "src": "OSM way/450261394 G4218"
+   },
+   {
+    "name": "达孜",
+    "lat": 29.666192,
+    "lon": 91.345668,
+    "src": "OSM way/450478515 G4218"
+   },
+   {
+    "name": "滨河路",
+    "lat": 29.645228,
+    "lon": 91.149749,
+    "src": "OSM way/821403519 滨河路"
+   },
+   {
+    "name": "金珠东路",
+    "lat": 29.650191,
+    "lon": 91.11993,
+    "src": "OSM way/282848323 金珠东路"
+   },
+   {
+    "name": "康昂多南路",
+    "lat": 29.650191,
+    "lon": 91.11993,
+    "src": "OSM way/4839371 康昂多南路"
+   },
+   {
+    "name": "北京中路",
+    "lat": 29.655054,
+    "lon": 91.119863,
+    "src": "OSM way/518262747 北京中路"
+   },
+   {
+    "name": "布达拉宫",
+    "lat": 29.655733,
+    "lon": 91.116089,
+    "src": "author_end"
+   }
+  ],
+  "anchors_total": 35,
+  "anchors_strong": 33,
+  "anchors_weak_or_suspect": 2,
+  "anchor_sources": {
+   "video_boundary": 2,
+   "hud": 2,
+   "osm": 31
+  },
+  "pink_exits_total": 29,
+  "pink_exits_osm_matched": 9,
+  "pink_exits_needs_review": [
+   "双九路",
+   "凤溪大道",
+   "温黄路",
+   "海旺路",
+   "金红路",
+   "河西路",
+   "羊马",
+   "SA2 成都第二绕城高速",
+   "集龙路",
+   "安仁",
+   "大安路",
+   "大新快速路",
+   "上高路",
+   "新邛路",
+   "巴松措",
+   "太昭",
+   "松多",
+   "墨竹工卡",
+   "达孜",
+   "G318"
+  ],
+  "overpass_query_date": "2027-01-02",
+  "junctions_near_route": 45
+ },
+ "download": {
+  "tool_preferred": "yt-dlp",
+  "yt_dlp_attempt": {
+   "cmd": "yt-dlp --no-playlist --skip-download --print ...",
+   "returncode": 1,
+   "stdout": "",
+   "stderr": "ERROR: [BiliBili] 1nhcazLEYX: Unable to download webpage: HTTP Error 412: Precondition Failed (caused by <HTTPError 412: Precondition Failed>)\n"
+  },
+  "fallback_reason": "yt-dlp 访问 B 站网页/接口失败（HTTP 412 风控或不可用），回退 bili_download.py 枚举全部流并取最高分辨率/最高码率流",
+  "selected_stream": {
+   "tool": "bili_download.py",
+   "qn": 80,
+   "qn_label": "1080P",
+   "codec": "avc",
+   "codecid": 7,
+   "codec_str": "avc1.640032",
+   "width": 1920,
+   "height": 1012,
+   "fps": 30.0,
+   "bandwidth_mbps": 3.92
+  },
+  "ffprobe": {
+   "codec": "h264",
+   "width": 1920,
+   "height": 1012,
+   "r_frame_rate": "30/1",
+   "avg_frame_rate": "30/1",
+   "bit_rate": "186",
+   "stream_duration": "13526.733000",
+   "nb_frames": null,
+   "duration": 13526.733,
+   "size_bytes": 6623832443,
+   "format_bit_rate": "3917476"
+  },
+  "resolution_check": "1920x1012 duration=13526.733s"
+ },
+ "frame_audit": {
+  "fps": 2.5,
+  "interval_s": 0.4,
+  "frames": 33817,
+  "time_coverage": [
+   0.0,
+   13526.4
+  ],
+  "actual_video_duration_s": 13526.733,
+  "tail_gap_s": 0.333,
+  "max_gap_s": 0.4,
+  "file": "frame_audit.jsonl",
+  "purpose": "全片 ≤0.4s 逐帧审阅与 OSINT 注释（铁律 1/2）",
+  "fields": [
+   "t",
+   "f",
+   "h",
+   "phase",
+   "hud",
+   "scene",
+   "osint",
+   "confidence",
+   "needs_review",
+   "rv",
+   "note"
+  ],
+  "review": {
+   "reviewed_by": "TRAE Agent（多模态关键帧复核 + OSINT + 脚本逐帧特征/OCR/海拔时间线）",
+   "date": "2027-01-02",
+   "method": "2.5fps 全片流式解码逐帧画面特征/帧哈希；路牌/政区/下一出口/目的地卡视觉分段+1080p 裁剪 OCR 复核；海拔变化触发 rec-only OCR 0.4s 时间线；Overpass 节点投影核验出口；新路线 OSM way 顶点（无中心点）；关键帧证据照片人工/VLM 复核"
+  }
+ },
+ "evidence_count": 24,
+ "review": {
+  "date": "2027-01-02",
+  "by": "TRAE Agent",
+  "items": [
+   "全片 2.5fps 逐帧审计 frame_audit.jsonl 行数=网格帧数，尾部间隔 ≤0.4s",
+   "旧路线 27 个行政区/乡镇中心 waypoint 全部移除，改为 OSM 道路几何顶点/G318/G4218 way + 作者端点",
+   "HUD 路牌/政区/下一出口/目的地卡逐状态 1080p 裁剪 OCR 复核；海拔 0.4s 变化触发 rec-only OCR 时间线",
+   "锚点仅起点/终点+目的地卡切换(OSM路线投影)+海拔峰值(OSM垭口节点投影)+OSM name 核验出口+盾牌切换；删除旧每15s插值弱锚点",
+   "未匹配 OSM 的城市快速路出口等标 needs_review，不作锚点/不猜位置",
+   "viewer 仅内嵌代表性全帧证据照片（24 张 ≥16）"
+  ],
+  "open_items": [
+   "出口：双九路（未匹配 OSM 节点）",
+   "出口：凤溪大道（未匹配 OSM 节点）",
+   "出口：温黄路（未匹配 OSM 节点）",
+   "出口：海旺路（未匹配 OSM 节点）",
+   "出口：金红路（未匹配 OSM 节点）",
+   "出口：河西路（未匹配 OSM 节点）",
+   "出口：羊马（未匹配 OSM 节点）",
+   "出口：SA2 成都第二绕城高速（未匹配 OSM 节点）",
+   "出口：集龙路（未匹配 OSM 节点）",
+   "出口：安仁（未匹配 OSM 节点）",
+   "出口：大安路（未匹配 OSM 节点）",
+   "出口：大新快速路（未匹配 OSM 节点）",
+   "出口：上高路（未匹配 OSM 节点）",
+   "出口：新邛路（未匹配 OSM 节点）",
+   "出口：巴松措（未匹配 OSM 节点）",
+   "出口：太昭（未匹配 OSM 节点）",
+   "出口：松多（未匹配 OSM 节点）",
+   "出口：墨竹工卡（未匹配 OSM 节点）",
+   "出口：达孜（未匹配 OSM 节点）",
+   "出口：G318（未匹配 OSM 节点）"
+  ]
+ }
 }

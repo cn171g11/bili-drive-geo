@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 4.34,
+  "title": "片头卡片（非路线）",
+  "desc": "t=4.3s 片头标题/提示画面；片头段 0–12.4s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 9.3,
+  "title": "片头提示卡（非路线）",
+  "desc": "t=9.3s 片头转载提示/标题画面；非行车路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_start",
+  "t": 12.9,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=山东省济南市章丘区；road=旅游路；limit=隐藏；起点锚点 s=0（高德路线短链解析坐标 36.632885,117.369258）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 53.0,
+  "title": "下一出口 4 山大南站",
+  "desc": "HUD 下一出口卡：「下一出口:4 山大南站」；可见区间 [[38.4, 54.0]]；通过 t=54.0（±0.4s）；OSM node/11046251129 name=山大南 ref=4 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_region",
+  "t": 231.0,
+  "title": "政区：山东省淄博市淄川区",
+  "desc": "HUD 顶部政区牌 OCR：山东省淄博市淄川区（簇 115 次读数；全帧复核「山东省淄博市淄)」）；区间 230.0–507.6s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_exit",
+  "t": 241.0,
+  "title": "下一出口 35 岭子站",
+  "desc": "HUD 下一出口卡：「下一出口:35 岭子站」；可见区间 [[180.4, 242.0]]；通过 t=242.0（±0.4s）；OSM node/12079443203 name=岭子 ref=35 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_exit",
+  "t": 377.8,
+  "title": "下一出口 59 龙泉",
+  "desc": "HUD 下一出口卡：「下一出口：59淄川龙泉站 S231」；可见区间 [[326.4, 378.8]]；通过 t=378.8（±0.4s）；OSM node/11046190098 name=龙泉 ref=59 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_exit",
+  "t": 598.2,
+  "title": "下一出口 94 胡林古站",
+  "desc": "HUD 下一出口卡：「下一出口:94 # 胡林古站」；可见区间 [[566.0, 599.2]]；通过 t=599.2（±0.4s）；OSM node/9148264963 name=胡林古/青州南服务区 ref=94 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_juncti",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_service",
+  "t": 615.4,
+  "title": "服务区卡：青州南服务区",
+  "desc": "HUD 左下卡片显示「青州南服务区」(青州南服务区 South Qingzhou Service Area)，区间 606.8–624.0s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 801.8,
+  "title": "下一出口 121 董庄枢纽立交",
+  "desc": "HUD 下一出口卡：「下一出口：121董庄枢纽立交 G25 长深高速」；可见区间 [[766.0, 802.8]]；通过 t=802.8（±0.4s）；OSM node/12662924152 name=董庄枢纽 ref=121 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_exit",
+  "t": 1020.6,
+  "title": "下一出口 156 马宋站",
+  "desc": "HUD 下一出口卡：「下一出口：156马宋站 S102」；可见区间 [[953.2, 1021.6]]；通过 t=1021.6（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_exit",
+  "t": 1043.8,
+  "title": "下一出口 161 营丘枢纽立交",
+  "desc": "HUD 下一出口卡：「下一出口：161营丘枢纽立交 G1815 湘日高速」；可见区间 [[1021.6, 1044.8]]；通过 t=1044.8（±0.4s）；OSM node/11234896526 name=营丘枢纽 ref=162 距路线 0.0m；匹配 name_exact；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_road",
+  "t": 1056.4,
+  "title": "路名牌：S6/S16 共线段：荣潍高速/济潍高速（青岛方向/巢阳方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 S6/S16 / 道路 荣潍高速/济潍高速 / 方向 青岛方向/巢阳方向；区间 1055.6–1068.8s；⚠ 方向 OCR 待核",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_road",
+  "t": 1069.6,
+  "title": "路名牌：S6 济潍高速（青岛方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 S6 / 道路 济潍高速 / 方向 青岛方向；区间 1068.8–1385.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_exit",
+  "t": 1148.2,
+  "title": "下一出口 178 潍安路站",
+  "desc": "HUD 下一出口卡：「下一出口:178 潍安路站」；可见区间 [[1109.2, 1149.2]]；通过 t=1149.2（±0.4s）；OSM node/10282196203 name=潍安路 ref=178 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_service",
+  "t": 1190.0,
+  "title": "服务区卡：坊安服务区",
+  "desc": "HUD 左下卡片显示「坊安服务区」(坊安服务区 Fang'an Service Area)，区间 1178.8–1201.2s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_exit",
+  "t": 1372.2,
+  "title": "下一出口 208 峡山北枢纽",
+  "desc": "HUD 下一出口卡：「下一出口:208 峡陕山北枢纽 G20 青银高速」；可见区间 [[1330.8, 1373.2]]；通过 t=1373.2（±0.4s）；OSM node/10284070337 name=峡山北枢纽 ref=208 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_road",
+  "t": 1386.4,
+  "title": "路名牌：G20 青银高速（济南/银川方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G20 / 道路 青银高速 / 方向 济南/银川方向；区间 1385.6–1389.2s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_end",
+  "t": 1388.8,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1388.8s 最后行车画面；终点锚点 t=1389.2s s=210.76 km（高德路线短链解析终点，36.588366,119.551165）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1396.0,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1396.0s 片尾卡片/黑场；片尾段 1389.2–1399s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

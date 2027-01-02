@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 2.24,
+  "title": "片头卡片（非路线）",
+  "desc": "t=2.2s 片头标题/提示画面；片头段 0–6.4s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_intro",
+  "t": 4.8,
+  "title": "片头提示卡（非路线）",
+  "desc": "t=4.8s 片头转载提示/标题画面；非行车路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_road",
+  "t": 18.4,
+  "title": "路名牌：G16 丹锡高速（海城/锡林浩特方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G16 / 道路 丹锡高速 / 方向 海城/锡林浩特方向；区间 17.6–1183.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 86.6,
+  "title": "下一出口 10 西土城站",
+  "desc": "HUD 下一出口卡：「下一出口:10西土城站 S314 S313」；可见区间 [[18.0, 87.6]]；通过 t=87.6（±0.4s）；OSM node/14250540329 name=西土城 ref=10 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_exit",
+  "t": 313.8,
+  "title": "下一出口 43 岫岩南站",
+  "desc": "HUD 下一出口卡：「下一出口:43 岫岩南站 S210」；可见区间 [[153.2, 314.8]]；通过 t=314.8（±0.4s）；OSM node/1950713545 name=岫岩南 ref=43 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_exit",
+  "t": 558.2,
+  "title": "下一出口 76 偏岭站",
+  "desc": "HUD 下一出口卡：「下一出口:76 偏岭站 X314」；可见区间 [[389.6, 559.2]]；通过 t=559.2（±0.4s）；OSM node/1827828718 name=偏岭 ref=76 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_region",
+  "t": 653.4,
+  "title": "政区：辽宁省鞍山市海城市",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省鞍山市海城市（簇 151 次读数；全帧复核「辽宁省鞍山市海城市」）；区间 652.4–863.2s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_exit",
+  "t": 815.0,
+  "title": "下一出口 114 析木站",
+  "desc": "HUD 下一出口卡：「下一出口:114 析木站 S313」；可见区间 [[739.6, 816.0]]；通过 t=816.0（±0.4s）；OSM node/1935204974 name=析木 ref=114 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_exit",
+  "t": 883.4,
+  "title": "下一出口 124 牌楼站",
+  "desc": "HUD 下一出口卡：「下一出口：124牌楼站 S313」；可见区间 [[816.0, 884.4]]；通过 t=884.4（±0.4s）；OSM node/1928994904 name=牌楼 ref=124 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_exit",
+  "t": 1011.0,
+  "title": "下一出口 143 海盘立交",
+  "desc": "HUD 下一出口卡：「下一出口：143 海盘立交 G15 沈海高速」；可见区间 [[971.6, 1012.0]]；通过 t=1012.0（±0.4s）；OSM node/1928950256 name=海盘立交 ref=143B 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_exit",
+  "t": 1115.4,
+  "title": "下一出口 159 旗口站",
+  "desc": "HUD 下一出口卡：「下一出口：159旗口站」；可见区间 [[1026.4, 1116.4]]；通过 t=1116.4（±0.4s）；OSM node/2623686042 name=旗口 ref=159 距路线 0.1m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_region",
+  "t": 1129.0,
+  "title": "政区：辽宁省营口市站前区",
+  "desc": "HUD 顶部政区牌 OCR：辽宁省营口市站前区（簇 19 次读数；全帧复核「辽宁省营口 口市站前区」）；区间 1128.0–1178.8s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_road",
+  "t": 1184.4,
+  "title": "路名牌：G16/G45 共线段：丹锡高速/奈营高速（盘锦方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G16/G45 / 道路 丹锡高速/奈营高速 / 方向 盘锦方向；区间 1183.6–1472.8s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_service",
+  "t": 1230.8,
+  "title": "服务区卡：辽河服务区",
+  "desc": "HUD 左下卡片显示「辽河服务区」(辽河服务区 Liaohe Service Area)，区间 1220.4–1241.2s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_exit",
+  "t": 1272.2,
+  "title": "下一出口  盘锡蔬港高道",
+  "desc": "HUD 下一出口卡：「下一出口：180 S29 盘锡蔬港高道」；可见区间 [[1256.4, 1273.2]]；通过 t=1273.2（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 1399.0,
+  "title": "下一出口 197 盘锦南站",
+  "desc": "HUD 下一出口卡：「下一出口：197盘锦南站」；可见区间 [[1273.2, 1400.0]]；通过 t=1400.0（±0.4s）；OSM node/1188836264 name=盘锦南 ref=197 距路线 0.0m；匹配 ref+name；Overpass 2027-01-02 查询 highway=motorway_junction",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_road",
+  "t": 1473.6,
+  "title": "路名牌：G16/G45 共线段：丹锡高速/奈营高速（锦州方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G16/G45 / 道路 丹锡高速/奈营高速 / 方向 锦州方向；区间 1472.8–1576.0s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_road",
+  "t": 1576.8,
+  "title": "路名牌：G16 丹锡高速（锦州/锡林浩特方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G16 / 道路 丹锡高速 / 方向 锦州/锡林浩特方向；区间 1576.0–1582.8s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_end",
+  "t": 1582.4,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1582.4s 最后行车画面；终点锚点 t=1582.8s s=223.25 km（高德路线短链解析终点，41.232328,121.931997）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1589.6,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1589.6s 片尾卡片/黑场；片尾段 1582.8–1593s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]

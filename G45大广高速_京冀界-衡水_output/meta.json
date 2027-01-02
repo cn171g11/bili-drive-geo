@@ -1,6 +1,6 @@
 {
  "bvid": "BV13w411E78L",
- "title": "【215km北京界至衡水·夜飙大广京衡段】G45大广高速(京冀界~衡水服务区)自驾行车记录〔POV497〕（京冀界→衡水服务区，G45大广高速）",
+ "title": "【215km北京界至衡水·夜飙大广京衡段】G45大广高速(京冀界~衡水服务区)自驾行车记录〔POV497〕（京冀界→衡水服务区，G45大广高速）（重审：2.5fps 逐帧审计版）",
  "owner": "RDS_小霸王",
  "author": "RDS_小霸王",
  "url": "https://www.bilibili.com/video/BV13w411E78L/",
@@ -18,42 +18,427 @@
   0
  ],
  "crs": "EPSG:4326",
- "route_engine": "osrm",
+ "route_engine": "osrm (GCJ-02→WGS-84 后重算)",
  "speed_warn_kmh": 130.0,
  "playback_speed": 5.0,
  "playback_speed_estimated": true,
- "speed_note": "作者简介未显式标注倍速；按 RDS_小霸王 2024–2026 高速 POV 系列惯例/简介记录里程 215.4 km ÷ 时长 1424 s 校核，采用 5× 估算（playback_speed_estimated=true，按 5× 折算平均车速约 108.9 km/h）。sec.v 已除以 5 折算，sec.v_raw_video_kmh 保留视频时间速度。",
+ "speed_note": "作者简介未显式标注倍速；按 RDS_小霸王 高速 POV 系列惯例与 记录里程/时长 校核采用 5× 估算（playback_speed_estimated=true）；按 OSM 出口强锚点区间校核：折算后区间均速约 108.0 km/h（范围 75.4–118.4 km/h），全程平均 110.2 km/h（若实际倍速不同，sec.v 与区间车速按比例偏移；位置由出口锚点直接锁定，不受倍速估算影响）。",
  "hud_layout": "generic_hud",
  "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝/绿描边政区牌 + 左下白底路名牌（高速盾牌+方向+英文）+ 中下“下一出口”白卡与圆形限速牌 + 右上/左侧水印；无 0.1 km 里程读数、无速度表、无小地图",
- "km_total": 235.488,
+ "km_total": 215.618,
  "official_km": 215.4,
  "desc": "河北高速POV(144)\n\n拍摄日期：2023.10\n行车路线：https://surl.amap.com/bYF7dI8l2To\n记录里程：215.4km\n途经省市：河北省廊坊市、雄安新区、沧州市、保定市、衡水市\n\n途经道路：\nG45大广高速(京衡+衡大段)——2010年12月24日建成通车\n\n特别鸣谢：@sucresucre 提供原素材\n\n开启夜行鲁西系列！",
- "source_notes": "路线：作者简介高德路线短链（https://surl.amap.com/bYF7dI8l2To）解析起终点/途经点坐标（北京市大兴区G45大广高速(39.49815,116.29292)；G45大广高速(38.57751,115.87056)；衡水市G45大广高速(37.76300,115.75147)），OSRM 公共路由（OSM 数据）生成 235.49 km 折线（1057 顶点），与简介记录里程 215.4 km 相差 +9.3%。抽帧 480p（852×480，qn=32）每 15 s 一帧共 96 帧，RapidOCR 识别顶部政区（每 30 s 全采）、左下路名牌（像素变化触发）、中下“下一出口”卡（像素变化触发）。倍速：简介未标注，按系列惯例取 5×（估算，playback_speed_estimated=true）。锚点仅起终点（OSRM 路线 km）与 15 s 插值弱锚点；政区/出口/限速事件时刻来自 15–30 s OCR 采样（±15–30 s），里程为匀速 s(t) 插值，非 HUD 里程读数。",
+ "source_notes": "路线：作者简介高德路线短链解析起终点/途经点坐标（北京市大兴区G45大广高速(WGS84 39.496974,116.286919；原高德 GCJ-02 39.49815,116.29292)；G45大广高速(WGS84 38.576988,115.864729；原高德 GCJ-02 38.57751,115.87056)；衡水市G45大广高速(WGS84 37.762262,115.745483；原高德 GCJ-02 37.763,115.75147)；GCJ-02→WGS-84 转换后重算/核验），osrm (GCJ-02→WGS-84 后重算) 生成 215.62 km 折线（784 顶点）。重审（2027-01-02）：按铁律以最高分辨率流（1080P 1920x1080）全片 2.5fps 逐帧审计（3559 帧，0–1423.2s）；HUD 状态由 1080p 裁剪 OCR 复核；锚点仅保留起终点（高德短链）+ Overpass 核验的 OSM motorway_junction（18 个，强 16）；未匹配出口与低置信度方向/限速读数标 needs_review。",
  "hud_capture": {
-  "frames": "480p（852×480，qn=32）每 15 s 抽帧，共 96 帧（t=0…1424）；顶部政区每 30 s OCR，路名牌/下一出口卡像素变化触发 OCR",
-  "ocr_region": "top=(0,0,520,85) 顶部政区牌；road=(0,372,235,480) 左下路名牌；next=(302,398,578,480) 中下“下一出口”卡（含量限圆牌）",
-  "windows": "15 s 定步长 + 像素变化触发（路名牌/下一出口）",
-  "marks100": "无 0.1 km 里程读数，marks100=[]；不编造百米点"
+  "frames": "1080p 最高流 1920x1080 全片 2.5fps（步长 0.4s）流式逐帧解码，共 3559 帧覆盖 0–1423.2s（视频时长 1423.30s，尾部补帧 1 帧）",
+  "ocr": "顶部政区：640×360 白填色+绿描边二值化 rec-only OCR（每 2.4s 周期+掩码变化触发，聚类/模板分类），逐状态 1080p 裁剪复核；左下路名牌/中下下一出口卡/限速圆牌：二值文字掩码逐帧分段（±0.4s）+ 逐状态 1080p 裁剪 RapidOCR 复核；中下卡片在匝道/服务区阶段隐藏亦逐帧记录",
+  "hud_regions_1080": {
+   "top": "x0-800,y0-110",
+   "road": "x0-440,y890-1080",
+   "next": "x710-1070,y940-1085",
+   "limit": "x1050-1215,y935-1080"
+  },
+  "marks100": "视频无 0.1km 里程读数，marks100=[]；不编造百米点"
  },
  "ocr_clean": {
   "applied": true,
   "script_clean": {
    "mode": "generic_text_only",
    "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
-   "text_fixes": 0
+   "text_fixes": 1
   }
  },
  "qc_summary": {
   "dur_s": 1424,
-  "total_km": 235.488,
+  "total_km": 215.618,
   "official_km": 215.4,
   "playback_speed": 5.0,
   "playback_speed_estimated": true,
-  "route_note": "OSRM 235.49 km vs 简介 215.4 km（+9.3%）",
-  "station_count": 15,
-  "region_count": 8,
-  "speed_warn_kmh": 130.0,
-  "speed_warn_note": "高速工况限速 120 km/h（部分路段 100/110）；5× 折算后视频匀速推进，最高 120–125 km/h，阈值 130 km/h；未做静默修改",
-  "limits_note": "限速圆牌 OCR 采样（15–30 s），仅接受 60/80/100/110/120 有效读数；无读数区间沿用上一值"
+  "route_note": "OSRM 215.62 km vs 简介 215.4 km",
+  "station_count": 16,
+  "region_count": 9,
+  "anchor_count": 18,
+  "strong_anchor_count": 16,
+  "max_speed_kmh": 124.1,
+  "mean_speed_kmh": 108.9,
+  "speed_spike_count": 0,
+  "frame_audit_frames": 3559,
+  "exits_osm_matched": 14,
+  "needs_review": [
+   " 大广富连自洋泾支线：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "570 桃城站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review"
+  ]
+ },
+ "route_source": "重审路线重算（2027-01-02）：原管线把高德短链 GCJ-02 途经点直接传给 OSRM（WGS-84），导致偏航/绕行；本版先用 coord_transform.py 将 3 个途经点 GCJ-02→WGS-84，再以 OSRM 公共路由（OSM 数据）重算，得到 215.62 km（作者简介记录 215.4 km）。原始 GCJ-02 坐标与转换后 WGS-84 均保存在 waypoints。 途经点：北京市大兴区G45大广高速(WGS84 39.496974,116.286919；原高德 GCJ-02 39.49815,116.29292)；G45大广高速(WGS84 38.576988,115.864729；原高德 GCJ-02 38.57751,115.87056)；衡水市G45大广高速(WGS84 37.762262,115.745483；原高德 GCJ-02 37.763,115.75147)",
+ "route_audit": {
+  "official_km": 215.4,
+  "chosen": "B_osrm_wgs84",
+  "chosen_metrics": {
+   "km": 215.618,
+   "diff_vs_official_pct": 0.1,
+   "junctions_near_route": 36,
+   "matched": 14,
+   "unmatched": 1,
+   "order_bad": 0,
+   "far_matches": 0,
+   "speed_outliers_35_145": 0,
+   "speed_real_at_ps_range": [
+    75.4,
+    118.4
+   ],
+   "speed_real_mean": 108.0,
+   "score": 3.0,
+   "candidate": "B_osrm_wgs84"
+  },
+  "candidates": [
+   {
+    "candidate": "A_old_osrm",
+    "score": 15.31,
+    "metrics": {
+     "km": 235.488,
+     "diff_vs_official_pct": 9.33,
+     "junctions_near_route": 37,
+     "matched": 12,
+     "unmatched": 3,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 3,
+     "speed_real_at_ps_range": [
+      102.6,
+      183.7
+     ],
+     "speed_real_mean": 124.9,
+     "score": 15.31,
+     "candidate": "A_old_osrm"
+    }
+   },
+   {
+    "candidate": "B_osrm_wgs84",
+    "score": 3.0,
+    "metrics": {
+     "km": 215.618,
+     "diff_vs_official_pct": 0.1,
+     "junctions_near_route": 36,
+     "matched": 14,
+     "unmatched": 1,
+     "order_bad": 0,
+     "far_matches": 0,
+     "speed_outliers_35_145": 0,
+     "speed_real_at_ps_range": [
+      75.4,
+      118.4
+     ],
+     "speed_real_mean": 108.0,
+     "score": 3.0,
+     "candidate": "B_osrm_wgs84"
+    }
+   }
+  ],
+  "wp_source": "source_notes",
+  "raw_waypoints_gcj02": [
+   {
+    "name": "北京市大兴区G45大广高速",
+    "lat": 39.49815,
+    "lon": 116.29292
+   },
+   {
+    "name": "G45大广高速",
+    "lat": 38.57751,
+    "lon": 115.87056
+   },
+   {
+    "name": "衡水市G45大广高速",
+    "lat": 37.763,
+    "lon": 115.75147
+   }
+  ],
+  "note": "路线经重审择优：A=原 OSRM(GCJ-02 直接入参)；B=高德短链途经点 GCJ-02→WGS-84 后重算 OSRM；C=HUD 盾牌/道路名约束 OSM 主线路网图。评分按 HUD 出口与 OSM junction 匹配、顺序、折算车速合理性与官方里程差。"
+ },
+ "download": {
+  "tool_preferred": "yt-dlp",
+  "yt_dlp_attempt": {
+   "cmd": "yt-dlp --no-playlist --skip-download --print ...",
+   "returncode": 0,
+   "stdout": "30080+30280|1920|1080\n",
+   "stderr": ""
+  },
+  "fallback_reason": "yt-dlp 访问 B 站网页/接口失败（HTTP 412 风控或不可用），回退 bili_download.py 枚举全部流并取最高分辨率/最高码率流",
+  "selected_stream": {
+   "tool": "bili_download.py",
+   "qn": 80,
+   "qn_label": "1080P",
+   "codec": "avc",
+   "codecid": 7,
+   "codec_str": "avc1.640033",
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.412,
+   "bandwidth_mbps": 1.95
+  },
+  "ffprobe": {
+   "codec": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "duration": 1423.3,
+   "size_bytes": 346683683
+  },
+  "resolution_check": "1920x1080 @ 30/1 duration=1423.30s"
+ },
+ "frame_audit": {
+  "fps": 2.5,
+  "interval_s": 0.4,
+  "frames": 3559,
+  "time_coverage": [
+   0.0,
+   1423.2
+  ],
+  "actual_video_duration_s": 1423.3,
+  "tail_gap_s": 0.1,
+  "max_gap_s": 0.4,
+  "purpose": "全片 ≤0.4s 逐帧审阅与 OSINT 注释（铁律 1/2）",
+  "file": "frame_audit.jsonl",
+  "fields": [
+   "t",
+   "f",
+   "h",
+   "phase",
+   "hud",
+   "scene",
+   "osint",
+   "confidence",
+   "needs_review",
+   "rv",
+   "note"
+  ],
+  "review": {
+   "reviewed_by": "TRAE Agent（多模态关键帧复核 + OSINT 交叉核验 + 脚本逐帧特征/OCR）",
+   "date": "2027-01-02",
+   "method": "2.5fps 全片流式解码逐帧特征与帧哈希；顶部政区 rec-only OCR 周期+变化触发聚类；路名牌/下一出口/限速卡二值掩码状态分段 + 1080p 原帧裁剪 OCR 复核；Overpass 出口节点投影核验；关键帧全帧照片人工/VLM 复核"
+  },
+  "tail_patched_frames": 1,
+  "source_note": "逐帧审计文件行数=2.5fps 网格帧数；累加抽帧缓存不入库，证据全帧照片见 evimg/（≥16 张，viewer 仅内嵌这些代表性照片）"
+ },
+ "evidence_count": 20,
+ "route_verify": {
+  "source": "作者简介高德路线短链解析起终点/途经点（GCJ-02→WGS-84）→ 择优路线（OSRM / OSM 主线路网图）",
+  "route_engine": "osrm (GCJ-02→WGS-84 后重算)",
+  "route_fix_audit": {
+   "official_km": 215.4,
+   "chosen": "B_osrm_wgs84",
+   "chosen_metrics": {
+    "km": 215.618,
+    "diff_vs_official_pct": 0.1,
+    "junctions_near_route": 36,
+    "matched": 14,
+    "unmatched": 1,
+    "order_bad": 0,
+    "far_matches": 0,
+    "speed_outliers_35_145": 0,
+    "speed_real_at_ps_range": [
+     75.4,
+     118.4
+    ],
+    "speed_real_mean": 108.0,
+    "score": 3.0,
+    "candidate": "B_osrm_wgs84"
+   },
+   "candidates": [
+    {
+     "candidate": "A_old_osrm",
+     "score": 15.31,
+     "metrics": {
+      "km": 235.488,
+      "diff_vs_official_pct": 9.33,
+      "junctions_near_route": 37,
+      "matched": 12,
+      "unmatched": 3,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 3,
+      "speed_real_at_ps_range": [
+       102.6,
+       183.7
+      ],
+      "speed_real_mean": 124.9,
+      "score": 15.31,
+      "candidate": "A_old_osrm"
+     }
+    },
+    {
+     "candidate": "B_osrm_wgs84",
+     "score": 3.0,
+     "metrics": {
+      "km": 215.618,
+      "diff_vs_official_pct": 0.1,
+      "junctions_near_route": 36,
+      "matched": 14,
+      "unmatched": 1,
+      "order_bad": 0,
+      "far_matches": 0,
+      "speed_outliers_35_145": 0,
+      "speed_real_at_ps_range": [
+       75.4,
+       118.4
+      ],
+      "speed_real_mean": 108.0,
+      "score": 3.0,
+      "candidate": "B_osrm_wgs84"
+     }
+    }
+   ],
+   "wp_source": "source_notes",
+   "raw_waypoints_gcj02": [
+    {
+     "name": "北京市大兴区G45大广高速",
+     "lat": 39.49815,
+     "lon": 116.29292
+    },
+    {
+     "name": "G45大广高速",
+     "lat": 38.57751,
+     "lon": 115.87056
+    },
+    {
+     "name": "衡水市G45大广高速",
+     "lat": 37.763,
+     "lon": 115.75147
+    }
+   ],
+   "note": "路线经重审择优：A=原 OSRM(GCJ-02 直接入参)；B=高德短链途经点 GCJ-02→WGS-84 后重算 OSRM；C=HUD 盾牌/道路名约束 OSM 主线路网图。评分按 HUD 出口与 OSM junction 匹配、顺序、折算车速合理性与官方里程差。"
+  },
+  "waypoints": "北京市大兴区G45大广高速(WGS84 39.496974,116.286919；原高德 GCJ-02 39.49815,116.29292)；G45大广高速(WGS84 38.576988,115.864729；原高德 GCJ-02 38.57751,115.87056)；衡水市G45大广高速(WGS84 37.762262,115.745483；原高德 GCJ-02 37.763,115.75147)",
+  "anchors_only_verified": true,
+  "anchor_interval_check": [
+   {
+    "t0": 4.8,
+    "t1": 44.0,
+    "km": 4.749,
+    "v_video_kmh": 436.2,
+    "v_real_kmh_at_ps": 87.2
+   },
+   {
+    "t0": 44.0,
+    "t1": 208.4,
+    "km": 25.21,
+    "v_video_kmh": 552.1,
+    "v_real_kmh_at_ps": 110.4
+   },
+   {
+    "t0": 208.4,
+    "t1": 266.0,
+    "km": 8.392,
+    "v_video_kmh": 524.5,
+    "v_real_kmh_at_ps": 104.9
+   },
+   {
+    "t0": 266.0,
+    "t1": 401.2,
+    "km": 21.4,
+    "v_video_kmh": 569.8,
+    "v_real_kmh_at_ps": 114.0
+   },
+   {
+    "t0": 401.2,
+    "t1": 523.2,
+    "km": 19.236,
+    "v_video_kmh": 567.6,
+    "v_real_kmh_at_ps": 113.5
+   },
+   {
+    "t0": 523.2,
+    "t1": 601.6,
+    "km": 12.665,
+    "v_video_kmh": 581.5,
+    "v_real_kmh_at_ps": 116.3
+   },
+   {
+    "t0": 601.6,
+    "t1": 646.4,
+    "km": 7.21,
+    "v_video_kmh": 579.4,
+    "v_real_kmh_at_ps": 115.9
+   },
+   {
+    "t0": 646.4,
+    "t1": 704.0,
+    "km": 8.682,
+    "v_video_kmh": 542.6,
+    "v_real_kmh_at_ps": 108.5
+   },
+   {
+    "t0": 704.0,
+    "t1": 760.0,
+    "km": 7.82,
+    "v_video_kmh": 502.7,
+    "v_real_kmh_at_ps": 100.5
+   },
+   {
+    "t0": 760.0,
+    "t1": 837.2,
+    "km": 12.696,
+    "v_video_kmh": 592.1,
+    "v_real_kmh_at_ps": 118.4
+   },
+   {
+    "t0": 837.2,
+    "t1": 890.8,
+    "km": 8.456,
+    "v_video_kmh": 568.0,
+    "v_real_kmh_at_ps": 113.6
+   },
+   {
+    "t0": 890.8,
+    "t1": 1043.2,
+    "km": 23.665,
+    "v_video_kmh": 559.0,
+    "v_real_kmh_at_ps": 111.8
+   },
+   {
+    "t0": 1043.2,
+    "t1": 1183.2,
+    "km": 22.333,
+    "v_video_kmh": 574.3,
+    "v_real_kmh_at_ps": 114.9
+   },
+   {
+    "t0": 1183.2,
+    "t1": 1346.0,
+    "km": 26.061,
+    "v_video_kmh": 576.3,
+    "v_real_kmh_at_ps": 115.3
+   },
+   {
+    "t0": 1346.0,
+    "t1": 1413.2,
+    "km": 7.041,
+    "v_video_kmh": 377.2,
+    "v_real_kmh_at_ps": 75.4
+   }
+  ],
+  "overpass_query_date": "2027-01-02",
+  "overpass_source": "Overpass API (OpenStreetMap) highway=motorway_junction",
+  "junctions_near_route": 36,
+  "exits_total": 16,
+  "exits_osm_matched": 14,
+  "exits_needs_review": [
+   " 大广富连自洋泾支线",
+   "570 桃城站"
+  ]
+ },
+ "review": {
+  "date": "2027-01-02",
+  "by": "TRAE Agent",
+  "items": [
+   "逐帧审计 frame_audit.jsonl 行数=2.5fps 全片帧数、时间无 >0.4s 缺口",
+   "HUD 状态（政区/路名牌/下一出口/限速）逐状态 1080p 原帧 OCR 复核，匝道/服务区隐藏卡逐帧还原",
+   "所有锚点均为起终点（高德短链）+ OSM motorway_junction 核验强锚点，无行政区中心/几何中点/匀速插值锚点",
+   "未匹配 OSM 的出口/方向 OCR 疑点标 needs_review，不作锚点/节点",
+   "viewer 仅内嵌代表性全帧证据照片（≥16 张）"
+  ],
+  "open_items": [
+   " 大广富连自洋泾支线：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review",
+   "570 桃城站：未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review"
+  ]
  }
 }

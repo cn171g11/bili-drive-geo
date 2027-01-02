@@ -1,30 +1,44 @@
 [
  {
-  "name": "冀豫界",
+  "name": "起点（高德短链起点）",
   "kind": "start",
-  "t": 0.0,
+  "t": 4.8,
   "s": 0.0,
   "km": 0.0,
-  "lat": 36.216369,
-  "lon": 115.144462,
-  "source": "hud",
+  "lat": 36.21248,
+  "lon": 115.138213,
+  "source": "amap",
   "raw_crs": "EPSG:4326",
   "exit_ref": "",
   "pile_km": null,
-  "verify_note": "高德短链起点 邯郸市G45大广高速"
+  "verify_note": "作者简介高德路线短链解析起点（GCJ-02→WGS-84）；路线途经点/转换记录：邯郸市G45大广高速(WGS84 36.212485,115.138224；原高德 GCJ-02 36.21267,115.14427)；开封市安远门大道(WGS84 34.849524,114.358978；原高德 GCJ-02 34.8；路线引擎 osrm (GCJ-02→WGS-84 后重算)，非行政区中心"
  },
  {
-  "name": "龙亭",
+  "name": "终点（高德短链终点）",
   "kind": "end",
-  "t": 1273.0,
-  "s": 193.159,
-  "km": 193.159,
-  "lat": 34.849577,
-  "lon": 114.365055,
-  "source": "hud",
+  "t": 1262.8,
+  "s": 182.963,
+  "km": 182.963,
+  "lat": 34.849547,
+  "lon": 114.358977,
+  "source": "amap",
   "raw_crs": "EPSG:4326",
   "exit_ref": "",
   "pile_km": null,
-  "verify_note": "高德短链终点 开封市安远门大道"
+  "verify_note": "作者简介高德路线短链解析终点；OSRM 路线终点，非行政区中心"
+ },
+ {
+  "name": "龙亭站",
+  "kind": "exit",
+  "t": null,
+  "s": 181.6656,
+  "km": 181.666,
+  "lat": 34.8477956,
+  "lon": 114.372528,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "512",
+  "pile_km": null,
+  "verify_note": "HUD 下一出口卡 512 龙亭站（通过 t=None，±0.4s）→ OSM node/1923450108 name=龙亭 ref=512 距路线 0.0m（ref+name，Overpass 2027-01-02）"
  }
 ]

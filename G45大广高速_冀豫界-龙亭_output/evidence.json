@@ -1,0 +1,162 @@
+[
+ {
+  "img": "ev_00_intro",
+  "t": 1.68,
+  "title": "片头卡片（非路线）",
+  "desc": "t=1.7s 片头标题/提示画面；片头段 0–4.8s 逐帧审计（phase=intro），不计入路线。",
+  "tag": "intro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_01_start",
+  "t": 5.3,
+  "title": "行程起点（首帧行车 HUD）",
+  "desc": "HUD：top=河南省濮阳市南乐县；road=G45 大广高速（开封/广州方向）；limit=120；起点锚点 s=0（高德路线短链解析坐标 36.212480,115.138213）。",
+  "tag": "start",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_02_road",
+  "t": 8.4,
+  "title": "路名牌：G45 大广高速（广州方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G45 / 道路 大广高速 / 方向 广州方向；区间 7.6–333.6s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_03_exit",
+  "t": 97.4,
+  "title": "下一出口 776 南乐站",
+  "desc": "HUD 下一出口卡：「下一出口：776 南乐站 G341」；可见区间 [[6.0, 98.4]]；通过 t=98.4（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_04_service",
+  "t": 174.2,
+  "title": "服务区卡：濮阳服务区",
+  "desc": "HUD 左下卡片显示「濮阳服务区」(濮阳服务区 Puyang Service Area)，区间 167.2–181.2s；此阶段下一出口卡隐藏。",
+  "tag": "service",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_05_exit",
+  "t": 259.4,
+  "title": "下一出口 798 清丰站",
+  "desc": "HUD 下一出口卡：「下一出口：798清丰站 S302」；可见区间 [[126.4, 162.0], [184.8, 260.4]]；通过 t=260.4（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_06_road",
+  "t": 334.4,
+  "title": "路名牌：G45/S26 共线段：大广高速/台辉高速（广州方向/鹤壁方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G45/S26 / 道路 大广高速/台辉高速 / 方向 广州方向/鹤壁方向；区间 333.6–355.2s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_07_road",
+  "t": 356.0,
+  "title": "路名牌：G45 大广高速（广州方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G45 / 道路 大广高速 / 方向 广州方向；区间 355.2–502.4s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_08_exit",
+  "t": 428.6,
+  "title": "下一出口 824 濮阳南站",
+  "desc": "HUD 下一出口卡：「下一出口:824濮阳南站 G342] S101」；可见区间 [[355.2, 429.6]]；通过 t=429.6（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_09_region",
+  "t": 437.4,
+  "title": "政区：河南省濮阳市濮阳县",
+  "desc": "HUD 顶部政区牌 OCR：河南省濮阳市濮阳县（簇 23 次读数；全帧复核「丁南省濮阳市濮阳县」）；区间 436.4–488.0s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_10_road",
+  "t": 503.2,
+  "title": "路名牌：G45/S72 共线段：濮卫高速/大广高速（广州方向/卫辉方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G45/S72 / 道路 濮卫高速/大广高速 / 方向 广州方向/卫辉方向；区间 502.4–650.8s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_11_region",
+  "t": 515.0,
+  "title": "政区：河南省安阳市滑县",
+  "desc": "HUD 顶部政区牌 OCR：河南省安阳市滑县（簇 110 次读数；全帧复核「河南省安阳市滑县」）；区间 514.0–602.4s；仅政区标注，不改变路线。",
+  "tag": "region",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_12_exit",
+  "t": 619.8,
+  "title": "下一出口 850 滑县站",
+  "desc": "HUD 下一出口卡：「下一出口:850滑县站 S305」；可见区间 [[492.8, 620.8]]；通过 t=620.8（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_13_road",
+  "t": 651.6,
+  "title": "路名牌：G45 大广高速（广州方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G45 / 道路 大广高速 / 方向 广州方向；区间 650.8–1164.0s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_14_exit",
+  "t": 764.2,
+  "title": "下一出口 872 慈周寨站",
+  "desc": "HUD 下一出口卡：「下一出口:872慈周寨站 S220」；可见区间 [[650.8, 765.2]]；通过 t=765.2（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_15_exit",
+  "t": 889.0,
+  "title": "下一出口 891 长垣站",
+  "desc": "HUD 下一出口卡：「下一出口：891 长垣站 S310」；可见区间 [[834.0, 890.0]]；通过 t=890.0（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_16_exit",
+  "t": 1051.0,
+  "title": "下一出口 915 封丘站",
+  "desc": "HUD 下一出口卡：「下一出口:915封丘站 S311」；可见区间 [[1028.0, 1052.0]]；通过 t=1052.0（±0.4s）；未匹配到 OSM motorway_junction（Overpass 2027-01-02 查询无对应节点/name/ref）；位置为轨迹推算，needs_review；⚠ needs_review",
+  "tag": "exit",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_17_road",
+  "t": 1164.8,
+  "title": "路名牌：G30 连霍高速（郑州/霍尔果斯方向）",
+  "desc": "HUD 左下路名牌 1080p 裁剪 OCR：盾牌 G30 / 道路 连霍高速 / 方向 郑州/霍尔果斯方向；区间 1164.0–1262.8s",
+  "tag": "road",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_18_end",
+  "t": 1262.4,
+  "title": "行程终点（末帧行车 HUD）",
+  "desc": "t=1262.4s 最后行车画面；终点锚点 t=1262.8s s=182.96 km（高德路线短链解析终点，34.849547,114.358977）。",
+  "tag": "end",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ },
+ {
+  "img": "ev_19_outro",
+  "t": 1269.6,
+  "title": "片尾卡片（非路线）",
+  "desc": "t=1269.6s 片尾卡片/黑场；片尾段 1262.8–1273s 逐帧审计 phase=outro，不计入路线。",
+  "tag": "outro",
+  "source": "≤0.4s 全帧抽帧（1080p 原始全帧含 HUD）"
+ }
+]
