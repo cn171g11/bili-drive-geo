@@ -1,3 +1,8 @@
+> **新版铁律新增交付物（2027-01-02 起，强制）**：
+> - `frame_audit.jsonl`：按 ≤0.4 s（≥2.5 fps）抽出的**每一帧**一行，字段建议：`t`（原视频秒）、`frame`（帧/证据 key 或路径）、`hud`（顶部/底部/叠加字段状态）、`scene`（画面内容：道路/路牌/出口/服务区/桥隧/建筑/地貌/天气/昼夜/车流等观察）、`osint`（OSINT 推理与来源/检索关键词）、`confidence`（0–1 或 high/mid/low）、`needs_review`（bool）、`note`。
+> - `evimg/`（或 `evidence/`）：至少 16 张代表性全帧照片（含 HUD、带时间戳），在 `events/nodes/objects` 或 `evidence.json` 中引用；`viewer.html` 只内嵌这些代表性照片，**不得内嵌全部抽帧**。
+> - 路线/节点/锚点的每个途经点须在 `source/raw_crs/verify_note` 中给出可追溯证据；禁止用行政区中心/几何中心作为无证据途经点。
+>
 # 数据契约与 Schema（bili-drive-geo）
 
 本文件定义 `dataset.json`（即查看器 `window.__DATA__`）的完整字段、单位、坐标系约定与 `source` 枚举。

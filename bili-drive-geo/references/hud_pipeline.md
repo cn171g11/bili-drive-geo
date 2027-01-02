@@ -1,3 +1,5 @@
+> **新版铁律优先（2027-01-02）**：本文中出现的 0.5 s/1 s/2 fps 等粗采样参数仅可用于“变化触发/复核定位”的辅助步骤；实际交付必须按 ≤0.4 s（≥2.5 fps）全片抽帧并逐帧审阅、写入 `frame_audit.jsonl`，且 `viewer.html` 仅内嵌 ≥16 张代表性证据照片而非全部抽帧。与下文冲突处以 SKILL.md“铁律”章节为准。
+
 # 高速 POV HUD 采集与核对流水线（实战优化版）
 
 本文件总结多次高速 POV 视频（含 G92 杭州湾 4× 视频与 G2503 南京绕城 6× 估算视频）转换中的有效流程与踩坑修正，配合 `scripts/hud_ocr.py`、`scripts/hud_presence.py`、`scripts/bili_download.py` 使用。
