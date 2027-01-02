@@ -1,0 +1,65 @@
+{
+ "bvid": "BV1oe2vzfEMJ",
+ "title": "跨区自驾POV No.41：宝鸡→陇南→兰州（陕西省宝鸡市渭滨区→甘肃省兰州市七里河区）",
+ "record_date": "2026-04-05",
+ "desc": "2026年4月5日陕西省、甘肃省境内自驾：宝鸡→陇南→兰州（陕西省宝鸡市渭滨区→甘肃省兰州市七里河区）。\n\n途径：陕西省宝鸡市（渭滨区、凤县）；甘肃省陇南市（两当县、徽县、成县、康县、武都区、宕昌县），定西市（岷县、漳县、陇西县、渭源县、临洮县），兰州市（七里河区）。\n\n行径：G85银昆高速、陕高速S28眉凤高速、甘高速S60凤同高速、G7011十天高速、567国道、G8513平绵高速、G75兰海高速。\n\n并线：甘高速S01大兰州环线、G1816乌玛高速。\n\n注：本视频中，甘高速S60凤同高速，由凤县（陕西）至同仁（青海），目前，先期建设凤县至合作段，部分路段已通车。视频中编号为甘高速S10，名称为凤合高速。现甘高速S10为正在规划建设中的张掖至马鬃山高速公路，简称张马高速。",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0.0,
+   "end_s": 5746.0,
+   "duration_s": 5747.0
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "dur": 5746,
+ "crs": "EPSG:4326",
+ "route_engine": "osm+osrm",
+ "frame_interval_s": 15.0,
+ "dense_interval_s": 4.0,
+ "dense_range": [],
+ "source": "bili-api",
+ "frame_plan_file": "frame_plan.json",
+ "notes": [],
+ "speed_warn_kmh": 130.0,
+ "playback_speed": 5.0,
+ "playback_speed_estimated": false,
+ "speed_note": "片头信息卡明确标注“后期5.0X加速”（收录时间 2026年4月5日、行驶里程约717km、驾驶时长约8时57分含休息时间、行车记录仪拍摄）。sec.v 已按倍速 5 折算为实际驾驶车速（平均约 91.5 km/h，最高约 123 km/h），sec.v_raw_video_kmh 保留视频时间推进速度；作者可能剪去服务区/休息片段，个别站间按 5× 折算车速在 115–124 km/h 属正常误差范围。",
+ "hud_layout": "generic_hud",
+ "km_total": 716.671,
+ "hud_type": "跨区自驾POV 作者叠加 HUD：顶部居中黄框（省市区县）+ 白框（当前道路/状态）；右上盾牌徽标 + 高德服务区/停车区提醒卡 + 限速圆牌 + 高德小地图；底部固定 48 站进度条（每站上方道路盾牌 + 红色进度标记块位于相邻两站之间）；片头 2 卡（标题/信息卡）、片尾 BGM 鸣谢卡 + End 卡；无 0.1km 里程读数",
+ "hud_capture": {
+  "frames": "全片 1080P AVC 30fps（2364.1MB, 5746.46s）；5s 均匀抽帧 1150 帧（/tmp/bv1oe_5s）；片头 4fps + 片尾 4fps；47 个红标跳变时刻 0.5s 复采；5035–5184s 逐秒复采；限速圆牌全片 5s OCR + 关键帧人工核对",
+  "ocr_region": "顶部黄框(800,0,1120,54)、顶部白框(815,52,1115,98)、右上盾牌(1512,2,1640,102)、服务区卡(1628,35,1732,195)、限速圆牌(1680,130,1792,226)、底部红标(y=967–980 像素检测)",
+  "windows": "站点红标切换时刻 0.5s 复采；片头/片尾 4fps；玉井—高家堡段逐秒 OCR 复核",
+  "marks100": "无 0.1km 里程读数，marks100=[]（底部进度条为 48 站示意，非等距公里尺）；不编造百米点"
+ },
+ "source_notes": "路线：Overpass OSM 高速/国道有向图（G85/S28/S10/S60/G7011/G567/G8513/G75 + links）Dijkstra 寻路 703.58km（宝鸡南主线→西果园）+ 宝鸡南入口匝道 OSM motorway_link 2.80km + 西果园→兰州南 G75 主线/匝道 3.82km + 兰州南→晏家坪 OSRM 6.48km = 716.67km（作者标注 约717km，差 -0.05%）。站点/互通：OSM motorway_junction（ref/name）+ 服务区卡片距离校准（太石服务区、谢家坝停车区等）；OSM 缺失/无名的站点（宝鸡南入口、李家河、栗川、纸坊、武都、路园、玉井、高家堡、辛店、安家嘴、兰州南等）按 OSM 无名互通节点 ref、镇/村节点投影与服务区距离曲线定位并在 exits/nodes 中逐条注明。高德/百度/腾讯 MCP 地理编码接口本次不可用（超时），未用于节点落点；OSM 无名节点以 OSM 坐标 + 备注来源为 osm。",
+ "hud_layout_choice": "非 G92 面板版式：sec.hud 为文本摘要（无 0.1km 数值读数）；clean_dataset 走通用分支（generic_text_only）",
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 0
+  }
+ },
+ "qc_summary": {
+  "dur_s": 5746,
+  "video_seconds": 5746.46,
+  "total_km": 716.671,
+  "official_km": 717.0,
+  "playback_speed": 5.0,
+  "playback_speed_estimated": false,
+  "route_note": "OSM 有向图 + OSRM 路线 716.67km，与片头“约717km”一致（-0.05%）；主线 703.58km（成县→小川段 G567 货车缓行、玉井—临洮段经服务区距离校准）",
+  "frame_plan": "01 通用抽帧计划（15s/4s 规划）；实际 HUD 采集采用 5s 全片 1150 帧 + 红标 0.5s 复采 + 片头/片尾 4fps + 逐秒复查片段",
+  "km_total": 716.671,
+  "station_count": 48,
+  "service_area_count": 22,
+  "region_count": 14,
+  "speed_warn_kmh": 130.0,
+  "speed_warn_note": "路段限速 120 km/h（G75 兰海高速临洮—兰州段）；考虑片头标注 5.0X 为标称值及红标 0.5s 采样/服务区距离 ±0.1km 分辨率误差，速度尖峰预警阈值取 130 km/h，超过者均保留预警（clamp-mode=warn，不做静默修改）"
+ }
+}

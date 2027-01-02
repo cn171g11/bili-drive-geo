@@ -1,0 +1,1499 @@
+{
+ "method": "5s 全片 OCR（1150 帧）+ 红标跳变 0.5s 复采 + 片头/片尾 4fps + 逐秒复核片段（5035–5184s）；按 (district, shield, top, limit) 变化合并",
+ "states": [
+  {
+   "t": 0,
+   "km": 0.0,
+   "district": "",
+   "shield": "",
+   "top": "",
+   "limit": "",
+   "phase": "intro"
+  },
+  {
+   "t": 10,
+   "km": 0.0,
+   "district": "渭滨区",
+   "shield": "G85",
+   "top": "G85银昆高速入口",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 98,
+   "km": 0.853,
+   "district": "渭滨区",
+   "shield": "G85",
+   "top": "银昆高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 280,
+   "km": 19.95,
+   "district": "凤县",
+   "shield": "G85",
+   "top": "银昆高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 546,
+   "km": 49.485,
+   "district": "凤县",
+   "shield": "G85",
+   "top": "银昆高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 550,
+   "km": 50.0,
+   "district": "凤县",
+   "shield": "G85",
+   "top": "银昆高速",
+   "limit": "40",
+   "phase": "drive"
+  },
+  {
+   "t": 566,
+   "km": 51.801,
+   "district": "凤县",
+   "shield": "S28",
+   "top": "陕高速S28眉凤高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 570,
+   "km": 52.251,
+   "district": "凤县",
+   "shield": "S28",
+   "top": "陕高速S28眉凤高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1035,
+   "km": 106.416,
+   "district": "两当县",
+   "shield": "S28",
+   "top": "陕高速S28眉凤高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1036,
+   "km": 106.526,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1041,
+   "km": 107.105,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1045,
+   "km": 107.593,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 1076,
+   "km": 111.375,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1080,
+   "km": 111.863,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1141,
+   "km": 119.292,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1145,
+   "km": 119.76,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 1156,
+   "km": 121.045,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1160,
+   "km": 121.513,
+   "district": "两当县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1200,
+   "km": 126.188,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1251,
+   "km": 132.148,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1255,
+   "km": 132.616,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 1276,
+   "km": 135.137,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1280,
+   "km": 135.622,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1366,
+   "km": 146.035,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1370,
+   "km": 146.52,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 1411,
+   "km": 151.535,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1415,
+   "km": 152.071,
+   "district": "徽县",
+   "shield": "S60",
+   "top": "甘高速S60凤同高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1474,
+   "km": 159.976,
+   "district": "徽县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1476,
+   "km": 160.252,
+   "district": "徽县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1480,
+   "km": 160.805,
+   "district": "徽县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 1566,
+   "km": 174.763,
+   "district": "徽县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1570,
+   "km": 175.343,
+   "district": "徽县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1575,
+   "km": 176.068,
+   "district": "成县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 1586,
+   "km": 177.664,
+   "district": "成县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1590,
+   "km": 178.244,
+   "district": "成县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 1671,
+   "km": 189.992,
+   "district": "成县",
+   "shield": "G7011",
+   "top": "G7011十天高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1675,
+   "km": 190.521,
+   "district": "成县",
+   "shield": "G7011",
+   "top": "G7011十天高速出口",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1731,
+   "km": 192.386,
+   "district": "成县",
+   "shield": "G567",
+   "top": "567国道（礼县—康县）",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2045,
+   "km": 204.221,
+   "district": "成县",
+   "shield": "G567",
+   "top": "567国道（礼县—康县）",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 2096,
+   "km": 212.197,
+   "district": "成县",
+   "shield": "G567",
+   "top": "567国道（礼县—康县）",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2100,
+   "km": 212.823,
+   "district": "成县",
+   "shield": "G567",
+   "top": "567国道（礼县—康县）",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 2111,
+   "km": 214.55,
+   "district": "成县",
+   "shield": "G567",
+   "top": "567国道（礼县—康县）",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2113,
+   "km": 214.817,
+   "district": "成县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2125,
+   "km": 216.192,
+   "district": "成县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 2136,
+   "km": 217.454,
+   "district": "成县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2140,
+   "km": 217.913,
+   "district": "成县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2166,
+   "km": 220.896,
+   "district": "成县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2170,
+   "km": 221.355,
+   "district": "成县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 2186,
+   "km": 223.191,
+   "district": "成县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2190,
+   "km": 223.65,
+   "district": "成县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2210,
+   "km": 225.945,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2256,
+   "km": 231.223,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2260,
+   "km": 231.682,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 2276,
+   "km": 233.905,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2280,
+   "km": 234.558,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2291,
+   "km": 236.353,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2295,
+   "km": 237.005,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 2316,
+   "km": 240.432,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2320,
+   "km": 241.084,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 2336,
+   "km": 243.695,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2340,
+   "km": 244.347,
+   "district": "康县",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2390,
+   "km": 251.477,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2401,
+   "km": 252.527,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2405,
+   "km": 252.908,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 2456,
+   "km": 257.775,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2460,
+   "km": 258.157,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 2476,
+   "km": 260.17,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2480,
+   "km": 260.686,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2491,
+   "km": 262.104,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2495,
+   "km": 262.62,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 2516,
+   "km": 265.328,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2520,
+   "km": 265.844,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2601,
+   "km": 276.289,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2605,
+   "km": 276.805,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 2631,
+   "km": 280.179,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2635,
+   "km": 280.738,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2661,
+   "km": 284.372,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2665,
+   "km": 284.931,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 2681,
+   "km": 287.167,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2685,
+   "km": 287.726,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 2716,
+   "km": 291.835,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2720,
+   "km": 292.294,
+   "district": "武都区",
+   "shield": "G8513",
+   "top": "G8513平绵高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2815,
+   "km": 303.26,
+   "district": "武都区",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 2816,
+   "km": 303.426,
+   "district": "武都区",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2820,
+   "km": 304.079,
+   "district": "武都区",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 2866,
+   "km": 311.433,
+   "district": "武都区",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2870,
+   "km": 312.042,
+   "district": "武都区",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 3075,
+   "km": 342.218,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 3081,
+   "km": 343.013,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3085,
+   "km": 343.543,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 3116,
+   "km": 347.648,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3120,
+   "km": 348.178,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 3146,
+   "km": 351.62,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3150,
+   "km": 352.15,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 3161,
+   "km": 353.607,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3165,
+   "km": 354.137,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 3201,
+   "km": 358.882,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3205,
+   "km": 359.409,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 3276,
+   "km": 368.764,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3280,
+   "km": 369.291,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 3311,
+   "km": 373.375,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3315,
+   "km": 373.902,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 3366,
+   "km": 380.622,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3370,
+   "km": 381.149,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 3481,
+   "km": 397.136,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3485,
+   "km": 397.654,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 3581,
+   "km": 410.127,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3585,
+   "km": 410.684,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 3616,
+   "km": 415.003,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3620,
+   "km": 415.56,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 3676,
+   "km": 423.361,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3680,
+   "km": 423.918,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 3866,
+   "km": 449.048,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3870,
+   "km": 449.578,
+   "district": "宕昌县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 3885,
+   "km": 451.567,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 3891,
+   "km": 452.363,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3895,
+   "km": 452.893,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 4001,
+   "km": 466.977,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4005,
+   "km": 467.512,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4031,
+   "km": 470.99,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4035,
+   "km": 471.525,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 4091,
+   "km": 478.486,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4095,
+   "km": 478.965,
+   "district": "岷县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4205,
+   "km": 492.123,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4221,
+   "km": 494.037,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4225,
+   "km": 494.516,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 4326,
+   "km": 506.646,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4330,
+   "km": 507.163,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4416,
+   "km": 518.272,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4420,
+   "km": 518.789,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 4456,
+   "km": 523.439,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4460,
+   "km": 523.955,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4491,
+   "km": 527.956,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4495,
+   "km": 528.472,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 4511,
+   "km": 530.537,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4515,
+   "km": 531.053,
+   "district": "漳县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4525,
+   "km": 532.343,
+   "district": "陇西县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4551,
+   "km": 535.699,
+   "district": "陇西县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4555,
+   "km": 536.215,
+   "district": "陇西县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 4596,
+   "km": 541.506,
+   "district": "陇西县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4600,
+   "km": 542.022,
+   "district": "陇西县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4612,
+   "km": 543.571,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4616,
+   "km": 544.087,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4620,
+   "km": 544.603,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 4671,
+   "km": 551.998,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4675,
+   "km": 552.637,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 4811,
+   "km": 573.394,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4815,
+   "km": 573.988,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "80",
+   "phase": "drive"
+  },
+  {
+   "t": 4896,
+   "km": 586.013,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4900,
+   "km": 586.607,
+   "district": "渭源县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 5007,
+   "km": 603.759,
+   "district": "临洮县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 5098,
+   "km": 619.176,
+   "district": "临洮县",
+   "shield": "G75·S01",
+   "top": "G75兰海高速/S01大兰州环线",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 5108,
+   "km": 620.9,
+   "district": "临洮县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 5111,
+   "km": 621.323,
+   "district": "临洮县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 5115,
+   "km": 621.887,
+   "district": "临洮县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 5156,
+   "km": 627.682,
+   "district": "临洮县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 5160,
+   "km": 628.365,
+   "district": "临洮县",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 5298,
+   "km": 651.927,
+   "district": "临洮县",
+   "shield": "G75·G1816",
+   "top": "G75兰海高速/G1816乌玛高速",
+   "limit": "120",
+   "phase": "drive"
+  },
+  {
+   "t": 5536,
+   "km": 688.56,
+   "district": "临洮县",
+   "shield": "G75·G1816",
+   "top": "G75兰海高速/G1816乌玛高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 5540,
+   "km": 689.171,
+   "district": "临洮县",
+   "shield": "G75·G1816",
+   "top": "G75兰海高速/G1816乌玛高速",
+   "limit": "60",
+   "phase": "drive"
+  },
+  {
+   "t": 5580,
+   "km": 695.282,
+   "district": "七里河区",
+   "shield": "G75·G1816",
+   "top": "G75兰海高速/G1816乌玛高速",
+   "limit": "60",
+   "phase": "drive"
+  },
+  {
+   "t": 5586,
+   "km": 696.199,
+   "district": "七里河区",
+   "shield": "G75·G1816",
+   "top": "G75兰海高速/G1816乌玛高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 5590,
+   "km": 696.81,
+   "district": "七里河区",
+   "shield": "G75·G1816",
+   "top": "G75兰海高速/G1816乌玛高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 5719,
+   "km": 714.872,
+   "district": "七里河区",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "100",
+   "phase": "drive"
+  },
+  {
+   "t": 5731,
+   "km": 716.671,
+   "district": "七里河区",
+   "shield": "G75",
+   "top": "G75兰海高速",
+   "limit": "",
+   "phase": "outro"
+  },
+  {
+   "t": 5732,
+   "km": 716.671,
+   "district": "",
+   "shield": "",
+   "top": "",
+   "limit": "",
+   "phase": "outro"
+  }
+ ]
+}
