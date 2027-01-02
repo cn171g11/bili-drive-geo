@@ -1,0 +1,222 @@
+[
+  {
+    "target": "event",
+    "index": 0,
+    "t": 0.0,
+    "name": "片头：兰州市安宁区 G6 京藏高速入口",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "title",
+        "token": "京藏高速入口",
+        "candidate": "京藏高速",
+        "similarity": 0.8
+      },
+      {
+        "field": "desc",
+        "token": "京藏高速」",
+        "candidate": "京藏高速",
+        "similarity": 0.889
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 5,
+    "t": 345.0,
+    "name": "导航卡目标切换：永登",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 6,
+    "t": 567.0,
+    "name": "导航卡目标切换：安门",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 8,
+    "t": 931.0,
+    "name": "导航卡目标切换：武威",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 11,
+    "t": 1625.0,
+    "name": "导航卡目标切换：永昌",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 13,
+    "t": 2111.0,
+    "name": "导航卡目标切换：长城驿",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 15,
+    "t": 2704.0,
+    "name": "导航卡目标切换：山丹",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [
+      {
+        "field": "desc",
+        "token": "山丹",
+        "candidate": "山丹西",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 16,
+    "t": 2820.0,
+    "name": "导航卡目标切换：山丹",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [
+      {
+        "field": "desc",
+        "token": "山丹",
+        "candidate": "山丹西",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 18,
+    "t": 3138.0,
+    "name": "导航卡目标切换：目标8",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 20,
+    "t": 3465.0,
+    "name": "导航卡目标切换：目标9",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 22,
+    "t": 3695.0,
+    "name": "导航卡目标切换：東州",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 24,
+    "t": 4205.0,
+    "name": "导航卡目标切换：金塔南",
+    "source": "hud",
+    "issues": [
+      "desc:含疑似乱码符号或异常小写英文串"
+    ],
+    "fuzzy_candidates": [],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "event",
+    "index": 25,
+    "t": 4467.0,
+    "name": "G30 连霍高速 → 甘高速 S65 酒航高速",
+    "source": "hud",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "desc",
+        "token": "酒航高速」",
+        "candidate": "酒航高速",
+        "similarity": 0.889
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 0,
+    "t": 17.0,
+    "name": "兰州西",
+    "source": "osm",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "京藏高速起点",
+        "candidate": "京藏高速",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  },
+  {
+    "target": "node",
+    "index": 35,
+    "t": 4501.0,
+    "name": "酒泉东",
+    "source": "osm",
+    "issues": [],
+    "fuzzy_candidates": [
+      {
+        "field": "verify_note",
+        "token": "酒航高速转换",
+        "candidate": "酒航高速",
+        "similarity": 0.8
+      }
+    ],
+    "action": "建议裁切对应时间戳画面交由 VLM 复读，或用高德/百度/腾讯核验官方名称"
+  }
+]

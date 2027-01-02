@@ -1,0 +1,5332 @@
+[
+ {
+  "t": 0.0,
+  "s": 0.975,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 10.0,
+  "s": 0.975,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 17.0,
+  "s": 0.975,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：兰州西",
+  "suspect": false,
+  "note": "G6 京藏高速起点（兰州市安宁区）；OSM motorway_junction 投影 s=1.177 km（偏差 0.007 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=0.975 km"
+ },
+ {
+  "t": 20.0,
+  "s": 1.148,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 30.0,
+  "s": 1.983,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 40.0,
+  "s": 3.092,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 50.0,
+  "s": 4.504,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 60.0,
+  "s": 5.815,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 70.0,
+  "s": 7.025,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 80.0,
+  "s": 8.436,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 90.0,
+  "s": 9.747,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 100.0,
+  "s": 11.058,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 103.0,
+  "s": 11.562,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：树屏",
+  "suspect": false,
+  "note": "G6/S13 中川机场联络线共线起点；OSM motorway_junction 投影 s=11.507 km（偏差 0.233 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=11.562 km"
+ },
+ {
+  "t": 110.0,
+  "s": 12.47,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 120.0,
+  "s": 13.78,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 130.0,
+  "s": 15.192,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 140.0,
+  "s": 16.604,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 143.0,
+  "s": 17.007,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：茅茨岘",
+  "suspect": false,
+  "note": "G6→G30 转换（HUD t=109 盾牌切换）；OSM motorway_junction 投影 s=16.970 km（偏差 0.006 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=17.007 km"
+ },
+ {
+  "t": 150.0,
+  "s": 17.955,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 160.0,
+  "s": 19.023,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 170.0,
+  "s": 20.233,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 180.0,
+  "s": 21.746,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 190.0,
+  "s": 23.258,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 200.0,
+  "s": 24.771,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 210.0,
+  "s": 26.485,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 220.0,
+  "s": 27.997,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 230.0,
+  "s": 29.409,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 240.0,
+  "s": 30.72,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 250.0,
+  "s": 32.232,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 260.0,
+  "s": 33.543,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 270.0,
+  "s": 35.055,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 280.0,
+  "s": 36.406,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 290.0,
+  "s": 37.677,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 300.0,
+  "s": 39.089,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 310.0,
+  "s": 40.702,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 320.0,
+  "s": 42.214,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 330.0,
+  "s": 43.928,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 340.0,
+  "s": 45.434,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 345.0,
+  "s": 46.173,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：龙泉寺",
+  "suspect": false,
+  "note": "出口：龙泉寺；OSM motorway_junction 投影 s=45.867 km（偏差 0.026 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=46.173 km"
+ },
+ {
+  "t": 350.0,
+  "s": 47.02,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 360.0,
+  "s": 48.593,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 370.0,
+  "s": 50.105,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 380.0,
+  "s": 51.618,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 390.0,
+  "s": 53.231,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 400.0,
+  "s": 54.844,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 410.0,
+  "s": 56.457,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 420.0,
+  "s": 58.071,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 430.0,
+  "s": 59.684,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 440.0,
+  "s": 61.297,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 450.0,
+  "s": 62.91,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 460.0,
+  "s": 64.524,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 470.0,
+  "s": 66.137,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 480.0,
+  "s": 67.75,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 490.0,
+  "s": 69.263,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 500.0,
+  "s": 70.977,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 510.0,
+  "s": 72.59,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 520.0,
+  "s": 74.103,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 530.0,
+  "s": 75.615,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 540.0,
+  "s": 77.228,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 550.0,
+  "s": 78.741,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 560.0,
+  "s": 80.347,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 567.0,
+  "s": 81.38,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：安门",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 52.6 km"
+ },
+ {
+  "t": 570.0,
+  "s": 81.784,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 580.0,
+  "s": 83.296,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 590.0,
+  "s": 84.809,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 600.0,
+  "s": 86.422,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 601.0,
+  "s": 86.624,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：中堡",
+  "suspect": false,
+  "note": "出口：中堡；OSM motorway_junction 投影 s=86.639 km（偏差 0.032 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=86.624 km"
+ },
+ {
+  "t": 610.0,
+  "s": 88.06,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 620.0,
+  "s": 89.548,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 630.0,
+  "s": 91.06,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 640.0,
+  "s": 92.774,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 650.0,
+  "s": 94.287,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 652.0,
+  "s": 94.589,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：武胜驿",
+  "suspect": false,
+  "note": "出口：武胜驿；OSM motorway_junction 投影 s=94.684 km（偏差 0.021 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=94.589 km"
+ },
+ {
+  "t": 660.0,
+  "s": 95.9,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 670.0,
+  "s": 97.513,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 680.0,
+  "s": 99.126,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 690.0,
+  "s": 100.639,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 700.0,
+  "s": 102.151,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 710.0,
+  "s": 103.664,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 719.0,
+  "s": 105.075,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：天祝",
+  "suspect": false,
+  "note": "出口：天祝；OSM motorway_junction 投影 s=105.039 km（偏差 0.027 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=105.075 km"
+ },
+ {
+  "t": 720.0,
+  "s": 105.176,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 730.0,
+  "s": 106.326,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 740.0,
+  "s": 107.596,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 750.0,
+  "s": 108.806,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 760.0,
+  "s": 110.117,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 770.0,
+  "s": 111.528,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 780.0,
+  "s": 112.839,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 790.0,
+  "s": 114.251,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 800.0,
+  "s": 115.662,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 810.0,
+  "s": 117.175,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 820.0,
+  "s": 118.586,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 830.0,
+  "s": 120.2,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 840.0,
+  "s": 121.511,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 850.0,
+  "s": 123.023,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 860.0,
+  "s": 124.535,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 870.0,
+  "s": 126.249,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 880.0,
+  "s": 127.762,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 890.0,
+  "s": 129.375,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 900.0,
+  "s": 130.686,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 910.0,
+  "s": 132.098,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 920.0,
+  "s": 133.455,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 930.0,
+  "s": 134.932,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 931.0,
+  "s": 135.08,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：武威",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 91.5 km"
+ },
+ {
+  "t": 940.0,
+  "s": 136.391,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 950.0,
+  "s": 137.803,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 960.0,
+  "s": 139.315,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 970.0,
+  "s": 140.626,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 971.0,
+  "s": 140.827,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：安门",
+  "suspect": false,
+  "note": "安门服务区/出口；OSM motorway_junction 投影 s=140.737 km（偏差 0.005 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=140.827 km"
+ },
+ {
+  "t": 980.0,
+  "s": 142.138,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 984.0,
+  "s": 142.743,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：古浪南",
+  "suspect": false,
+  "note": "出口：古浪南；OSM motorway_junction 投影 s=176.500 km（偏差 0.006 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=142.743 km"
+ },
+ {
+  "t": 990.0,
+  "s": 143.531,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1000.0,
+  "s": 144.845,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1010.0,
+  "s": 146.159,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1020.0,
+  "s": 147.472,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1030.0,
+  "s": 148.786,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1040.0,
+  "s": 150.1,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1050.0,
+  "s": 151.414,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1060.0,
+  "s": 152.727,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1070.0,
+  "s": 154.041,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1080.0,
+  "s": 155.355,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1090.0,
+  "s": 156.668,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1100.0,
+  "s": 157.982,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1110.0,
+  "s": 159.296,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1120.0,
+  "s": 160.609,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1130.0,
+  "s": 161.923,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1140.0,
+  "s": 163.237,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1150.0,
+  "s": 164.55,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1160.0,
+  "s": 165.864,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1170.0,
+  "s": 167.178,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1180.0,
+  "s": 168.492,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1190.0,
+  "s": 169.805,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1200.0,
+  "s": 171.119,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1210.0,
+  "s": 172.433,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1220.0,
+  "s": 173.746,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1230.0,
+  "s": 175.06,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1240.0,
+  "s": 176.374,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1250.0,
+  "s": 177.687,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1260.0,
+  "s": 179.001,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1270.0,
+  "s": 180.315,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1280.0,
+  "s": 181.628,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1290.0,
+  "s": 182.942,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1300.0,
+  "s": 184.256,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1310.0,
+  "s": 185.569,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1320.0,
+  "s": 186.883,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1330.0,
+  "s": 188.197,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1340.0,
+  "s": 189.511,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1350.0,
+  "s": 190.824,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1360.0,
+  "s": 192.138,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1370.0,
+  "s": 193.452,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1380.0,
+  "s": 194.765,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1390.0,
+  "s": 196.079,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1400.0,
+  "s": 197.393,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1410.0,
+  "s": 198.706,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1420.0,
+  "s": 200.02,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1430.0,
+  "s": 201.334,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1440.0,
+  "s": 202.647,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1450.0,
+  "s": 203.961,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1460.0,
+  "s": 205.275,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1470.0,
+  "s": 206.589,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1480.0,
+  "s": 207.902,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1490.0,
+  "s": 209.216,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1500.0,
+  "s": 210.53,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1510.0,
+  "s": 211.843,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1520.0,
+  "s": 213.157,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1530.0,
+  "s": 214.471,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1540.0,
+  "s": 215.784,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1550.0,
+  "s": 217.098,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1560.0,
+  "s": 218.412,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1570.0,
+  "s": 219.725,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1580.0,
+  "s": 221.039,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1590.0,
+  "s": 222.353,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1600.0,
+  "s": 223.667,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1608.0,
+  "s": 224.717,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：古浪北",
+  "suspect": false,
+  "note": "出口：古浪北；OSM motorway_junction 投影 s=184.199 km（偏差 0.039 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=224.717 km"
+ },
+ {
+  "t": 1610.0,
+  "s": 225.02,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1612.0,
+  "s": 225.322,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：武威南",
+  "suspect": false,
+  "note": "武威南枢纽；OSM motorway_junction 投影 s=225.345 km（偏差 0.020 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=225.322 km"
+ },
+ {
+  "t": 1620.0,
+  "s": 226.626,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1625.0,
+  "s": 227.365,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：永昌",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 78.1 km"
+ },
+ {
+  "t": 1630.0,
+  "s": 228.147,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1640.0,
+  "s": 229.785,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1650.0,
+  "s": 231.398,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1660.0,
+  "s": 233.012,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1670.0,
+  "s": 234.524,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1680.0,
+  "s": 236.238,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1690.0,
+  "s": 237.852,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1700.0,
+  "s": 239.465,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1710.0,
+  "s": 240.977,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1720.0,
+  "s": 242.49,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1730.0,
+  "s": 244.103,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1740.0,
+  "s": 245.716,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1750.0,
+  "s": 247.128,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1760.0,
+  "s": 248.64,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1770.0,
+  "s": 250.254,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1780.0,
+  "s": 251.968,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1790.0,
+  "s": 253.581,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1800.0,
+  "s": 255.194,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1810.0,
+  "s": 256.807,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1820.0,
+  "s": 258.522,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1830.0,
+  "s": 260.236,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1840.0,
+  "s": 261.849,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1850.0,
+  "s": 263.563,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1860.0,
+  "s": 265.176,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1865.0,
+  "s": 265.983,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：丰乐",
+  "suspect": false,
+  "note": "出口：丰乐；OSM motorway_junction 投影 s=265.997 km（偏差 0.004 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=265.983 km"
+ },
+ {
+  "t": 1870.0,
+  "s": 266.89,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1880.0,
+  "s": 268.403,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1890.0,
+  "s": 270.117,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1900.0,
+  "s": 271.629,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1910.0,
+  "s": 273.243,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1920.0,
+  "s": 274.654,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1930.0,
+  "s": 276.368,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1940.0,
+  "s": 277.982,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1950.0,
+  "s": 279.696,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1960.0,
+  "s": 281.41,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1970.0,
+  "s": 283.023,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1980.0,
+  "s": 284.737,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 1990.0,
+  "s": 286.35,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2000.0,
+  "s": 287.863,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2010.0,
+  "s": 289.476,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2020.0,
+  "s": 291.19,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2030.0,
+  "s": 292.904,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2040.0,
+  "s": 294.518,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2050.0,
+  "s": 296.232,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2060.0,
+  "s": 297.946,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2070.0,
+  "s": 299.66,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2080.0,
+  "s": 301.273,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2090.0,
+  "s": 302.987,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2096.0,
+  "s": 303.996,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：永昌南",
+  "suspect": false,
+  "note": "出口：永昌南；OSM motorway_junction 投影 s=303.935 km（偏差 0.005 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=303.996 km"
+ },
+ {
+  "t": 2100.0,
+  "s": 304.701,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2110.0,
+  "s": 306.185,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2111.0,
+  "s": 306.333,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：长城驿",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 86.8 km"
+ },
+ {
+  "t": 2114.0,
+  "s": 306.736,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：永昌",
+  "suspect": false,
+  "note": "出口：永昌；OSM motorway_junction 投影 s=306.792 km（偏差 0.023 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=306.736 km"
+ },
+ {
+  "t": 2120.0,
+  "s": 307.492,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2130.0,
+  "s": 309.156,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2140.0,
+  "s": 310.769,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2150.0,
+  "s": 312.483,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2160.0,
+  "s": 314.198,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2170.0,
+  "s": 315.811,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2180.0,
+  "s": 317.525,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2190.0,
+  "s": 319.239,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2200.0,
+  "s": 320.852,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2210.0,
+  "s": 322.365,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2220.0,
+  "s": 323.877,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2227.0,
+  "s": 324.785,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：马营",
+  "suspect": false,
+  "note": "出口：马营；OSM motorway_junction 投影 s=324.844 km（偏差 0.044 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=324.785 km"
+ },
+ {
+  "t": 2230.0,
+  "s": 325.289,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2240.0,
+  "s": 327.003,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2250.0,
+  "s": 328.636,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2260.0,
+  "s": 330.33,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2270.0,
+  "s": 331.843,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2280.0,
+  "s": 333.053,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2290.0,
+  "s": 334.666,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2300.0,
+  "s": 336.279,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2310.0,
+  "s": 337.892,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2320.0,
+  "s": 339.607,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2330.0,
+  "s": 341.018,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2340.0,
+  "s": 342.631,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2350.0,
+  "s": 344.245,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2360.0,
+  "s": 345.858,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2370.0,
+  "s": 347.471,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2380.0,
+  "s": 349.185,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2390.0,
+  "s": 350.899,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2400.0,
+  "s": 352.513,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2410.0,
+  "s": 354.227,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2420.0,
+  "s": 355.739,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2430.0,
+  "s": 357.05,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2440.0,
+  "s": 358.159,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2450.0,
+  "s": 359.369,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2460.0,
+  "s": 360.781,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2470.0,
+  "s": 362.192,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2480.0,
+  "s": 363.503,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2490.0,
+  "s": 364.915,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2500.0,
+  "s": 366.326,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2510.0,
+  "s": 367.738,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2520.0,
+  "s": 369.15,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2530.0,
+  "s": 370.561,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2532.0,
+  "s": 370.763,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：丰城",
+  "suspect": false,
+  "note": "出口：丰城堡；OSM motorway_junction 投影 s=370.772 km（偏差 0.034 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=370.763 km"
+ },
+ {
+  "t": 2540.0,
+  "s": 371.973,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2550.0,
+  "s": 373.384,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2560.0,
+  "s": 374.735,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2570.0,
+  "s": 375.804,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2580.0,
+  "s": 376.813,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2590.0,
+  "s": 378.023,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2600.0,
+  "s": 379.434,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2610.0,
+  "s": 380.846,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2620.0,
+  "s": 382.257,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2630.0,
+  "s": 383.669,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2640.0,
+  "s": 384.98,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2650.0,
+  "s": 386.391,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2660.0,
+  "s": 387.803,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2670.0,
+  "s": 389.215,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2680.0,
+  "s": 390.626,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2690.0,
+  "s": 391.937,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2700.0,
+  "s": 393.435,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2704.0,
+  "s": 394.026,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：山丹",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 18.2 km"
+ },
+ {
+  "t": 2710.0,
+  "s": 394.934,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2720.0,
+  "s": 396.547,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2730.0,
+  "s": 398.16,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2740.0,
+  "s": 399.874,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2750.0,
+  "s": 401.185,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2755.0,
+  "s": 401.992,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：山丹东",
+  "suspect": false,
+  "note": "出口：山丹东；OSM motorway_junction 投影 s=401.907 km（偏差 0.014 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=401.992 km"
+ },
+ {
+  "t": 2760.0,
+  "s": 402.899,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2770.0,
+  "s": 404.412,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2780.0,
+  "s": 406.025,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2790.0,
+  "s": 407.436,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2800.0,
+  "s": 409.151,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2810.0,
+  "s": 410.764,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2820.0,
+  "s": 412.302,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2830.0,
+  "s": 414.017,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2834.0,
+  "s": 414.622,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：山丹西",
+  "suspect": false,
+  "note": "出口：山丹西；OSM motorway_junction 投影 s=414.603 km（偏差 0.001 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=414.622 km"
+ },
+ {
+  "t": 2840.0,
+  "s": 415.428,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2850.0,
+  "s": 416.84,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2860.0,
+  "s": 418.554,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2870.0,
+  "s": 420.268,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2880.0,
+  "s": 421.78,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2890.0,
+  "s": 423.495,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2900.0,
+  "s": 425.108,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2910.0,
+  "s": 426.822,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2920.0,
+  "s": 428.536,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2930.0,
+  "s": 430.25,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2940.0,
+  "s": 431.863,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2950.0,
+  "s": 433.578,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2960.0,
+  "s": 435.09,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2964.0,
+  "s": 435.594,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：东乐",
+  "suspect": false,
+  "note": "出口：东乐；OSM motorway_junction 投影 s=435.587 km（偏差 0.054 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=435.594 km"
+ },
+ {
+  "t": 2970.0,
+  "s": 436.401,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2980.0,
+  "s": 437.812,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 2990.0,
+  "s": 439.123,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3000.0,
+  "s": 440.736,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3010.0,
+  "s": 442.35,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3020.0,
+  "s": 444.064,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3030.0,
+  "s": 445.677,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3040.0,
+  "s": 447.391,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3050.0,
+  "s": 448.803,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3054.0,
+  "s": 449.509,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：老寺庙",
+  "suspect": false,
+  "note": "出口：老寺庙；OSM motorway_junction 投影 s=449.461 km（偏差 0.031 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=449.509 km"
+ },
+ {
+  "t": 3060.0,
+  "s": 450.517,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3070.0,
+  "s": 452.231,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3080.0,
+  "s": 453.945,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3090.0,
+  "s": 455.558,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3100.0,
+  "s": 457.172,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3110.0,
+  "s": 458.886,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3120.0,
+  "s": 460.6,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3130.0,
+  "s": 462.213,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3138.0,
+  "s": 463.448,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：目标8",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 47.8 km"
+ },
+ {
+  "t": 3140.0,
+  "s": 463.751,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3150.0,
+  "s": 465.465,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3159.0,
+  "s": 466.977,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：张掖",
+  "suspect": false,
+  "note": "出口：张掖；OSM motorway_junction 投影 s=467.008 km（偏差 0.095 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=466.977 km"
+ },
+ {
+  "t": 3160.0,
+  "s": 467.179,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3170.0,
+  "s": 468.792,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3180.0,
+  "s": 470.506,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3190.0,
+  "s": 472.14,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3200.0,
+  "s": 473.733,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3210.0,
+  "s": 475.447,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3215.0,
+  "s": 476.254,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：张掖西",
+  "suspect": false,
+  "note": "出口：张掖西；OSM motorway_junction 投影 s=476.254 km（偏差 0.018 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=476.254 km"
+ },
+ {
+  "t": 3220.0,
+  "s": 477.06,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3230.0,
+  "s": 478.573,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3239.0,
+  "s": 480.085,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：甘州",
+  "suspect": false,
+  "note": "出口：甘州；OSM motorway_junction 投影 s=480.124 km（偏差 0.011 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=480.085 km"
+ },
+ {
+  "t": 3240.0,
+  "s": 480.287,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3250.0,
+  "s": 481.678,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3260.0,
+  "s": 481.785,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3270.0,
+  "s": 481.785,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3280.0,
+  "s": 482.606,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3290.0,
+  "s": 484.32,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3300.0,
+  "s": 485.933,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3310.0,
+  "s": 487.546,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3320.0,
+  "s": 489.261,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3330.0,
+  "s": 490.975,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3340.0,
+  "s": 492.588,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3350.0,
+  "s": 494.302,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3360.0,
+  "s": 495.915,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3370.0,
+  "s": 497.428,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3380.0,
+  "s": 498.739,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3390.0,
+  "s": 500.15,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3400.0,
+  "s": 501.562,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3410.0,
+  "s": 502.973,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3419.0,
+  "s": 504.486,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：张掖丹霞",
+  "suspect": false,
+  "note": "出口：张掖丹霞；OSM motorway_junction 投影 s=504.686 km（偏差 0.062 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=504.486 km"
+ },
+ {
+  "t": 3420.0,
+  "s": 504.687,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3430.0,
+  "s": 506.402,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3440.0,
+  "s": 507.813,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3443.0,
+  "s": 508.216,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：临泽",
+  "suspect": false,
+  "note": "出口：临泽；OSM motorway_junction 投影 s=508.214 km（偏差 0.033 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=508.216 km"
+ },
+ {
+  "t": 3450.0,
+  "s": 509.225,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3460.0,
+  "s": 510.831,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3465.0,
+  "s": 511.569,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：目标9",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 36.5 km"
+ },
+ {
+  "t": 3470.0,
+  "s": 512.376,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3480.0,
+  "s": 513.707,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3490.0,
+  "s": 515.098,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3500.0,
+  "s": 516.712,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3510.0,
+  "s": 518.326,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3520.0,
+  "s": 520.039,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3530.0,
+  "s": 521.652,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3540.0,
+  "s": 523.367,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3550.0,
+  "s": 524.979,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3560.0,
+  "s": 526.693,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3570.0,
+  "s": 528.409,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3580.0,
+  "s": 530.021,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3590.0,
+  "s": 531.634,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3600.0,
+  "s": 533.046,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3610.0,
+  "s": 534.659,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3620.0,
+  "s": 536.374,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3630.0,
+  "s": 538.087,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3640.0,
+  "s": 539.801,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3650.0,
+  "s": 541.516,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3660.0,
+  "s": 543.229,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3668.0,
+  "s": 544.44,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：高台",
+  "suspect": false,
+  "note": "出口：高台；OSM motorway_junction 投影 s=544.516 km（偏差 0.019 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=544.440 km"
+ },
+ {
+  "t": 3670.0,
+  "s": 544.742,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3680.0,
+  "s": 546.254,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3690.0,
+  "s": 547.854,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3695.0,
+  "s": 548.593,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：東州",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 78.3 km"
+ },
+ {
+  "t": 3700.0,
+  "s": 549.097,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3710.0,
+  "s": 550.327,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3720.0,
+  "s": 551.718,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3730.0,
+  "s": 553.231,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3740.0,
+  "s": 554.743,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3750.0,
+  "s": 556.256,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3760.0,
+  "s": 557.869,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3770.0,
+  "s": 559.583,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3780.0,
+  "s": 561.297,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3783.0,
+  "s": 561.801,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：梧桐泉",
+  "suspect": false,
+  "note": "出口：梧桐泉；OSM motorway_junction 投影 s=561.886 km（偏差 0.050 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=561.801 km"
+ },
+ {
+  "t": 3790.0,
+  "s": 562.81,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3800.0,
+  "s": 564.221,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3810.0,
+  "s": 565.935,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3820.0,
+  "s": 567.448,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3830.0,
+  "s": 568.859,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3840.0,
+  "s": 570.473,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3850.0,
+  "s": 571.884,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3860.0,
+  "s": 572.993,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3870.0,
+  "s": 574.607,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3880.0,
+  "s": 575.817,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3887.0,
+  "s": 576.825,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：元山子",
+  "suspect": false,
+  "note": "出口：元山子；OSM motorway_junction 投影 s=576.748 km（偏差 0.076 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=576.825 km"
+ },
+ {
+  "t": 3890.0,
+  "s": 577.228,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3900.0,
+  "s": 578.841,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3910.0,
+  "s": 580.455,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3920.0,
+  "s": 582.169,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3930.0,
+  "s": 583.883,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3940.0,
+  "s": 585.496,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3950.0,
+  "s": 587.21,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3960.0,
+  "s": 588.924,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3970.0,
+  "s": 590.538,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3980.0,
+  "s": 591.949,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 3990.0,
+  "s": 593.26,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4000.0,
+  "s": 594.571,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4010.0,
+  "s": 596.184,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4020.0,
+  "s": 597.898,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4030.0,
+  "s": 599.511,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4040.0,
+  "s": 601.226,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4050.0,
+  "s": 602.738,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4060.0,
+  "s": 604.351,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4070.0,
+  "s": 606.065,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4080.0,
+  "s": 607.679,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4090.0,
+  "s": 609.393,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4100.0,
+  "s": 610.905,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4101.0,
+  "s": 611.107,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：清水",
+  "suspect": false,
+  "note": "出口：清水；OSM motorway_junction 投影 s=611.019 km（偏差 0.051 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=611.107 km"
+ },
+ {
+  "t": 4110.0,
+  "s": 612.317,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4120.0,
+  "s": 613.93,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4130.0,
+  "s": 615.543,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4140.0,
+  "s": 617.257,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4150.0,
+  "s": 618.888,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4160.0,
+  "s": 620.518,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4170.0,
+  "s": 622.149,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4180.0,
+  "s": 623.779,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4190.0,
+  "s": 625.324,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4200.0,
+  "s": 626.977,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4205.0,
+  "s": 627.715,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "导航卡目标切换：金塔南",
+  "suspect": false,
+  "note": "右上导航卡剩余距离重置为 87.3 km"
+ },
+ {
+  "t": 4210.0,
+  "s": 628.421,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4220.0,
+  "s": 630.035,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4230.0,
+  "s": 631.648,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4240.0,
+  "s": 633.362,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4250.0,
+  "s": 634.975,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4260.0,
+  "s": 636.689,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4270.0,
+  "s": 638.303,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4280.0,
+  "s": 640.017,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4290.0,
+  "s": 641.65,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4300.0,
+  "s": 643.344,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4310.0,
+  "s": 645.058,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4320.0,
+  "s": 646.772,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4330.0,
+  "s": 648.385,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4340.0,
+  "s": 650.1,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4350.0,
+  "s": 651.511,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4360.0,
+  "s": 653.225,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4365.0,
+  "s": 654.032,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：总寨",
+  "suspect": false,
+  "note": "出口：总寨；OSM motorway_junction 投影 s=653.982 km（偏差 0.022 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=654.032 km"
+ },
+ {
+  "t": 4370.0,
+  "s": 654.738,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4380.0,
+  "s": 656.351,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4390.0,
+  "s": 657.964,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4400.0,
+  "s": 659.678,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4410.0,
+  "s": 661.191,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4420.0,
+  "s": 662.905,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4430.0,
+  "s": 664.417,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4440.0,
+  "s": 666.031,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4450.0,
+  "s": 667.745,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4460.0,
+  "s": 669.055,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4470.0,
+  "s": 670.265,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4480.0,
+  "s": 671.375,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4490.0,
+  "s": 672.484,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4500.0,
+  "s": 673.492,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4501.0,
+  "s": 673.694,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 互通：酒泉东",
+  "suspect": false,
+  "note": "G30→S65 酒航高速转换（HUD t=4467 盾牌切换）；OSM motorway_junction 投影 s=673.631 km（偏差 0.041 km）；t 由导航卡距离曲线反查；里程采用导航卡递推基准 s=673.694 km"
+ },
+ {
+  "t": 4510.0,
+  "s": 674.702,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4520.0,
+  "s": 675.71,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4530.0,
+  "s": 676.819,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4540.0,
+  "s": 677.928,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4550.0,
+  "s": 679.038,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4560.0,
+  "s": 680.147,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4570.0,
+  "s": 681.273,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4580.0,
+  "s": 682.365,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4590.0,
+  "s": 683.474,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4600.0,
+  "s": 684.583,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4610.0,
+  "s": 685.692,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4620.0,
+  "s": 686.801,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4630.0,
+  "s": 687.911,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4640.0,
+  "s": 689.02,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4650.0,
+  "s": 690.129,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4660.0,
+  "s": 691.137,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4670.0,
+  "s": 692.246,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4680.0,
+  "s": 693.355,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4690.0,
+  "s": 694.464,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4700.0,
+  "s": 695.574,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4710.0,
+  "s": 696.683,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4720.0,
+  "s": 697.792,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4730.0,
+  "s": 698.901,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4740.0,
+  "s": 700.01,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4750.0,
+  "s": 701.119,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4760.0,
+  "s": 702.228,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4770.0,
+  "s": 703.337,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4780.0,
+  "s": 704.447,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4790.0,
+  "s": 705.556,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4800.0,
+  "s": 706.665,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4810.0,
+  "s": 707.673,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4820.0,
+  "s": 708.782,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4830.0,
+  "s": 709.891,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4840.0,
+  "s": 711.001,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4850.0,
+  "s": 712.11,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4860.0,
+  "s": 713.219,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4870.0,
+  "s": 714.368,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4880.0,
+  "s": 715.578,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4890.0,
+  "s": 716.788,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4900.0,
+  "s": 717.998,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4910.0,
+  "s": 719.208,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "导航卡剩余公里数递推逐秒里程，每 10 s 抽稀"
+ },
+ {
+  "t": 4916.0,
+  "s": 719.208,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": ""
+ }
+]

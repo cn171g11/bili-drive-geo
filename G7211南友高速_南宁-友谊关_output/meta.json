@@ -1,0 +1,63 @@
+{
+ "bvid": "BV1QNCtzREvx",
+ "title": "东盟客货大通道，G7211南友高速A道无伤通关~",
+ "record_date": "2026-12-12",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0,
+   "end_s": 2093,
+   "duration_s": 2094,
+   "video": "BV1QNCtzREvx p1（2026-12-12，1080p，2093 s，作者叠加政区/盾牌/方向/限速 HUD）",
+   "source": "bilibili playurl qn=80"
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osm+graph+osrm",
+ "speed_warn_kmh": 120.0,
+ "playback_speed": 4.0,
+ "playback_speed_estimated": true,
+ "speed_note": "视频为 4× 加速；轨迹按视频秒求解，sec.v 已除以倍速 4 折算为实际驾驶车速 (km/h)，sec.v_raw_video_kmh 为视频时间推进速度。",
+ "desc": "G7211南友高速是 G72泉南高速的延长线，本次制作根据绕城高速走，走那安快速路也对，但根据城市扩建以及未来的发展方向，所以走绕城。",
+ "dur": 2093,
+ "frame_interval_s": 15.0,
+ "dense_interval_s": 4.0,
+ "dense_range": [],
+ "source": "bili-api",
+ "frame_plan_file": "frame_plan.json",
+ "notes": [],
+ "hud_layout": "generic_hud",
+ "qc_summary": {
+  "official_km": null,
+  "total_km": 234.384,
+  "method": "2 fps 全片抽帧（4186 帧）→ 三区域 4 s 低采样 OCR + 局部 0.5 s 高采样 → 政区/盾牌/路牌/限速切换时刻 → OSM 路线节点投影里程联合标定 4× 分段线性 s(t) → 03 解算",
+  "speed_calibration": "高岭立交 HUD t=454 s 对齐 OSM 投影 39.222 km、终点 t=2093 s 对齐 234.384 km；4× 折算车速 81 / 107 km/h（估算，±10%）",
+  "caveat": "该视频无 0.1 km 里程读数或导航剩余公里数，逐秒里程为标定曲线插值，非 HUD 直接读数；政区切换作为事件记录，不强制绑定里程",
+  "frame_plan": "01 通用抽帧计划；实际 HUD OCR 采用 2 fps 全片抽帧（4186 帧）+ 4 s 低采样三区域 + 局部 0.5 s 高采样",
+  "km_total": 234.384,
+  "exit_count": 37,
+  "calibration": "HUD 高岭立交 t=454 s ↔ OSM 39.222 km；终点 t=2093 s ↔ OSM 234.384 km；4× 倍速估算"
+ },
+ "hud_type": "高速 POV（作者叠加式路牌 HUD：顶部绿色政区牌、左侧国家高速盾牌/方向/立交牌、右侧限速信息卡；无 0.1 km 里程读数、无导航剩余公里数）",
+ "frame_count": 4186,
+ "km_total": 234.384,
+ "hud_capture": {
+  "frames": "ffmpeg fps=2 → 4186 帧（1920×1080），t=(i-1)/2；三区域 step=8（4 s 间隔）全片低采样，另在 0–704 s 做 0.5 s 高采样补证",
+  "ocr_region": "top=(560,0,1360,80) 政区绿牌；left=(0,450,230,900) 盾牌/方向/立交牌；right=(1740,480,1920,920) 限速信息卡（1920×1080 基准）",
+  "windows": "全片 4 s 低采样覆盖 0–2092 s，对 0–704 s 另做 0.5 s 步长定向复采；政区/盾牌/限速切换时刻按多帧投票归并",
+  "marks100": "无 0.1 km 里程读数，marks100=[]（不编造百米点）"
+ },
+ "source_notes": "路线 OSM Overpass：G7211(rel 911963)/G7201(rel 11576469) way 几何建图 + 端点桥接 + Dijkstra 198.78 km；仙葫/长塘入口→高岭立交用 OSRM 单腿 35.61 km 补齐，合计 234.384 km；37 处 OSM 互通/收费站/服务区投影里程；逐秒里程由政区/盾牌/限速 HUD 切换与 OSM 节点联合标定的 4× 分段线性 s(t) 曲线，非 HUD 直接读数",
+ "hud_layout_choice": "非 G92 面板版式：sec.hud 为文本摘要、sec.top 为方向/立牌整句、sec.remain_km 全空；clean_dataset 走通用分支（只做文本级清洗）",
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 0
+  }
+ }
+}
