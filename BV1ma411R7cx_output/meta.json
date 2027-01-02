@@ -1,0 +1,38 @@
+{
+ "bvid": "BV1ma411R7cx",
+ "title": "【公路POV】G9211甬舟高速 宁波方向全程POV 8倍速&原速（无原声）",
+ "record_date": "",
+ "parts": [
+  {
+   "p": 2,
+   "start_s": 0,
+   "end_s": 2784,
+   "duration_s": 2785,
+   "video": "BV1ma411R7cx p2 原速（1080p30 H.264，时长约 2785.5 s）",
+   "source": "bilibili playurl qn=80"
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osm",
+ "speed_warn_kmh": 120,
+ "dur": 2784,
+ "km_total": 64.788,
+ "playback_speed": 1.0,
+ "speed_note": "p=2 为原速（1×）；t–s 由作者 HUD 0.1 km 里程读数经单调平滑还原，sec.v 为实际车速估算（km/h）。",
+ "surface": "G9211 甬舟高速（定海→蛟川枢纽）→ G1504 宁波绕城高速（蛟川→宁波北）",
+ "operator": "学水学水",
+ "hud_style": "学水学水 高速 POV HUD：左上主盾牌（G9211/G1504 甬舟/宁波绕城）与副盾、顶部出口/服务区/方向预告面板（含距离）、右上整公里大牌与 0.1 km 圆牌里程、右侧小地图、左上政区与桥隧名牌",
+ "record_note": "B 站投稿日期 2022-08-15；视频未标注具体拍摄日期，拍摄日期留空。",
+ "source_note": "画面 HUD 为作者后期叠加，里程读数 0.1 km；OCR 采用每 2 秒采样加变化帧（共 1619 帧），逐秒读数经单调平滑（PAVA + 窗平滑）后作为锚点；顶部预告面板时间分辨率约 ±1–2 秒。",
+ "ocr_clean": {
+  "applied": true,
+  "top_suspect_seconds": 33,
+  "objects_ocr_suspect": 0,
+  "review_items": 2,
+  "note": "OCR 错字经 ocr_clean 归一化与清洗；HUD 里程为 0.1 km 阶梯读数（每 2 秒采样 + 变化帧共 1619 帧 OCR），经单调平滑（PAVA + 窗平滑，速度上限 120 km/h）后作为逐秒锚点，t–s 由 03_solve_trajectory PCHIP 求解；G9211→G1504 换路区间（t=1996–2021）HUD 里程牌暂态 0.0 不参与锚定，按蛟川枢纽段线性衔接；桥梁/隧道长度标签单独放入 sec.bridge；sec.top 出口编号与距离优先保留 HUD 牌面读数（0.1 km 圆牌与整公里主牌），临近出口改为连接路名/箭头而无距离的面板按牌面原样展示并列入 sec.top_suspect 与 ocr_review_queue.json，未编造出口号或距离；实景限速牌未逐块 OCR，sec.limit 留空（limits=[]），速度预警阈值取 120 km/h（国家高速上限，非实测限速）。",
+  "sampling": "RapidOCR 每 2 秒采样 + 帧差变化帧，共 1619 帧；HUD 里程读数人工回看抽检 t=0/100/600/800/1395/1450/1992/2000/2012/2020/2022/2120/2150/2300/2416/2418/2456/2460/2470/2504/2740/2760/2784"
+ }
+}

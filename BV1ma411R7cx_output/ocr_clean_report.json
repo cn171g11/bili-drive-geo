@@ -1,0 +1,31 @@
+{
+  "stats": {
+    "hud_spikes_fixed": 0,
+    "text_typos_fixed": 0,
+    "exit_num_fixed": 0,
+    "exit_num_filled": 0,
+    "label_voted": 0,
+    "dist_filled_or_fixed": 0,
+    "bridge_moved": 0,
+    "panels_unnumbered": 0,
+    "panels_dropped_garbage": 0,
+    "dedup_tokens": 0,
+    "p_misclass_reclassed": 0,
+    "multi_p_resolved": 0,
+    "top_suspect_seconds": 33,
+    "objects_text_fixed": 0,
+    "objects_ocr_suspect": 0,
+    "other_text_fixed": 0,
+    "hudTop_rows": 147,
+    "limits_rows": 0,
+    "regions_rows": 3,
+    "exits_rows_updated": 9,
+    "segdefs_fields_updated": 20,
+    "round_auto_fixes": 0,
+    "review_items": 2
+  },
+  "fixes": {
+    "hud_spikes": []
+  },
+  "num_fix_samples": []
+}
