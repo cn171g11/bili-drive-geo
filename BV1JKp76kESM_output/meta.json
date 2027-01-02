@@ -1,0 +1,31 @@
+{
+ "bvid": "BV1JKp76kESM",
+ "title": "原来贵州和广西交界的地方也挺美的,蒙蒙细雨配上独特的喀斯特地貌,从荔波小七孔向南丹服务区出发～",
+ "record_date": "2026-10-04",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0.0,
+   "end_s": 648.0,
+   "duration_s": 649,
+   "video": "BV1JKp76kESM_1080p.m4s（1080p30 DASH 视频流）",
+   "source": "bilibili DASH"
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osm",
+ "speed_warn_kmh": 110,
+ "playback_speed": 4.0,
+ "speed_note": "原视频为后期 4 倍速；t–s 轨迹按视频秒求解，sec.v 已除以 playback_speed=4 还原为实际驾驶车速 (km/h)。",
+ "surface": "S88 榕麻高速 → 黄泥哨枢纽 → G75 兰海高速",
+ "operator": "岩酪-yylaods",
+ "hud_style": "岩酪 POV 系列 HUD（底部路线/出口卡、右上倒计时、右侧互通/服务区指引与地区提示栏、左下隧道卡）",
+ "ocr_clean": {
+  "applied": true,
+  "note": "本片 HUD 为作者后期叠加的路线卡/出口卡/隧道卡/指引弹窗与地区提示栏，已逐项核对原帧 + RapidOCR 清洗；画面无 0.1 km HUD 里程读数，故不生成 marks100 百米点，未编造出口号或桩号；无法确认的细小实景牌已按可辨文字记录并注明。",
+  "uncertain_items": []
+ }
+}

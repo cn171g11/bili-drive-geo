@@ -1,0 +1,257 @@
+[
+ {
+  "t": 0.0,
+  "s": 0.0,
+  "strength": 1,
+  "source": "video_start",
+  "name": "视频开始（片头）"
+ },
+ {
+  "t": 18.5,
+  "s": 0.0,
+  "strength": 2,
+  "source": "hud",
+  "name": "正片开始（南庄互通匝道，主线前）"
+ },
+ {
+  "t": 28.0,
+  "s": 0.3,
+  "strength": 2,
+  "source": "hud",
+  "name": "南庄互通主线起点（下一出口85 4km 出现）"
+ },
+ {
+  "t": 45.5,
+  "s": 4.007,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 85 东善桥",
+  "note": ""
+ },
+ {
+  "t": 76.5,
+  "s": 9.057,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 91 牛首山谷里",
+  "note": ""
+ },
+ {
+  "t": 101.5,
+  "s": 13.623,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 96 刘村",
+  "note": ""
+ },
+ {
+  "t": 120.5,
+  "s": 17.217,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 99 天后村",
+  "note": ""
+ },
+ {
+  "t": 158.0,
+  "s": 23.13,
+  "strength": 1,
+  "source": "hud",
+  "name": "大胜关大桥服务区（通过）"
+ },
+ {
+  "t": 173.5,
+  "s": 25.404,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 107 石塘",
+  "note": ""
+ },
+ {
+  "t": 196.5,
+  "s": 28.884,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 111 浦口",
+  "note": ""
+ },
+ {
+  "t": 253.0,
+  "s": 38.911,
+  "strength": 1,
+  "source": "hud",
+  "name": "老山服务区（通过）"
+ },
+ {
+  "t": 258.5,
+  "s": 39.869,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 122 浦口",
+  "note": ""
+ },
+ {
+  "t": 307.5,
+  "s": 48.873,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 131 花旗营",
+  "note": ""
+ },
+ {
+  "t": 381.25,
+  "s": 62.481,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 145 六合南",
+  "note": ""
+ },
+ {
+  "t": 415.25,
+  "s": 69.5,
+  "strength": 1,
+  "source": "hud",
+  "name": "通过出口 150 新集",
+  "note": "s 为估计值：OSM 缺失（无 motorway_junction；s 按 145+5km 与 162/程桥间插值估计 s≈69.5）"
+ },
+ {
+  "t": 475.75,
+  "s": 83.267,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 162 程桥枢纽（环线零公里）",
+  "note": ""
+ },
+ {
+  "t": 519.25,
+  "s": 90.678,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 6 马鞍",
+  "note": ""
+ },
+ {
+  "t": 552.0,
+  "s": 96.831,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 14 金牛湖南",
+  "note": ""
+ },
+ {
+  "t": 589.25,
+  "s": 103.832,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 18 新篁",
+  "note": ""
+ },
+ {
+  "t": 602.25,
+  "s": 106.343,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 23 新篁南",
+  "note": ""
+ },
+ {
+  "t": 624.25,
+  "s": 110.525,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 26 横梁",
+  "note": ""
+ },
+ {
+  "t": 668.25,
+  "s": 118.868,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 35 龙袍",
+  "note": ""
+ },
+ {
+  "t": 681.0,
+  "s": 120.659,
+  "strength": 1,
+  "source": "hud",
+  "name": "栖霞山大桥服务区（通过）"
+ },
+ {
+  "t": 740.25,
+  "s": 130.881,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 47 栖霞",
+  "note": ""
+ },
+ {
+  "t": 783.75,
+  "s": 138.909,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 55 （未显示名称）",
+  "note": ""
+ },
+ {
+  "t": 804.75,
+  "s": 142.01,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 58 开城路",
+  "note": ""
+ },
+ {
+  "t": 869.75,
+  "s": 153.441,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 69 东山枢纽",
+  "note": ""
+ },
+ {
+  "t": 886.25,
+  "s": 156.223,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 73 科学园",
+  "note": ""
+ },
+ {
+  "t": 890.5,
+  "s": 156.949,
+  "strength": 1,
+  "source": "hud",
+  "name": "方山服务区（通过）"
+ },
+ {
+  "t": 930.75,
+  "s": 163.6,
+  "strength": 1,
+  "source": "hud",
+  "name": "通过出口 79 殷巷",
+  "note": "s 为估计值：OSM 缺失（无 motorway_junction 79；s 按 73→81 里程与匀速衔接估计 s≈163.6）"
+ },
+ {
+  "t": 945.25,
+  "s": 166.087,
+  "strength": 2,
+  "source": "hud",
+  "name": "通过出口 81 南庄",
+  "note": ""
+ },
+ {
+  "t": 948.0,
+  "s": 166.087,
+  "strength": 2,
+  "source": "hud",
+  "name": "南庄互通匝道（出口81）"
+ },
+ {
+  "t": 962.0,
+  "s": 166.087,
+  "strength": 2,
+  "source": "video_end",
+  "name": "视频结束（南庄收费站外）"
+ }
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "t": 0.0,
+  "s": 0.0,
+  "strength": 1,
+  "source": "video_start",
+  "raw_crs": "EPSG:4326",
+  "name": "视频开始（片头/收费站前）",
+  "suspect": false
+ },
+ {
+  "t": 5.0,
+  "s": 0.0,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "小七孔收费站广场",
+  "suspect": false
+ },
+ {
+  "t": 7.0,
+  "s": 0.0,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "通过小七孔收费站 ETC",
+  "suspect": false
+ },
+ {
+  "t": 23.0,
+  "s": 0.52,
+  "strength": 2,
+  "source": "hud_tunnel",
+  "raw_crs": "EPSG:4326",
+  "name": "小七孔隧道 10%",
+  "suspect": false
+ },
+ {
+  "t": 43.0,
+  "s": 2.08,
+  "strength": 2,
+  "source": "hud_tunnel",
+  "raw_crs": "EPSG:4326",
+  "name": "小七孔隧道 98%",
+  "suspect": false
+ },
+ {
+  "t": 197.0,
+  "s": 18.63,
+  "strength": 2,
+  "source": "hud_exit",
+  "raw_crs": "EPSG:4326",
+  "name": "秧寨互通 137 通过（1|通过 秧寨互通，倒计时归零）",
+  "suspect": false
+ },
+ {
+  "t": 293.0,
+  "s": 29.25,
+  "strength": 2,
+  "source": "hud_popup",
+  "raw_crs": "EPSG:4326",
+  "name": "黄泥哨枢纽由 S88 转 G75 完成（牌面距麻尾 2.2km）",
+  "suspect": false
+ },
+ {
+  "t": 315.0,
+  "s": 31.45,
+  "strength": 2,
+  "source": "hud_exit",
+  "raw_crs": "EPSG:4326",
+  "name": "麻尾互通 1638 通过（3|通过 麻尾互通）",
+  "suspect": false
+ },
+ {
+  "t": 352.0,
+  "s": 35.3,
+  "strength": 2,
+  "source": "hud_exit",
+  "raw_crs": "EPSG:4326",
+  "name": "新寨服务区 通过（当前：新寨SA，倒计时归零）",
+  "suspect": false
+ },
+ {
+  "t": 386.0,
+  "s": 38.45,
+  "strength": 2,
+  "source": "hud_banner",
+  "raw_crs": "EPSG:4326",
+  "name": "黔桂省界（G75 广西壮族自治区界）",
+  "suspect": false
+ },
+ {
+  "t": 430.0,
+  "s": 43.62,
+  "strength": 2,
+  "source": "hud_exit",
+  "raw_crs": "EPSG:4326",
+  "name": "六寨互通 640 通过（当前：六寨IC）",
+  "suspect": false
+ },
+ {
+  "t": 444.0,
+  "s": 44.97,
+  "strength": 2,
+  "source": "hud_exit",
+  "raw_crs": "EPSG:4326",
+  "name": "芒场停车区 通过（6|通过 芒场停车区）",
+  "suspect": false
+ },
+ {
+  "t": 576.0,
+  "s": 58.16,
+  "strength": 2,
+  "source": "hud_exit",
+  "raw_crs": "EPSG:4326",
+  "name": "芒场互通 655 通过（7|通过 芒场互通）",
+  "suspect": false
+ },
+ {
+  "t": 600.0,
+  "s": 60.75,
+  "strength": 2,
+  "source": "hud_countdown",
+  "raw_crs": "EPSG:4326",
+  "name": "距南丹服务区 00:39（HUD 倒计时）",
+  "suspect": false
+ },
+ {
+  "t": 640.0,
+  "s": 64.935,
+  "strength": 2,
+  "source": "hud_popup",
+  "raw_crs": "EPSG:4326",
+  "name": "进入南丹服务区（8|进入 南丹服务区，限速60）",
+  "suspect": false
+ },
+ {
+  "t": 644.0,
+  "s": 64.935,
+  "strength": 2,
+  "source": "video_end",
+  "raw_crs": "EPSG:4326",
+  "name": "南丹服务区停车区（片尾）",
+  "suspect": false
+ },
+ {
+  "t": 648.0,
+  "s": 64.935,
+  "strength": 1,
+  "source": "video_end",
+  "raw_crs": "EPSG:4326",
+  "name": "视频结束",
+  "suspect": false
+ }
+]
