@@ -1,0 +1,62 @@
+{
+ "bvid": "BV1oZ2LzrELR",
+ "title": "【忻州五台·自驾清凉寺】五台台豆线(G239豆村~五台山清凉寺)自驾行车记录〔POV1255〕",
+ "record_date": "2025-05",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0,
+   "end_s": 391,
+   "duration_s": 392,
+   "video": "BV1oZ2LzrELR p1（2025-05，1080p，391 s，作者叠加政区/路名牌 HUD）",
+   "source": "bilibili playurl qn=80"
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osm+graph",
+ "speed_warn_kmh": 120.0,
+ "playback_speed": 4.0,
+ "playback_speed_estimated": true,
+ "speed_note": "视频为 4× 加速；轨迹按视频秒求解，sec.v 已除以倍速 4 折算为实际驾驶车速 (km/h)，sec.v_raw_video_kmh 为视频时间推进速度。",
+ "desc": "山西公路POV(48)，拍摄日期 2025.5，记录里程 23.5km，途经 台豆线",
+ "dur": 391,
+ "frame_interval_s": 15.0,
+ "dense_interval_s": 4.0,
+ "dense_range": [],
+ "source": "bili-api",
+ "frame_plan_file": "frame_plan.json",
+ "notes": [],
+ "hud_layout": "generic_hud",
+ "qc_summary": {
+  "official_km": 23.5,
+  "total_km": 22.961,
+  "method": "2 fps 全片 782 帧 → 双区域 4 s 低采样 OCR → 台豆线/无名道路牌面切换 + OSM 清凉寺投影截断折线联合标定 → 4× 匀速 s(t) → 03 解算",
+  "speed_calibration": "22.961 km ÷ (380−8) s × 3600 ÷ 4 ≈ 55.4 km/h（山区公路）；简介 23.5 km / 391 s 折算 54.1 km/h，倍速 4× 为估算（±10%）",
+  "caveat": "无 0.1 km 里程读数/导航剩余公里数；逐秒里程为 HUD 切换 + OSM 节点联合标定的插值曲线",
+  "frame_plan": "01 通用抽帧计划；实际 HUD OCR 采用 2 fps 抽帧 + 4 s 低采样双区域",
+  "km_total": 22.961,
+  "exit_count": 2,
+  "calibration": "22.961 km ÷ (380−8) s × 3600 ÷ 4 ≈ 55.4 km/h（山区公路）；简介 23.5 km / 391 s 折算 54.1 km/h，倍速 4× 为估算（±10%）"
+ },
+ "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝色政区牌 + 左下白底路名牌（中文/拼音）+ 右上水印；无 0.1 km 里程读数、无剩余公里数、无速度表",
+ "frame_count": 784,
+ "km_total": 22.961,
+ "hud_capture": {
+  "frames": "ffmpeg fps=2 → 782 帧（1920×1080），t=(i-1)/2；双区域 step=8（4 s 间隔）全片 OCR，另补 4 s 采样的政区扩展区",
+  "ocr_region": "top=(0,0,900,200) 蓝色政区牌；road=(0,880,450,1080) 左下白底路名牌（中文+拼音）；右上为 UP 主水印，非 HUD 字段",
+  "marks100": "无 0.1 km 里程读数，marks100=[]"
+ },
+ "source_notes": "OSM Overpass：五台县「台豆线」11 条 primary way（name=台豆线，840 顶点）端点图 + 0.15 km 桥接 + Dijkstra；再以 OSM way(544961009)「清凉寺」投影 s=22.961 km（偏差 0.375 km）截断折线，得 402 顶点 / 22.961 km，与简介记录 23.5 km 差 0.539 km",
+ "hud_layout_choice": "非 G92 面板版式：sec.hud 为文本摘要、sec.top 为牌面整句、sec.remain_km 全空；clean_dataset 走通用分支",
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 0
+  }
+ }
+}

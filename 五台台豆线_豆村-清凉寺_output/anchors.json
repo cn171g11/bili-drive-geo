@@ -1,0 +1,432 @@
+[
+ {
+  "t": 0.0,
+  "s": 0.0,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 8.0,
+  "s": 0.0,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "HUD 牌面：台豆线 / Taihuai-Doucun Hwy（五台山/台怀方向）",
+  "suspect": false,
+  "note": "起点路名牌，0–7 s 为片头"
+ },
+ {
+  "t": 10.0,
+  "s": 0.123,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 20.0,
+  "s": 0.741,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 30.0,
+  "s": 1.358,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 40.0,
+  "s": 1.975,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 50.0,
+  "s": 2.592,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 60.0,
+  "s": 3.21,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 70.0,
+  "s": 3.827,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 80.0,
+  "s": 4.444,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 90.0,
+  "s": 5.061,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 100.0,
+  "s": 5.679,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 110.0,
+  "s": 6.296,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 120.0,
+  "s": 6.913,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 130.0,
+  "s": 7.53,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 140.0,
+  "s": 8.147,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 150.0,
+  "s": 8.765,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 160.0,
+  "s": 9.382,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 170.0,
+  "s": 9.999,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 180.0,
+  "s": 10.616,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 190.0,
+  "s": 11.234,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 200.0,
+  "s": 11.851,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 210.0,
+  "s": 12.468,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 220.0,
+  "s": 13.085,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 230.0,
+  "s": 13.703,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 240.0,
+  "s": 14.32,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 250.0,
+  "s": 14.937,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 260.0,
+  "s": 15.554,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 270.0,
+  "s": 16.171,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 280.0,
+  "s": 16.789,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 290.0,
+  "s": 17.406,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 300.0,
+  "s": 18.023,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 310.0,
+  "s": 18.64,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 320.0,
+  "s": 19.258,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 330.0,
+  "s": 19.875,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 340.0,
+  "s": 20.492,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 350.0,
+  "s": 21.109,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 352.0,
+  "s": 21.233,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "HUD 牌面：无名道路 / Unknown Rd",
+  "suspect": false,
+  "note": "临近清凉寺，路名牌切换为无名道路"
+ },
+ {
+  "t": 360.0,
+  "s": 21.727,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 370.0,
+  "s": 22.344,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 380.0,
+  "s": 22.961,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 390.0,
+  "s": 22.961,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 391.0,
+  "s": 22.961,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": ""
+ }
+]

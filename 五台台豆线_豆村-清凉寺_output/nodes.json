@@ -1,0 +1,30 @@
+[
+ {
+  "name": "G239 豆村 / 台豆线起点",
+  "kind": "junction",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 38.834257,
+  "lon": 113.366828,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "起点：G239 正阳线与台豆线分岔（豆村方向）；路线投影 s=0.000 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "name": "清凉寺",
+  "kind": "object",
+  "t": 380.0,
+  "s": 22.961,
+  "km": 22.961,
+  "lat": 38.959565,
+  "lon": 113.487352,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "OSM way(544961009) 清凉寺（宗教场所）投影，偏差 0.375 km；路线投影 s=22.961 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ }
+]

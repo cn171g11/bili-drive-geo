@@ -1,0 +1,72 @@
+[
+ {
+  "t": 8,
+  "kind": "road_sign",
+  "kindLabel": "路名/方向牌",
+  "src": "hud",
+  "text": "S214 / 东神线（天骄路方向）",
+  "note": "起点路名牌，0–7 s 为片头",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 39.817035,
+  "lon": 109.990079,
+  "seg": 0
+ },
+ {
+  "t": 8,
+  "kind": "district",
+  "kindLabel": "政区牌切换",
+  "src": "hud",
+  "text": "内蒙古自治区鄂尔多斯市东胜区",
+  "note": "",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 39.817035,
+  "lon": 109.990079,
+  "seg": 0
+ },
+ {
+  "t": 12,
+  "kind": "road_sign",
+  "kindLabel": "路名/方向牌",
+  "src": "hud",
+  "text": "G210 / 满防线（包头/满都拉方向）",
+  "note": "转入 G210 满防线，全片持续",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.433,
+  "lat": 39.818344,
+  "lon": 109.992751,
+  "seg": 0
+ },
+ {
+  "t": 168,
+  "kind": "district",
+  "kindLabel": "政区牌切换",
+  "src": "hud",
+  "text": "内蒙古自治区鄂尔多斯市达拉特旗",
+  "note": "",
+  "hud": null,
+  "hudLabel": "",
+  "km": 17.323,
+  "lat": 39.945335,
+  "lon": 109.990902,
+  "seg": 0
+ },
+ {
+  "t": 460,
+  "kind": "road_sign",
+  "kindLabel": "路名/方向牌",
+  "src": "hud",
+  "text": "响沙湾服务区",
+  "note": "左下路名牌短暂出现服务区提示（4 s 采样 OCR，2 帧）",
+  "hud": null,
+  "hudLabel": "",
+  "km": 48.937,
+  "lat": 40.213533,
+  "lon": 109.997063,
+  "seg": 1
+ }
+]

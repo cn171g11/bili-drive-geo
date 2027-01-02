@@ -1,0 +1,292 @@
+[
+ {
+  "t": 0.0,
+  "s": 0.0,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 8.0,
+  "s": 0.0,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "HUD 牌面：公主府支线 / Gongzhufu Branch Line",
+  "suspect": false,
+  "note": "起点路名牌，0–7 s 为片头（含「未经作者授权禁止转载」红字与卡通形象）"
+ },
+ {
+  "t": 10.0,
+  "s": 0.067,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 12.0,
+  "s": 0.135,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "HUD 牌面：育才南路 / Yucai South Rd",
+  "suspect": false,
+  "note": "左下白底路名牌切换，持续至 84 s"
+ },
+ {
+  "t": 20.0,
+  "s": 0.404,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 30.0,
+  "s": 0.74,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 40.0,
+  "s": 1.077,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 50.0,
+  "s": 1.413,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 60.0,
+  "s": 1.749,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 70.0,
+  "s": 2.086,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 80.0,
+  "s": 2.422,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 84.3,
+  "s": 2.567,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 节点：育才南路/育才路",
+  "suspect": false,
+  "note": "育才南路与育才路分界（OSM way 名切换点）；路线投影 s=2.567 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "t": 86.0,
+  "s": 2.624,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "HUD 牌面：育才路 / Yucai Rd",
+  "suspect": false,
+  "note": "路名牌切换，持续至 124 s"
+ },
+ {
+  "t": 90.0,
+  "s": 2.759,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 100.0,
+  "s": 3.095,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 110.0,
+  "s": 3.431,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 118.5,
+  "s": 3.717,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 节点：育才路/育才北路",
+  "suspect": false,
+  "note": "育才路与育才北路分界（OSM way 名切换点）；路线投影 s=3.718 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "t": 120.0,
+  "s": 3.768,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 126.0,
+  "s": 3.97,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "HUD 牌面：育才北路 / Yucai North Rd",
+  "suspect": false,
+  "note": "路名牌切换，持续至 176 s"
+ },
+ {
+  "t": 130.0,
+  "s": 4.104,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 140.0,
+  "s": 4.441,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 150.0,
+  "s": 4.777,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 160.0,
+  "s": 5.114,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 170.0,
+  "s": 5.45,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 178.0,
+  "s": 5.719,
+  "strength": 2,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "HUD 牌面：家兴路 / Jiaxing Rd",
+  "suspect": false,
+  "note": "终点路名牌"
+ },
+ {
+  "t": 180.0,
+  "s": 5.786,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 184.0,
+  "s": 5.921,
+  "strength": 2,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "name": "OSM 节点：育才北路/家兴路",
+  "suspect": false,
+  "note": "终点：育才北路北端接家兴路；路线投影 s=5.921 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "t": 190.0,
+  "s": 5.921,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": "全片 HUD OCR 标定的 4× 分段线性里程曲线，每 10 s 抽稀"
+ },
+ {
+  "t": 194.0,
+  "s": 5.921,
+  "strength": 1,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "name": "",
+  "suspect": false,
+  "note": ""
+ }
+]

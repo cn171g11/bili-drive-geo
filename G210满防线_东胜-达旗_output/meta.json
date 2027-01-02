@@ -1,0 +1,62 @@
+{
+ "bvid": "BV1EDS3zrEtS",
+ "title": "【北出鄂尔多斯市·58km东胜至达旗】G210满防线(S214东神线~S41关碾房)自驾行车记录〔POV1251〕",
+ "record_date": "2023-07",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0,
+   "end_s": 626,
+   "duration_s": 627,
+   "video": "BV1EDS3zrEtS p1（2023-07，1080p，626 s，作者叠加政区/路名牌 HUD）",
+   "source": "bilibili playurl qn=80"
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "crs": "EPSG:4326",
+ "route_engine": "osm+graph+osrm",
+ "speed_warn_kmh": 120.0,
+ "playback_speed": 4.0,
+ "playback_speed_estimated": true,
+ "speed_note": "视频为 4× 加速；轨迹按视频秒求解，sec.v 已除以倍速 4 折算为实际驾驶车速 (km/h)，sec.v_raw_video_kmh 为视频时间推进速度。",
+ "desc": "内蒙古公路POV(54)，拍摄日期 2023.7，记录里程 58km，途经道路 G210 满防线",
+ "dur": 626,
+ "frame_interval_s": 15.0,
+ "dense_interval_s": 4.0,
+ "dense_range": [],
+ "source": "bili-api",
+ "frame_plan_file": "frame_plan.json",
+ "notes": [],
+ "hud_layout": "generic_hud",
+ "qc_summary": {
+  "official_km": 58,
+  "total_km": 65.827,
+  "method": "2 fps 全片 1254 帧 → 双区域 4 s 低采样 OCR → 政区牌两行切换（东胜区/达拉特旗）+ 路名牌切换 → OSM 走廊查询（中段不连通）改用 OSRM 单腿 → 4× 匀速 s(t) → 03 解算",
+  "speed_calibration": "65.827 km ÷ (616−8) s × 3600 ÷ 4 ≈ 97.5 km/h；简介 58 km / 626 s 折算 83.4 km/h，倍速 4× 为估算（±10%）",
+  "caveat": "无 0.1 km 里程读数/导航剩余公里数；逐秒里程为 HUD 切换 + OSM 节点联合标定的插值曲线",
+  "frame_plan": "01 通用抽帧计划；实际 HUD OCR 采用 2 fps 抽帧 + 4 s 低采样双区域",
+  "km_total": 65.827,
+  "exit_count": 0,
+  "calibration": "65.827 km ÷ (616−8) s × 3600 ÷ 4 ≈ 97.5 km/h；简介 58 km / 626 s 折算 83.4 km/h，倍速 4× 为估算（±10%）"
+ },
+ "hud_type": "RDS_小霸王 行车记录 POV 叠加 HUD：顶部蓝色政区牌 + 左下白底路名牌（中文/拼音）+ 右上水印；无 0.1 km 里程读数、无剩余公里数、无速度表",
+ "frame_count": 1254,
+ "km_total": 65.827,
+ "hud_capture": {
+  "frames": "ffmpeg fps=2 → 1254 帧（1920×1080），t=(i-1)/2；双区域 step=8（4 s 间隔）全片 OCR，另补 4 s 采样的政区扩展区 (0,0,900,200)",
+  "ocr_region": "top=(0,0,900,200) 蓝色政区牌（两行：省/市 + 区/旗）；road=(0,880,450,1080) 左下白底路名牌（G210 红盾+满防线+蒙古文）；右上为 UP 主水印",
+  "marks100": "无 0.1 km 里程读数，marks100=[]"
+ },
+ "source_notes": "OSM Overpass：G210 走廊 `way[ref=G210]` + name~满防线/东康/绕城 共 243 条 way（东胜→达拉特旗，bbox 39.55–40.59N, 109.73–110.09E）建端点图后存在 8–12 个连通分量、中段共线段缺失；改用 OSRM public route 单腿（OSM 路网）从东胜 (39.8167,109.9901) 到关碾房方向 (40.3000,110.0300)，得 360 顶点 / 65.827 km",
+ "hud_layout_choice": "非 G92 面板版式：sec.hud 为文本摘要、sec.top 为牌面整句、sec.remain_km 全空；clean_dataset 走通用分支",
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 0
+  }
+ }
+}

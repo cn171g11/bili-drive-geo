@@ -1,0 +1,31 @@
+[
+ {
+  "name": "太谷东",
+  "kind": "junction",
+  "t": 980.0,
+  "s": 116.484,
+  "km": 116.484,
+  "lat": 37.481284,
+  "lon": 112.779223,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "OSM node(1756556756) 太谷东互通 ref=805，投影偏差 0.013 km；路线投影 s=116.484 km；t 由 HUD/OSM 联合标定 s(t) 反查",
+  "ocr_suspect": true
+ },
+ {
+  "name": "太谷东收费站",
+  "kind": "toll",
+  "t": 983.6,
+  "s": 116.915,
+  "km": 116.915,
+  "lat": 37.485062,
+  "lon": 112.778133,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "OSM node(1756556786) 太谷东收费站，投影偏差 0.176 km；路线投影 s=116.915 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ }
+]

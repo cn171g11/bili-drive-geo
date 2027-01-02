@@ -1,0 +1,99 @@
+[
+ {
+  "t": 0.0,
+  "title": "片头",
+  "desc": "0–7 s 为片头，不计入路线里程；保留原视频时间戳。",
+  "kind": "info",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "km": 0,
+  "lat": 38.834257,
+  "lon": 113.366828,
+  "seg": 0
+ },
+ {
+  "t": 0.0,
+  "title": "起点：G239 豆村→台豆线",
+  "desc": "路线时间轴起点，s=0。",
+  "kind": "info",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "km": 0,
+  "lat": 38.834257,
+  "lon": 113.366828,
+  "seg": 0
+ },
+ {
+  "t": 8.0,
+  "title": "牌面：台豆线 / Taihuai-Doucun Hwy（五台山/台怀方向）",
+  "desc": "起点路名牌，0–7 s 为片头",
+  "kind": "sign",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "km": 0.0,
+  "lat": 38.834257,
+  "lon": 113.366828,
+  "seg": 0
+ },
+ {
+  "t": 8.0,
+  "title": "政区切换：山西省忻州市五台县",
+  "desc": "顶部蓝色政区牌切换为「山西省忻州市五台县」（全片 4 s 低采样 OCR + 多帧投票归并）。",
+  "kind": "district",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "km": 0.0,
+  "lat": 38.834257,
+  "lon": 113.366828,
+  "seg": 0
+ },
+ {
+  "t": 8.0,
+  "title": "道路/盾牌切换：台豆线（五台山/台怀方向）",
+  "desc": "左下白底路名牌或高速盾牌切换为「台豆线（五台山/台怀方向）」。",
+  "kind": "shield",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "km": 0.0,
+  "lat": 38.834257,
+  "lon": 113.366828,
+  "seg": 0
+ },
+ {
+  "t": 352.0,
+  "title": "牌面：无名道路 / Unknown Rd",
+  "desc": "临近清凉寺，路名牌切换为无名道路",
+  "kind": "sign",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "km": 21.233,
+  "lat": 38.950416,
+  "lon": 113.489052,
+  "seg": 0,
+  "ocr_suspect": true
+ },
+ {
+  "t": 352.0,
+  "title": "道路/盾牌切换：无名道路 / Unknown Rd",
+  "desc": "左下白底路名牌或高速盾牌切换为「无名道路 / Unknown Rd」。",
+  "kind": "shield",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "km": 21.233,
+  "lat": 38.950416,
+  "lon": 113.489052,
+  "seg": 0
+ },
+ {
+  "t": 391.0,
+  "title": "终点",
+  "desc": "路线终止于 s=22.961 km。",
+  "kind": "info",
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "km": 22.961,
+  "lat": 38.959565,
+  "lon": 113.487352,
+  "seg": 0
+ }
+]

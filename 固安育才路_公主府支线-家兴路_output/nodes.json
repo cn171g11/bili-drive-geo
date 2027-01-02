@@ -1,0 +1,58 @@
+[
+ {
+  "name": "公主府支线/育才南路",
+  "kind": "junction",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 39.406899,
+  "lon": 116.294949,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "起点：公主府支线接入育才南路；路线投影 s=0.000 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "name": "育才南路/育才路",
+  "kind": "junction",
+  "t": 84.3,
+  "s": 2.567,
+  "km": 2.567,
+  "lat": 39.429975,
+  "lon": 116.295403,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "育才南路与育才路分界（OSM way 名切换点）；路线投影 s=2.567 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "name": "育才路/育才北路",
+  "kind": "junction",
+  "t": 118.5,
+  "s": 3.718,
+  "km": 3.718,
+  "lat": 39.440318,
+  "lon": 116.295723,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "育才路与育才北路分界（OSM way 名切换点）；路线投影 s=3.718 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ },
+ {
+  "name": "育才北路/家兴路",
+  "kind": "junction",
+  "t": 184.0,
+  "s": 5.921,
+  "km": 5.921,
+  "lat": 39.460117,
+  "lon": 116.296172,
+  "source": "osm",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "终点：育才北路北端接家兴路；路线投影 s=5.921 km；t 由 HUD/OSM 联合标定 s(t) 反查"
+ }
+]
