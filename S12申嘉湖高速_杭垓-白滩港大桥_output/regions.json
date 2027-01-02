@@ -10,5 +10,77 @@
   "lon": 119.42274,
   "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
   "ocr_suspect": false
+ },
+ {
+  "t": 390,
+  "name": "浙江省湖州市长兴县",
+  "full": "浙江省湖州市长兴县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 52.786,
+  "lat": 30.78961,
+  "lon": 119.843854,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 450,
+  "name": "浙江省湖州市吴兴区",
+  "full": "浙江省湖州市吴兴区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 60.907,
+  "lat": 30.805076,
+  "lon": 119.925606,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 570,
+  "name": "浙江省湖州市南浔区",
+  "full": "浙江省湖州市南浔区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 77.148,
+  "lat": 30.822116,
+  "lon": 120.072645,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 840,
+  "name": "浙江省嘉兴市桐乡市",
+  "full": "浙江省嘉兴市桐乡市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 113.692,
+  "lat": 30.73687,
+  "lon": 120.399648,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1050,
+  "name": "浙江省嘉兴市秀洲区",
+  "full": "浙江省嘉兴市秀洲区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 142.115,
+  "lat": 30.829394,
+  "lon": 120.631246,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1230,
+  "name": "浙江省嘉兴市嘉善县",
+  "full": "浙江省嘉兴市嘉善县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 166.478,
+  "lat": 30.900332,
+  "lon": 120.865323,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
  }
 ]

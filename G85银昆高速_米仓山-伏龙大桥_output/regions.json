@@ -1,0 +1,110 @@
+[
+ {
+  "t": 0,
+  "name": "陕西省汉中市南郑区",
+  "full": "陕西省汉中市南郑区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 32.737828,
+  "lon": 106.926911,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 60,
+  "name": "四川省巴中市南江县",
+  "full": "四川省巴中市南江县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 9.416,
+  "lat": 32.813186,
+  "lon": 106.932054,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 750,
+  "name": "四川省巴中市巴州区",
+  "full": "四川省巴中市巴州区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 117.699,
+  "lat": 31.994048,
+  "lon": 106.762003,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1080,
+  "name": "四川省巴中市恩阳区",
+  "full": "四川省巴中市恩阳区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 169.487,
+  "lat": 31.649234,
+  "lon": 106.736996,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1170,
+  "name": "四川省南充市仪陇县",
+  "full": "四川省南充市仪陇县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 183.61,
+  "lat": 31.536811,
+  "lon": 106.688523,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1410,
+  "name": "四川省南充市营山县",
+  "full": "四川省南充市营山县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 221.274,
+  "lat": 31.227915,
+  "lon": 106.633238,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1710,
+  "name": "四川省南充市蓬安县",
+  "full": "四川省南充市蓬安县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 268.354,
+  "lat": 30.877659,
+  "lon": 106.665338,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1770,
+  "name": "四川省广安市广安区",
+  "full": "四川省广安市广安区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 277.77,
+  "lat": 30.79911,
+  "lon": 106.667975,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 2130,
+  "name": "四川省广安市岳池县",
+  "full": "四川省广安市岳池县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 334.265,
+  "lat": 30.338293,
+  "lon": 106.608055,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

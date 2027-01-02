@@ -1,0 +1,30 @@
+[
+ {
+  "name": "鲁苏界",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 34.425414,
+  "lon": 118.374072,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 临沂市G2京沪高速"
+ },
+ {
+  "name": "正谊枢纽",
+  "kind": "end",
+  "t": 1752.0,
+  "s": 292.468,
+  "km": 292.468,
+  "lat": 32.411748,
+  "lon": 119.633514,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 扬州市G2京沪高速"
+ }
+]

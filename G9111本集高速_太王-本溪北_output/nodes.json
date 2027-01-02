@@ -1,0 +1,30 @@
+[
+ {
+  "name": "太王",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 41.150595,
+  "lon": 126.232188,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 通化市集青线"
+ },
+ {
+  "name": "本溪北",
+  "kind": "end",
+  "t": 2240.0,
+  "s": 308.081,
+  "km": 308.081,
+  "lat": 41.369579,
+  "lon": 123.81338,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 本溪市G1113丹阜高速"
+ }
+]

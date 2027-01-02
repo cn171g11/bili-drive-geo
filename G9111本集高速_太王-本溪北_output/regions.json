@@ -1,0 +1,74 @@
+[
+ {
+  "t": 0,
+  "name": "吉林省通化市集安市",
+  "full": "吉林省通化市集安市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 41.150595,
+  "lon": 126.232188,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 600,
+  "name": "辽宁省本溪市桓仁满族自治县",
+  "full": "辽宁省本溪市桓仁满族自治县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 82.522,
+  "lat": 40.981794,
+  "lon": 125.826268,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 900,
+  "name": "辽宁省本溪市",
+  "full": "辽宁省本溪市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 123.783,
+  "lat": 41.202693,
+  "lon": 125.48386,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 960,
+  "name": "辽宁省本溪市桓仁满族自治县",
+  "full": "辽宁省本溪市桓仁满族自治县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 132.035,
+  "lat": 41.194642,
+  "lon": 125.388551,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1500,
+  "name": "辽宁省本溪市本溪满族自治县",
+  "full": "辽宁省本溪市本溪满族自治县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 206.304,
+  "lat": 41.205006,
+  "lon": 124.827107,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 2040,
+  "name": "辽宁省本溪市明山区",
+  "full": "辽宁省本溪市明山区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 280.574,
+  "lat": 41.250259,
+  "lon": 124.041109,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]

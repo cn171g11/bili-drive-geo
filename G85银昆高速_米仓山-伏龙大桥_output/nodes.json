@@ -1,0 +1,30 @@
+[
+ {
+  "name": "米仓山隧道",
+  "kind": "start",
+  "t": 0.0,
+  "s": 0.0,
+  "km": 0.0,
+  "lat": 32.737828,
+  "lon": 106.926911,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链起点 汉中市G85银昆高速"
+ },
+ {
+  "name": "伏龙大桥",
+  "kind": "end",
+  "t": 2185.0,
+  "s": 342.896,
+  "km": 342.896,
+  "lat": 30.284906,
+  "lon": 106.59686,
+  "source": "hud",
+  "raw_crs": "EPSG:4326",
+  "exit_ref": "",
+  "pile_km": null,
+  "verify_note": "高德短链终点 重庆市合川区"
+ }
+]

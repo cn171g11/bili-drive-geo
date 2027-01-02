@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "t0": 0,
+  "t1": 899,
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 30.805865,
+  "lon": 115.859012,
+  "shields": "G4221",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G4221 上海方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 900,
+  "t1": 1139,
+  "hud": null,
+  "hudLabel": "",
+  "km": 139.122,
+  "lat": 31.174041,
+  "lon": 117.097099,
+  "shields": "G4212",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G4212 合肥方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1140,
+  "t1": 1619,
+  "hud": null,
+  "hudLabel": "",
+  "km": 176.221,
+  "lat": 31.335208,
+  "lon": 117.410277,
+  "shields": "G4221",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "G4221 上海方向",
+  "ocr_suspect": false
+ },
+ {
+  "t0": 1620,
+  "t1": 1640,
+  "hud": null,
+  "hudLabel": "",
+  "km": 250.419,
+  "lat": 31.362507,
+  "lon": 117.978831,
+  "shields": "G4221",
+  "exits": "",
+  "services": "",
+  "bridge": "",
+  "top": "仓头服务区",
+  "ocr_suspect": false
+ }
+]

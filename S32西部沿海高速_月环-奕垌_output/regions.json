@@ -22,5 +22,41 @@
   "lon": 113.359715,
   "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
   "ocr_suspect": false
+ },
+ {
+  "t": 300,
+  "name": "广东省江门市新会区",
+  "full": "广东省江门市新会区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 41.959,
+  "lat": 22.222356,
+  "lon": 113.095039,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 420,
+  "name": "广东省江门市台山市",
+  "full": "广东省江门市台山市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 58.742,
+  "lat": 22.121664,
+  "lon": 112.981087,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1080,
+  "name": "广东省阳江市阳东区",
+  "full": "广东省阳江市阳东区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 151.051,
+  "lat": 21.893998,
+  "lon": 112.335939,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
  }
 ]

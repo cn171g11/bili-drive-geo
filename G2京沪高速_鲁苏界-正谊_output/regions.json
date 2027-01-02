@@ -1,0 +1,62 @@
+[
+ {
+  "t": 0,
+  "name": "江苏省徐州市新沂市",
+  "full": "江苏省徐州市新沂市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 0.0,
+  "lat": 34.425414,
+  "lon": 118.374072,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 210,
+  "name": "江苏省宿迁市沭阳县",
+  "full": "江苏省宿迁市沭阳县",
+  "hud": null,
+  "hudLabel": "",
+  "km": 35.056,
+  "lat": 34.313945,
+  "lon": 118.5683,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 570,
+  "name": "江苏省淮安市",
+  "full": "江苏省淮安市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 95.152,
+  "lat": 33.896213,
+  "lon": 118.958569,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1020,
+  "name": "江苏省扬州市",
+  "full": "江苏省扬州市",
+  "hud": null,
+  "hudLabel": "",
+  "km": 170.272,
+  "lat": 33.429365,
+  "lon": 119.258033,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ },
+ {
+  "t": 1740,
+  "name": "江苏省扬州市江都区",
+  "full": "江苏省扬州市江都区",
+  "hud": null,
+  "hudLabel": "",
+  "km": 290.464,
+  "lat": 32.427919,
+  "lon": 119.624616,
+  "note": "HUD 顶部政区牌 OCR（15–30 s 采样）",
+  "ocr_suspect": false
+ }
+]
