@@ -1,0 +1,275 @@
+{
+ "method": "30 s 抽帧（451 帧）+ 60 s 网格 OCR（226 帧：政区/目的地/海拔/出口）+ 粉色出口卡 30 s OCR；海拔 30 s 补采；片头 1 fps",
+ "states": [
+  {
+   "t": 0,
+   "km": 0.0,
+   "district": "",
+   "shield": "",
+   "top": "",
+   "limit": "",
+   "phase": "intro"
+  },
+  {
+   "t": 15,
+   "km": 0.0,
+   "district": "青羊区",
+   "shield": "城市道路",
+   "top": "成都市区道路",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 90,
+   "km": 6.786,
+   "district": "武侯区",
+   "shield": "城市道路",
+   "top": "成都市区道路",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 150,
+   "km": 12.214,
+   "district": "双流区",
+   "shield": "城市道路",
+   "top": "成都市区道路",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 225,
+   "km": 19.0,
+   "district": "双流区",
+   "shield": "G318",
+   "top": "成温邛快速路",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 270,
+   "km": 29.114,
+   "district": "崇州市",
+   "shield": "G318",
+   "top": "成温邛快速路",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 330,
+   "km": 42.598,
+   "district": "大邑县",
+   "shield": "G318",
+   "top": "成温邛快速路",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 390,
+   "km": 56.083,
+   "district": "邛崃市",
+   "shield": "G318",
+   "top": "成温邛快速路",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 520,
+   "km": 85.3,
+   "district": "邛崃市",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 570,
+   "km": 95.276,
+   "district": "蒲江县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 690,
+   "km": 119.217,
+   "district": "名山区",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 870,
+   "km": 155.129,
+   "district": "雨城区",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1050,
+   "km": 182.788,
+   "district": "天全县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1590,
+   "km": 253.385,
+   "district": "泸定县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 1890,
+   "km": 300.07,
+   "district": "康定市",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 2850,
+   "km": 415.335,
+   "district": "雅江县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 3450,
+   "km": 480.686,
+   "district": "理塘县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 4710,
+   "km": 669.057,
+   "district": "巴塘县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 5610,
+   "km": 800.935,
+   "district": "芒康县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 7110,
+   "km": 978.7,
+   "district": "左贡县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 7890,
+   "km": 1099.2,
+   "district": "八宿县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 9510,
+   "km": 1320.794,
+   "district": "波密县",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 10830,
+   "km": 1528.4,
+   "district": "巴宜区",
+   "shield": "G318",
+   "top": "G318",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 11730,
+   "km": 1656.2,
+   "district": "巴宜区",
+   "shield": "G4218·G318",
+   "top": "G4218 雅叶高速（拉林高等级公路）",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 12030,
+   "km": 1735.583,
+   "district": "工布江达县",
+   "shield": "G4218·G318",
+   "top": "G4218 雅叶高速（拉林高等级公路）",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 12690,
+   "km": 1898.0,
+   "district": "墨竹工卡县",
+   "shield": "G4218·G318",
+   "top": "G4218 雅叶高速（拉林高等级公路）",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 13110,
+   "km": 1983.2,
+   "district": "墨竹工卡县",
+   "shield": "G4218·G318",
+   "top": "G4218 雅叶高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 13170,
+   "km": 2000.946,
+   "district": "达孜区",
+   "shield": "G4218·G318",
+   "top": "G4218 雅叶高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 13350,
+   "km": 2039.387,
+   "district": "城关区",
+   "shield": "G4218·G318",
+   "top": "G4218 雅叶高速",
+   "limit": "",
+   "phase": "drive"
+  },
+  {
+   "t": 13387,
+   "km": 2043.031,
+   "district": "城关区",
+   "shield": "城市道路",
+   "top": "拉萨市区道路",
+   "limit": "",
+   "phase": "drive"
+  }
+ ]
+}

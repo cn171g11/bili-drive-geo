@@ -1,0 +1,66 @@
+{
+ "bvid": "BV1nhcazLEYX",
+ "title": "此生必驾！川藏线全程POV（成都天府广场→拉萨布达拉宫，G318 川藏南线 + G4218 拉林高速）",
+ "record_date": "",
+ "desc": "2000km，将近30小时素材，纯开车得三天半\n天府广场-布达拉宫，中间走318和拉林高等级公路\n\n*海拔是大致数据，没有专业仪器，仅供参考*",
+ "parts": [
+  {
+   "p": 1,
+   "start_s": 0.0,
+   "end_s": 13526.0,
+   "duration_s": 13527.0
+  }
+ ],
+ "part_offsets": [
+  0
+ ],
+ "dur": 13526,
+ "crs": "EPSG:4326",
+ "route_engine": "osrm",
+ "frame_interval_s": 15.0,
+ "dense_interval_s": 4.0,
+ "dense_range": [],
+ "source": "bili-api",
+ "frame_plan_file": "frame_plan.json",
+ "notes": [],
+ "speed_warn_kmh": 1400.0,
+ "playback_speed": 1.0,
+ "playback_speed_estimated": true,
+ "speed_note": "作者片头警告卡声明“至少需要8倍速，本视频动态变速，倍速根据路况变化”（8–12×不等），无法逐秒折算；本数据集以 --keep-video-speed 保留视频时间推进速度 sec.v（最高 1395 km/h、平均 547 km/h，视频时间 km/h），未做倍速折算（playback_speed=1.0 / speed_scale_applied=1.0）。实际驾驶速度 ≈ sec.v ÷ 当地倍速（成都市区约 6–8×、G318 山区约 7–9×、拉林高速约 10–12×）。playback_speed_declared_min=8.0 仅记录作者声明下限。",
+ "hud_layout": "generic_hud",
+ "km_total": 2056.721,
+ "hud_type": "狼少菌 川藏线 POV 叠加 HUD：左下道路盾牌/蓝色路名牌 + 青色政区卡（中文+藏文+英文，部分小地名藏文缺字）+ 海拔框（海拔 altitude XXXX m，谷歌地球数据）+ 吉祥物；右下蓝色目的地卡（↑ + 下两个主要途经点：中文+藏文+英文）；粉色“下一出口 Next”卡（成温邛快速路、G4218 拉林高速、拉萨段）；右上水印 狼少菌 bilibili；片头 3 段（标题动画 0–4 s、警告卡 5–9 s、路线说明卡 10–14.5 s）；无片尾卡；无里程/速度/时间数字读数，无小地图",
+ "hud_capture": {
+  "frames": "全片 1080P AVC 30fps 1920x1012（6317 MB, 13526.73 s）；30 s 均匀抽帧 451 帧（/tmp/bv1nh_30）；60 s 网格 OCR（226 帧）left 政区/路名 + dest 目的地 + alt 海拔 + exit 出口；30 s 网格补采海拔（225 帧）；粉色出口卡像素检测（50 帧）并 30 s OCR；片头 1fps 联系表 + 4 帧全分辨率人工逐字核对",
+  "ocr_region": "左下道路+政区 (0,868,700,1012)、右下目的地 (1250,895,1700,1012)、海拔 (1630,835,1875,900)、下一出口 (660,868,1260,1012)，粉色检测阈值 R>150&B>120&G<110 占比>3%",
+  "windows": "60 s 均匀采样 + 粉色出口卡 30 s 采样 + 30 s 海拔；片头 1 fps",
+  "marks100": "无 0.1km 里程读数，marks100=[]；不编造百米点"
+ },
+ "source_notes": "路线：OSRM 公共路由（OSM 数据）天府广场→成温邛快速路→G318 本线（雅安/天全/泸定/康定/新都桥/雅江/理塘/巴塘/芒康/左贡/八宿/波密/林芝）→G4218 拉林高等级公路→墨竹工卡/达孜→拉萨布达拉宫，27 个途径点，2056.4 km（作者简介“2000km”为约数，+2.8%；OSRM 在邛崃—名山等地选路与作者实际 318 本线/老路切换可能有数公里差异，见 SOURCE_NOTES 局限）。锚点：35 个强锚点 = 起点/终点 + 12 个目的地卡途经点（60 s OCR 切换时刻 ±30 s）+ 13 个海拔峰值匹配的 OSM 垭口/隧道（OSM 节点投影到路线 s，时刻 ±15–30 s）+ 成温邛快速路 2 个 + 拉林高速出口 5 个；另每 15 s 插值弱锚点。动态倍速：片头注明至少 8 倍速且随路况变化，sec.v 为视频时间速度（未折算）。政区/出口卡等全部为 HUD 叠加 OCR；未使用国内地图 MCP（本次超时不可用）。",
+ "hud_layout_choice": "generic_hud（无 0.1km 面板）；sec.hud 为道路名文本摘要；clean_dataset 走通用分支（generic_text_only）",
+ "ocr_clean": {
+  "applied": true,
+  "script_clean": {
+   "mode": "generic_text_only",
+   "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+   "text_fixes": 0
+  }
+ },
+ "qc_summary": {
+  "dur_s": 13526,
+  "video_seconds": 13526.73,
+  "total_km": 2056.721,
+  "official_km": 2000.0,
+  "playback_speed": 8.0,
+  "playback_speed_estimated": true,
+  "speed_scale_applied": 1.0,
+  "route_note": "OSRM 2056.4 km vs 作者简介“2000km”（约数，+2.8%）；路线按要求走 成温邛快速路 + G318 本线 + 拉林高等级公路（G4218）",
+  "station_count": 29,
+  "region_count": 24,
+  "strong_anchor_count": 35,
+  "weak_anchor_count": 935,
+  "speed_warn_kmh": 1400.0,
+  "speed_warn_note": "sec.v 为视频时间推进速度（km/h 视频时间，未折算动态倍速）；--keep-video-speed 保留原值，--max-speed 1400 仅作轨迹合理性的 sanity 门限（≈ 8×120 km/h 上限 + 余量），当前 0 尖峰、v_max=1395 km/h（约 10–12× 高速公路段）"
+ },
+ "playback_speed_declared_min": 8.0
+}
