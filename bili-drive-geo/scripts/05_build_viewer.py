@@ -250,6 +250,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--check", action="store_true", help="对数据集与生成 HTML 执行 clean_dataset 一致性/文案门禁，有 error 返回非零")
     ap.add_argument("--clean-report", type=Path, default=None, help="--clean 时清洗报告输出路径（默认 <out目录>/ocr_clean_report.json）")
     ap.add_argument("--review-out", type=Path, default=None, help="--clean 时复核队列输出路径（默认 <out目录>/ocr_review_queue.json）")
+    ap.add_argument("--cleaned-dataset-out", type=Path, default=None, help="--clean 时清洗后数据集输出路径（默认 <out目录>/<dataset名>_cleaned.json），并供 04 导出 GIS 使用")
     args = ap.parse_args(argv)
 
     if not args.dataset.exists():
@@ -259,6 +260,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         print("ERROR: 模板不存在：%s" % args.template, file=sys.stderr)
         return 2
     clean_report = None
+    cleaned_ds_path = None
     try:
         D_in = json.loads(args.dataset.read_text(encoding="utf-8"))
         if args.clean:
@@ -324,6 +326,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
     print("viewer.html -> %s (%.2f MB)" % (out, out.stat().st_size / 1048576.0))
+    gis_dataset = args.dataset
+    if clean_report is not None:
+        cleaned_ds_path = args.cleaned_dataset_out or (out.parent / (args.dataset.stem + "_cleaned.json"))
+        cleaned_ds_path.parent.mkdir(parents=True, exist_ok=True)
+        cleaned_ds_path.write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding="utf-8")
+        gis_dataset = cleaned_ds_path
+        print("  --clean: 清洗后数据集 -> %s（GIS 导出将使用该文件）" % cleaned_ds_path)
     print("  dataset: %d 秒, %d 段, %d 事件, %d 节点, %d 锚点" % (
         int(D.get("dur", 0)) + 1, len(D.get("segdefs") or []), len(D.get("events") or []),
         len(D.get("nodes") or []), len(D.get("anchors") or [])))
@@ -342,9 +351,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         rep_path.write_text(json.dumps(rep_out, ensure_ascii=False, indent=2), encoding="utf-8")
         rev_path.write_text(json.dumps(clean_report.get("review", []), ensure_ascii=False, indent=2), encoding="utf-8")
         st = clean_report.get("stats") or {}
-        print("  --clean: round_auto_fixes=%s top_suspect_seconds=%s review_items=%s -> %s , %s" % (
-            st.get("round_auto_fixes"), st.get("top_suspect_seconds"),
-            st.get("review_items"), rep_path, rev_path))
+        print("  --clean: mode=%s fixes=%s top_suspect_seconds=%s review_items=%s -> %s , %s" % (
+            "panel_v1" if st.get("hudTop_rows") is not None else "generic_text_only",
+            st.get("round_auto_fixes", st.get("text_typos_fixed", 0)),
+            st.get("top_suspect_seconds", 0),
+            st.get("review_items", 0), rep_path, rev_path))
 
     if args.check:
         from clean_dataset import check_dataset, check_html
@@ -363,7 +374,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         if not gis_script.exists():
             print("ERROR: 未找到 04_export_gis.py，无法同步导出 GPX/GeoJSON", file=sys.stderr)
             return 2
-        cmd = [sys.executable, str(gis_script), "--dataset", str(args.dataset), "--outdir", str(out.parent)]
+        cmd = [sys.executable, str(gis_script), "--dataset", str(gis_dataset), "--outdir", str(out.parent)]
         if args.zip_gis:
             cmd.append("--zip")
         rc = subprocess.call(cmd)

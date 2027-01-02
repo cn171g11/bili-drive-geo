@@ -192,7 +192,7 @@ def deinterleave_vertical(text: str) -> Tuple[str, List[str]]:
 
 
 # 疑似乱码字符检测（用于触发 VLM 复读队列）
-GARBLED_CHAR_RE = re.compile(r"[#\[\]{}\\^*~`§@]|(?<![A-Za-z0-9])[a-z]{3,}(?![A-Za-z])")
+GARBLED_CHAR_RE = re.compile(r"[#\[\]{}\\^*~`§@]|\ufffd")
 ROAD_REF_RE = re.compile(r"\b([GSXY]\d{1,4})\b")
 DIST_TAIL_RE = re.compile(r"\s*(\d+(?:\.\d+)?(?:\s*[→\-]\s*\d+(?:\.\d+)?)?\s*km)\s*$", re.I)
 EXIT_NUM_IN_TEXT_RE = re.compile(r"出口\s*([A-Za-z]?\d{1,4}[A-Za-z]?)")
@@ -264,7 +264,7 @@ def clean_name(name: Any) -> Dict[str, Any]:
 
 
 # 疑点检测补充正则
-INVALID_G3_RE = re.compile(r"(?<![A-Za-z0-9])G\d{3}(?![0-9])")
+INVALID_G3_RE = re.compile(r"(?<![A-Za-z0-9])G(?:0\d{2}|[6-9]\d{2})(?![0-9])")
 EXIT_NO_NUM_RE = re.compile(r"(?:^|[｜|\s])(?<!前方)(?<!临近)(?<!下一)出口\s+(?![0-9?])(?=\S)")
 EXIT_DIST_MISSING_RE = re.compile(r"出口[^｜|]{0,30}\s+km\b")
 EXIT_DUP_DIST_RE = re.compile(r"[一-鿿]\d+\s+\d+\s*km")

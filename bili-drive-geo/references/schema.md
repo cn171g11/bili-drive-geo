@@ -29,9 +29,10 @@
 | 时间 `t` | 秒（s） | 合并分 P 后的**全局秒**，从 0 开始；分 P 本地秒 = `t - part.start_s` |
 | 里程 `s` | 千米（km） | 沿 `route` 折线的累计里程，起点 `s[0] = 0` |
 | 经纬度 | 度（°） | **WGS-84 / EPSG:4326**，顺序 `[lon, lat]`（GeoJSON）或分开的 `lat` / `lon` 数组 |
-| 速度 `v` | km/h | 由 `Δs/Δt × 3600` 计算（逐秒中心差分） |
+| 速度 `v` | km/h | 由 `Δs/Δt × 3600` 计算（逐秒中心差分）；若给出视频加速倍率（`--playback-speed` 或 `meta.playback_speed`），自动除以倍率折算为实际驾驶车速 |
+| 速度 `v_raw_video_kmh` | km/h | 未折算的视频时间推进速度（原值保留，便于复核倍速折算） |
 | 置信度 `conf` | 2 / 1 / 0 | 2=高，1=中，0=低 |
-| 锚点强度 `strength` | 2 / 1 | 2=强锚点（地标/出口/互通/桥隧/接缝等精确点位），1=弱锚点（巡检插值点） |
+| 锚点强度 `strength` | 2 / 1 | 2=强锚点（地标/出口/互通/桥隧/接缝等精确点位），1=弱锚点（巡检插值点）。输入允许任意 ≥2 的数值（统一记 2 并写 warning）；仅省略/0 时才按间隔自动推断，不再覆盖显式强度 |
 
 ---
 
@@ -73,9 +74,11 @@
 |---|---|---|
 | `s` | number[] | 逐秒累计里程（km），长度 `dur+1` |
 | `lat` / `lon` | number[] | 逐秒坐标（WGS-84），由 `s(t)` 在 `route` 折线上线性内插 |
-| `v` | number[] | 逐秒估算速度（km/h），`v ≥ 0` |
+| `v` | number[] | 逐秒估算速度（km/h），`v ≥ 0`；有倍速时已折算为实际驾驶速度（见 §6 `playback_speed`） |
+| `v_raw_video_kmh` | number[] | （扩展，03 起始终输出）未折算的视频时间推进速度（km/h），`v = v_raw_video_kmh / 倍速` |
 | `seg` | int[] | 所在分段下标（对应 `segdefs`） |
 | `conf` | int[] | 置信度 2/1/0，见 §7.3 三维打分 |
+| `district` / `limit` / `shield` / `top` / `bridge` / `hud` 等 | 字符串数组 | HUD 扩展字段（可选，见 §14）；`hud` 在 G92 面板版式为 0.1km 数值序列，在通用 HUD 版式为文本摘要 |
 
 ---
 
@@ -154,6 +157,12 @@
 | `crs` | string | 固定 `"EPSG:4326"`（WGS-84） |
 | `route_engine` | string | 路线来源标识：`osm` / `osm+valhalla` / `osrm` / `amap+osm` 等 |
 | `speed_warn_kmh` | number | 速度预警阈值（与 `qc.speed_limit_kmh` 一致） |
+| `playback_speed` | number | 视频加速倍率（如 4 / 6 / 8；默认 1.0）。03 求解时自动读取并折算 `sec.v`；可用 `--playback-speed` 覆盖或 `--keep-video-speed` 保留视频时间速度 |
+| `playback_speed_estimated` | bool | 倍速是否为估算值（画面/简介未标注时置 true，并在 `speed_note` 说明） |
+| `speed_note` | string | 速度口径说明（倍速来源、是否估算、`sec.v` 与 `sec.v_raw_video_kmh` 关系） |
+| `desc` | string | 视频简介（01 在线获取时写入） |
+| `hud_layout` | string | 可选：`panel_v1`=G92 面板版式（`sec.hud` 为数值桩号序列）；省略时按 `sec.hud` 是否数值自动判定 |
+| `qc_summary` | object | 可选：`dur_s/total_km/official_km/osm_note` 等摘要 |
 
 > 查看器的 B 站跳转链接由 `meta.bvid` + `meta.parts` 自动计算：`https://www.bilibili.com/video/<bvid>?p=<p>&t=<分P本地秒>`。
 
@@ -192,6 +201,17 @@
   "warnings": []
 }
 ```
+
+### 7.0 倍速与 HUD 剩余里程核对（扩展）
+
+| 字段 | 说明 |
+|---|---|
+| `qc.playback_speed` / `qc.speed_scale_applied` | 使用的倍速与折算系数（`--keep-video-speed` 时 scale=1） |
+| `qc.v_raw_video_max_kmh` / `qc.v_raw_video_mean_kmh` | 视频时间推进速度的最大/均值（km/h） |
+| `qc.speed_note` | 口径说明（与 `meta.speed_note` 一致） |
+| `qc.hud_remain_check` | 当画面大数字实为『剩余里程 km』时的核对结果：`{samples, pearson_r, rmse_km, mean_offset_km, max_abs_offset_km}`；`pearson_r` 接近 1 方可确认口径 |
+| `qc.hud_sampling` | 画面信息采集口径摘要（抽帧 fps、OCR 步长、定向复采窗口数、像素特征检测等） |
+| `qc.screen_info_checks` | 画面信息跨表一致性检查说明（列表） |
 
 ### 7.1 速度尖峰
 - 定义：`v[t] > speed_limit_kmh`（默认 90 km/h；高速场景可用 `--max-speed 120`）。
@@ -430,3 +450,23 @@ python scripts/clean_dataset.py --dataset dataset.json --check --html viewer.htm
 - 同版式参考 HTML（含 `sec.km` / `sec.t` / 浮点 `sec.conf` 契约的原版页面）可用 `--reference-html 原.html --patched-html 修正.html --dataset 清洗后dataset.json --check` 生成修正副本；不会改写只读上传原件。
 - `marks100` 的时间与坐标为 0.1 km 刻度序列的相邻锚点内插结果，文案必须如实描述，不得写成“逐帧记录每一个百米刻度”。
 - `nodes` 未提供时不硬编码“N 个 OSM 出口/服务区节点”；`meta.parts` 未提供时不硬编码“共 N 个分P”。
+- 版式自适应（03 起）：`clean_dataset.py` 通过 `is_panel_layout(D)` 区分 G92 面板版式（`sec.hud` 为数值桩号序列、`sec.top` 为『出口 N / P』面板 token）与通用 HUD 版式（`sec.hud` 为文本、`sec.top` 为整句摘要）。非面板版式下 `--clean` 只做文本级 OCR 清洗，不改写 `sec.top / hudTop / limits / regions` 结构；`--check` 仅执行与版式无关的门禁（OCR 疑点、objects 标注等），不会误报 G92 专属规则。
+- `05_build_viewer.py --clean` 会把清洗并归一化后的数据集写出（默认 `<out目录>/<dataset名>_cleaned.json`，可用 `--cleaned-dataset-out` 指定），并让同步调用的 `04_export_gis.py` 读取该清洗版，避免 HTML 用清洗数据而 GPX/GeoJSON 用原始数据的不一致。
+
+### 14.6 通用 HUD 版式字段（非 G92 面板）
+
+适用于作者 HUD 无 0.1km 里程读数、但包含丰富叠加卡片的高速 POV（参考 `BV18fnZzDEJG_output/` 与 `BV1JKp76kESM_output/`，示例仅保存在开发分支）：
+
+| 对象 | 字段 | 说明 |
+|---|---|---|
+| `sec` | `remain_km` | 画面大数字（若经 `pearson_r≈1` 核对为剩余里程 km）；无该显示则为 `null` |
+| `sec` | `road` / `overlay` / `bgm` / `phase` / `region` / `popup` | 路名/节点状态、叠加提示、BGM 曲名、阶段（intro/ramp/drive/toll）、顶部横幅、右上+左上卡片合并文本 |
+| `sec` | `next_km` / `next_shields` / `exit_num` / `exit_name` | 下一出口静态距离（HUD 显示值）、盾牌/路名、出口号与名称 |
+| `sec` | `rt_card` / `tl_card` | 右侧卡片原文、左上提示卡原文（逐秒） |
+| `exits[]` | `pass_t` / `cur_t0` / `cur_t1` / `hudPass` / `hudPassLabel` / `page` / `via` / `service` / `popup` / `guide` | `pass_t` 为通过出口的精确时刻（0.5s 核对）；`cur_t0/cur_t1` 为通过牌/大牌显示区间；`hudPass` 为通过牌全文；`popup/guide` 为下一出口卡摘要 |
+| `objects[]` | `kind`：`opening` / `banner` / `dir` / `ah5` / `merge_end` / `merge_start` / `zero` / `service` / `service_next` / `bgm` / `bridge` / `tunnel` / `toll` / `landmark` | 片头卡、区县横幅、方向牌、AH5 卡、并行提示、零公里、服务区卡、BGM 胶囊、桥隧/收费站卡等全部画面叠加信息 |
+| `signs[]` | `kind`：`exit_sign` / `distance_board` / `direction_board` / `real`；`dir` / `shield` / `t1` | 出口通过牌、距离提示卡、虚拟方向牌与实景牌（收费站、广告牌等） |
+| `regions[]` | `t` / `t1` / `short` / `plate` / `feature` / `intro` / `panel_text` | 顶部区县横幅：起止秒、车牌简称、风景名胜栏、横幅全文、拼装文本 |
+| `limits[]` | `t` / `t1` / `text` | 限速/ETC 徽标变化段（`text` 为 HUD 显示原样，如 `120/60`、`100/60`、`ETC 20`、`40`、`60`） |
+
+此外建议随数据集一并交付 `screen_info_per_second.json`（逐秒全部画面字段，便于程序消费）与 `per_second_hud.csv`（逐秒 HUD 表，UTF-8 BOM），可由构建脚本按 `sec` 逐秒数组直接导出；字段与 `sec` 一致。采集与核对流程见 [hud_pipeline.md](hud_pipeline.md)。

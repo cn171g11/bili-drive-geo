@@ -87,3 +87,16 @@
 ├── <bvid>_geojson.zip（--zip 时）
 └── viewer.html
 ```
+
+## 通用高速 HUD 版式补充检查（无 0.1km 读数 / 加速视频）
+
+- [ ] 抽帧时间基准 `f_0001.jpg → t=0`、`t=(i-1)/fps`，OCR 输出坐标已还原为整帧原始像素。
+- [ ] 粗采样 + 切换窗口 0.5s 定向复采已覆盖所有离散状态切换（出口通过/限速/区县/BGM/服务区/桥隧/收费站）。
+- [ ] 右下卡片、左上方向牌/并行提示、BGM 胶囊、顶部横幅的出现区间已用像素特征或逐帧核对精确到 0.5s；短暂卡片（3–5s）未漏。
+- [ ] 顶部区县横幅全文用分块放大 OCR + 原帧逐字核对；OCR 原文与通行写法不同处已注明（如“秦赢政”）。
+- [ ] 左侧大数字语义已核实（剩余里程 km 需与轨迹里程 Pearson r≈1、RMSE 1–2km），未误当车速；`marks100` 未编造。
+- [ ] 加速倍速来源（画面/简介/估算）已写入 `meta.playback_speed`、`playback_speed_estimated`、`speed_note`；`sec.v` 与 `sec.v_raw_video_kmh` 关系正确，`qc` 速度阈值按实际车速口径。
+- [ ] HUD 出口号/名称与 OSM 不一致时两套口径均保留（`osm` + `verify_note`）；OSM 缺失节点标估计依据与误差，不编造坐标。
+- [ ] 如用 `02 --snap-candidates` 自动选了非最近车道，waypoints 的 `note` 中有记录；02 输出长度与人工核对一致。
+- [ ] `05 --clean --check` 通过且 `viewer.html` 与 `track.gpx/GeoJSON` 使用同一清洗版数据集；浏览器实测页面无 JS 报错、关键秒 HUD 行数据正确。
+- [ ] 交付目录打包 zip 并用 `zipfile.testzip()` 校验；示例/产物未提交到 `main` 分支。

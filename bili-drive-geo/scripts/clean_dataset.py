@@ -88,22 +88,65 @@ def _linear_fit(xs: List[float], ys: List[float]) -> Tuple[float, float]:
     return inter, slope
 
 
+def _is_numeric_series(arr: Any) -> bool:
+    """判断序列是否为数值型（None/空串忽略）；用于区分『HUD 桩号数字序列』与『HUD 文本摘要序列』两种版式。"""
+    if not isinstance(arr, (list, tuple)):
+        return False
+    seen = 0
+    for x in arr:
+        if x is None or x == "":
+            continue
+        if isinstance(x, bool):
+            return False
+        if isinstance(x, (int, float)):
+            seen += 1
+            continue
+        try:
+            float(str(x))
+            seen += 1
+        except (TypeError, ValueError):
+            return False
+    return seen > 0
+
+
+def is_panel_layout(D: Dict[str, Any]) -> bool:
+    """是否为 G92 面板版式（sec.hud 为 0.1km 桩号数值序列、sec.top 为『出口 N / P』面板 token）。
+    其他 HUD 风格（sec.hud 为文本摘要、sec.top 为整句）返回 False，清洗与门禁走通用分支，避免误改/误报。"""
+    sec = D.get("sec") or {}
+    meta = D.get("meta") or {}
+    layout = meta.get("hud_layout")
+    if layout:
+        return str(layout) in ("panel_v1", "panel")
+    return _is_numeric_series(sec.get("hud") or [])
+
+
 def find_hud_spikes(sec: Dict[str, Any]) -> List[Dict[str, Any]]:
     """检测同一路段内、左侧相邻点线性趋势无法解释的单秒离群读数（换路边界错贴等）。"""
     hud = sec.get("hud") or []
     seg = sec.get("seg") or []
     out: List[Dict[str, Any]] = []
+    if not _is_numeric_series(hud):
+        return out
     for t, h in enumerate(hud):
-        if h is None:
+        if h is None or h == "":
+            continue
+        try:
+            hv = float(h)
+        except (TypeError, ValueError):
             continue
         xs: List[float] = []
         ys: List[float] = []
         u = t - 1
         while u >= 0 and t - u <= 15 and len(xs) < 4:
             seg_ok = (not seg) or (seg[u] == seg[t])
-            if hud[u] is not None and seg_ok:
+            hu = hud[u]
+            if hu is not None and hu != "" and seg_ok:
+                try:
+                    yv = float(hu)
+                except (TypeError, ValueError):
+                    break
                 xs.insert(0, float(u))
-                ys.insert(0, float(hud[u]))
+                ys.insert(0, float(yv))
             elif len(xs) >= 2:
                 break
             u -= 1
@@ -113,7 +156,7 @@ def find_hud_spikes(sec: Dict[str, Any]) -> List[Dict[str, Any]]:
         if abs(slope) >= 2.0:
             continue
         pred = inter + slope * t
-        if abs(float(h) - pred) > 3.0:
+        if abs(hv - pred) > 3.0:
             out.append({"t": t, "old": h, "new": round(pred, 2)})
     return out
 
@@ -892,17 +935,27 @@ def clean_dataset(D_raw: Dict[str, Any]) -> Tuple[Dict[str, Any], Dict[str, Any]
     D = copy.deepcopy(D_raw)
     report: Dict[str, Any] = {"stats": {}, "fixes": {}, "review": []}
     sec = D.get("sec")
-    if not isinstance(sec, dict) or not sec.get("top"):
+    if not isinstance(sec, dict) or not sec.get("top") or not is_panel_layout(D_raw):
         meta = D.setdefault("meta", {})
-        meta["ocr_clean"] = {"applied": True, "note": "无 sec.top HUD 面板扩展字段，仅执行基础文本清洗"}
-        for key in ("signs", "objects", "events"):
+        oc = meta.get("ocr_clean") if isinstance(meta.get("ocr_clean"), dict) else {}
+        changed = 0
+        for key in ("signs", "objects", "events", "exits"):
             for rec in D.get(key) or []:
                 if isinstance(rec, dict):
-                    for f in ("text", "title", "desc"):
+                    for f in ("text", "title", "desc", "name", "kindLabel", "hudPass"):
                         if isinstance(rec.get(f), str):
                             nc, chg = clean_text(rec[f])
                             if chg:
                                 rec[f] = nc
+                                changed += 1
+        oc["applied"] = True
+        oc["script_clean"] = {
+            "mode": "generic_text_only",
+            "note": "非 G92 面板版式（sec.hud 非数值桩号序列或 sec.top 非面板 token）；仅执行文本级 OCR 清洗，不改写 sec.top / hudTop / limits / regions 跨表结构",
+            "text_fixes": changed,
+        }
+        meta["ocr_clean"] = oc
+        report["stats"] = {"text_typos_fixed": changed}
         return D, report
 
     spikes = clean_hud_spikes(sec)
@@ -1036,28 +1089,36 @@ def check_dataset(D: Dict[str, Any]) -> List[Dict[str, str]]:
         issues.append({"level": "error", "code": code, "msg": msg})
 
     sec = D.get("sec") or {}
+    panel = is_panel_layout(D)
     n = len(sec.get("t") or sec.get("s") or sec.get("km") or [])
     hud = sec.get("hud") or []
+    hud_numeric = _is_numeric_series(hud)
 
-    if hud:
+    if hud_numeric:
         for sp in find_hud_spikes(sec):
             err("hud_spike", "sec.hud 存在未处理的单秒离群值：t=%s %s -> 期望约 %s" % (sp["t"], sp["old"], sp["new"]))
 
     top = sec.get("top") or []
     suspect_arr = sec.get("top_suspect")
     suspect_set = set(suspect_arr or []) if isinstance(suspect_arr, list) else set()
-    for t, s in enumerate(top):
-        s = str(s or "")
-        if "?" in s:
-            err("top_question_mark", "sec.top[%d] 仍含 '?' 占位：%s" % (t, s[:80]))
-        iss = detect_ocr_suspects(s)
-        if iss:
-            err("top_suspect_syntax", "sec.top[%d] 仍含 OCR 结构疑点 %s：%s" % (t, iss, s[:80]))
-        for tok in [x.strip() for x in s.split("｜") if x.strip()]:
-            if not tok.startswith("出口 ") and not tok.startswith("P ") and t not in suspect_set:
-                err("top_unflagged_unnumbered", "sec.top[%d] 存在未标待核的非出口/P 面板 token：%s" % (t, tok[:60]))
-            if re.match(r"^出口 \d+\s*$", tok):
-                err("top_empty_exit_name", "sec.top[%d] 出口名缺失：%s" % (t, tok[:60]))
+    if panel:
+        for t, s in enumerate(top):
+            s = str(s or "")
+            if "?" in s:
+                err("top_question_mark", "sec.top[%d] 仍含 '?' 占位：%s" % (t, s[:80]))
+            iss = detect_ocr_suspects(s)
+            if iss:
+                err("top_suspect_syntax", "sec.top[%d] 仍含 OCR 结构疑点 %s：%s" % (t, iss, s[:80]))
+            for tok in [x.strip() for x in s.split("｜") if x.strip()]:
+                if not tok.startswith("出口 ") and not tok.startswith("P ") and t not in suspect_set:
+                    err("top_unflagged_unnumbered", "sec.top[%d] 存在未标待核的非出口/P 面板 token：%s" % (t, tok[:60]))
+                if re.match(r"^出口 \d+\s*$", tok):
+                    err("top_empty_exit_name", "sec.top[%d] 出口名缺失：%s" % (t, tok[:60]))
+    else:
+        for t, s in enumerate(top):
+            s = str(s or "")
+            if re.search(r"出口\s*\?", s):
+                err("top_question_mark", "sec.top[%d] 仍含『出口 ?』占位：%s" % (t, s[:80]))
 
     for i, o in enumerate(D.get("objects") or []):
         if not isinstance(o, dict):
@@ -1078,7 +1139,9 @@ def check_dataset(D: Dict[str, Any]) -> List[Dict[str, str]]:
             if not isinstance(sg, dict):
                 continue
             t0, t1 = sg.get("t0"), sg.get("t1")
-            if t0 is None or t1 is None or float(t0) != round(float(t0)) or float(t1) != round(float(t1)):
+            if t0 is None or t1 is None:
+                continue  # 通用版式 segdefs 可只含 lo/hi 与 km 边界，不要求时间字段
+            if float(t0) != round(float(t0)) or float(t1) != round(float(t1)):
                 err("segdef_time_not_int", "segdefs[%d].t0/t1 非整秒：%s/%s" % (i, t0, t1))
                 continue
             i0, i1 = int(round(float(t0))), int(round(float(t1)))
@@ -1097,14 +1160,14 @@ def check_dataset(D: Dict[str, Any]) -> List[Dict[str, str]]:
                     ref_k = km[i0] if key in ("km0", "lo") else km[i1]
                     if ref_k is not None and abs(float(sg[key]) - float(ref_k)) > 0.05:
                         err("segdef_km_mismatch", "segdefs[%d].%s=%s 与 sec.km 边界值 %.3f 不一致" % (i, key, sg[key], float(ref_k)))
-            if hud:
+            if hud_numeric:
                 for k, idx_t in (("hud0", i0), ("hud1", i1)):
                     hv = hud[idx_t] if idx_t < len(hud) else None
                     if hv is not None and sg.get(k) != _fmt_stake(hv):
                         err("segdef_hud_mismatch", "segdefs[%d].%s=%s 与 sec.hud[%d]=%s 格式/数值不一致" % (i, k, sg.get(k), idx_t, hv))
 
-    # exits 首见/消失桩号对齐
-    if hud:
+    # exits 首见/消失桩号对齐（仅 G92 面板版式）
+    if hud_numeric and panel:
         nh = len(hud)
         for i, x in enumerate(D.get("exits") or []):
             if not isinstance(x, dict):
@@ -1121,8 +1184,8 @@ def check_dataset(D: Dict[str, Any]) -> List[Dict[str, str]]:
                 if eh1 is not None and (x.get("hudPass") is None or abs(float(x["hudPass"]) - float(eh1)) > 0.15):
                     err("exit_hudpass_mismatch", "exits[%d] hudPass=%s 与 sec.hud[%d]=%s 不一致" % (i, x.get("hudPass"), idx1, eh1))
 
-    # limits / regions 与逐秒数组完全一致
-    for key, field, arr_key in (("limits", "text", "limit"), ("regions", "name", "district")):
+    # limits / regions 与逐秒数组完全一致（仅 G92 面板版式；通用版式 district/name 命名口径不同）
+    for key, field, arr_key in ((("limits", "text", "limit"), ("regions", "name", "district")) if panel else ()):
         rows = D.get(key)
         arr = sec.get(arr_key)
         if isinstance(rows, list) and rows and isinstance(arr, list) and arr:
@@ -1149,7 +1212,7 @@ def check_dataset(D: Dict[str, Any]) -> List[Dict[str, str]]:
 
     # hudTop 与 sec.top/sec.bridge/sec.hud 完全同步
     htop = D.get("hudTop")
-    if isinstance(htop, list) and htop and top:
+    if panel and isinstance(htop, list) and htop and top:
         bridge_arr = sec.get("bridge") or [""] * len(top)
         for j, h in enumerate(htop):
             if not isinstance(h, dict):
@@ -1546,7 +1609,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         iss = check_dataset(D_raw)
         if args.html:
             iss += check_html(args.html.read_text(encoding="utf-8"), D_raw)
-        errs = issues_filter_err(iss)
+        errs = [x for x in iss if x["level"] == "error"]
         for e in errs[:30]:
             print("ERROR [%s] %s" % (e["code"], e["msg"]))
         if errs:

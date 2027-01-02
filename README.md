@@ -13,21 +13,24 @@
 
 弹幕可作为辅助线索：记录原文、出现时间、来源及与邻近 HUD 的匹配容差，不能替代 HUD 或因时间接近就自动绑定。网络查询须记录关键词、来源 URL、日期和匹配依据。并行任务需保留分段原时间偏移并复核接缝；按设备负载限制并发，CPU 长期接近/超过 95% 时降并发或暂停。详细步骤与 QA 门禁见 [高速 POV HUD 规则](bili-drive-geo/references/landmark_rules.md#0-视频类型与作者-hud-策略) 和 [QA 清单](bili-drive-geo/references/qa_checklist.md)。
 
-## 仓库结构
+## 仓库结构与分支约定
+
+- **`main` 分支只存放 Skill 本体**（`bili-drive-geo/`、`README.md`、`LICENSE`、`.gitignore`），不提交任何示例输出、视频产物或临时文件。
+- **示例输出与转换产物只保存在开发分支**（如 `trae/agent-*` 或独立的 `examples` 分支），合并/推送时不要把 `*_output/`、`*.zip`、`viewer.html` 等带入 `main`。
 
 ```
 .
-├── bili-drive-geo/                  # Skill 本体（安装 / 使用时复制这个目录）
+├── bili-drive-geo/                  # Skill 本体（main 仅此目录 + README/LICENSE；安装 / 使用时复制这个目录）
 │   ├── SKILL.md                     # 入口：原则、输入输出契约、7 步 SOP、质量门禁
 │   ├── THIRD_PARTY_NOTICES.md       # 第三方许可声明
 │   ├── assets/                      # viewer 模板与全国车牌 / 区号 / 行政区划数据
-│   ├── references/                  # schema、地标规则、QA 清单
-│   └── scripts/                     # 求解、导出与质检脚本
-├── BV1ZJU8zDEkZ_output/             # 示例输出（对应 B 站视频 BV1ZJU8zDEkZ）
-├── BV1tXypz3E76_output/             # G92 杭州湾示例（原始存档、清洗后 dataset、报告与复核队列）
+│   ├── references/                  # schema、地标规则、QA 清单、HUD 采集流水线
+│   └── scripts/                     # 下载、求解、HUD OCR、导出与质检脚本
 ├── LICENSE
 └── README.md
 ```
+
+示例输出（`BV1ZJU8zDEkZ_output/`、`BV18fnZzDEJG_output/`、`BV1JKp76kESM_output/`、`BV1tXypz3E76_output/` 等）位于开发分支，不在 `main` 中。
 
 ## 安装与使用
 
@@ -37,9 +40,9 @@
 
 ### 运行环境
 
-- Python 3.9+；核心流程（`01`–`05`、`coord_transform`、`ocr_clean`、`cn_*`、`streetview_links`、`track_align`）仅用标准库。
-- 可选脚本：`visual_anchor_match.py` 需要 `Pillow`、`numpy`、`opencv-python`。`ocr_multiscale.py` 需要 `Pillow`，在 macOS 优先使用 Apple Vision（通过 PyObjC），在其他平台或 Vision 不可用时改用 `rapidocr-onnxruntime` 和 `numpy`。
-- 抽帧需要 `ffmpeg`；`01_fetch_meta.py` 联网获取 B 站视频信息（也支持 `--offline-manifest`）。
+- Python 3.9+；核心流程（`01`–`05`、`bili_download`、`coord_transform`、`ocr_clean`、`cn_*`、`streetview_links`、`track_align`）仅用标准库。
+- 可选脚本：`visual_anchor_match.py` 需要 `Pillow`、`numpy`、`opencv-python`；`hud_ocr.py` / `hud_presence.py` 需要 `Pillow`、`numpy`，其中 `hud_ocr.py` 的 OCR 需要 `rapidocr-onnxruntime`；`ocr_multiscale.py` 需要 `Pillow`，在 macOS 优先使用 Apple Vision（通过 PyObjC），在其他平台或 Vision 不可用时改用 `rapidocr-onnxruntime` 和 `numpy`。
+- 抽帧需要 `ffmpeg`。B 站元数据默认走 Web API（抗 412，`--meta-source api` 可强制），失败回退 yt-dlp；下载 1080P 视频流用 `bili_download.py --bvid <BV> --qn 80 --codec avc`（`--list` 查看可用流）；也支持 `--offline-manifest`。
 
 ### 离线 QC 检查
 
@@ -60,11 +63,11 @@ python bili-drive-geo/scripts/clean_dataset.py --dataset dataset.json --check --
 python bili-drive-geo/scripts/clean_dataset.py --selftest
 ```
 
-`clean_dataset.py` 负责 OCR 错字与 HUD 边界尖峰清洗、跨表索引同步，并把无法确认的出口编号原样保留牌面文字、列入 `top_suspect` 与 `ocr_review_queue.json`（不编造编号）；门禁会拦截残留 `?`、跨表不一致以及页面硬编码的时长、帧数、分 P 数、锚点数等冲突文案。
+`clean_dataset.py` 负责 OCR 错字与 HUD 边界尖峰清洗、跨表索引同步，并把无法确认的出口编号原样保留牌面文字、列入 `top_suspect` 与 `ocr_review_queue.json`（不编造编号）；门禁会拦截残留 `?`、跨表不一致以及页面硬编码的时长、帧数、分 P 数、锚点数等冲突文案。脚本会按 `sec.hud` 是否为数值桩号序列自动识别 G92 面板版式与通用 HUD 版式：通用版式只做文本级清洗与通用门禁，不改写其 `sec.top/hudTop/limits/regions` 结构；`05 --clean` 会把清洗后的数据集写出（`*_cleaned.json`）并用于同步 GIS 导出。
 
-## 示例输出
+## 示例输出（仅开发分支）
 
-[`BV1ZJU8zDEkZ_output/`](BV1ZJU8zDEkZ_output/) 来自原压缩包。公开版已遮蔽示例中的车辆号牌，保留轨迹与时间数据。下载 [`viewer.html`](BV1ZJU8zDEkZ_output/viewer.html) 后用浏览器打开，即可离线查看轨迹与数据。此示例没有底图瓦片，也不会在线加载底图；当前 skill 的[查看器生成脚本](bili-drive-geo/scripts/05_build_viewer.py)支持联网底图和可选的离线瓦片嵌入。
+以下示例位于开发分支，`main` 分支不包含示例目录（仅作 skill 存储）。[`BV1ZJU8zDEkZ_output/`](BV1ZJU8zDEkZ_output/) 来自原压缩包。公开版已遮蔽示例中的车辆号牌，保留轨迹与时间数据。下载 [`viewer.html`](BV1ZJU8zDEkZ_output/viewer.html) 后用浏览器打开，即可离线查看轨迹与数据。此示例没有底图瓦片，也不会在线加载底图；当前 skill 的[查看器生成脚本](bili-drive-geo/scripts/05_build_viewer.py)支持联网底图和可选的离线瓦片嵌入。
 
 | 文件 | 内容 |
 |---|---|
